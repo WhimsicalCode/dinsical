@@ -1,0 +1,68 @@
+{
+color = (153,255,255,255);
+glyphname = acyr.ss02;
+layers = (
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (372.168,-24.734);
+},
+{
+name = bottom;
+pos = (240.596,108.018);
+},
+{
+name = t.ring;
+pos = (240.596,562.854);
+},
+{
+name = top;
+pos = (302.878,395.928);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = a.ss02;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "a%";
+};
+width = 500;
+},
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (218.698,-93.962);
+},
+{
+name = bottom;
+pos = (242.264,642.66);
+},
+{
+name = t.ring;
+pos = (242.264,582.038);
+},
+{
+name = top;
+pos = (478.868,-74.491);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = a.ss02;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "a%";
+};
+width = 505;
+}
+);
+}

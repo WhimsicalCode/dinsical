@@ -1,0 +1,43 @@
+{
+glyphname = cacute.loclPLK;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (238.51,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = c;
+},
+{
+pos = (253,0);
+ref = acutecomb.loclPLK;
+}
+);
+width = 460;
+},
+{
+anchors = (
+{
+name = top;
+pos = (234.34,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = c;
+},
+{
+pos = (254,0);
+ref = acutecomb.loclPLK;
+}
+);
+width = 467;
+}
+);
+}

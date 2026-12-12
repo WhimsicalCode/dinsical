@@ -1,0 +1,94 @@
+{
+glyphname = colon;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(71,7,l),
+(174,7,l),
+(174,114,l),
+(71,114,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(71,326,l),
+(174,326,l),
+(174,434,l),
+(71,434,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 90;
+},
+{
+position = 333;
+width = 90;
+}
+);
+vhints = (
+{
+position = 75;
+width = 87;
+}
+);
+};
+};
+width = 246;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(64,-1,l),
+(206,-1,l),
+(206,144,l),
+(64,144,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(64,334,l),
+(206,334,l),
+(206,480,l),
+(64,480,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 139;
+},
+{
+position = 333;
+width = 140;
+}
+);
+vhints = (
+{
+position = 65;
+width = 137;
+}
+);
+};
+};
+width = 270;
+}
+);
+unicode = 58;
+}

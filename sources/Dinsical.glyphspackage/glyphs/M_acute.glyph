@@ -1,0 +1,32 @@
+{
+glyphname = Macute;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = M;
+},
+{
+pos = (382,180);
+ref = acutecomb;
+}
+);
+width = 744;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = M;
+},
+{
+pos = (375,180);
+ref = acutecomb;
+}
+);
+width = 754;
+}
+);
+unicode = 7742;
+}

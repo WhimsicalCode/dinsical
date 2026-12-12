@@ -1,0 +1,62 @@
+{
+glyphname = asciicircum;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(49,276,l),
+(122,276,l),
+(254,600,l),
+(387,276,l),
+(460,276,l),
+(292,681,l),
+(217,681,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 661;
+width = 19;
+}
+);
+};
+};
+width = 508;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(40,265,l),
+(146,265,l),
+(261,561,l),
+(375,265,l),
+(483,265,l),
+(316,686,l),
+(207,686,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 666;
+width = 19;
+}
+);
+};
+};
+width = 522;
+}
+);
+unicode = 94;
+}

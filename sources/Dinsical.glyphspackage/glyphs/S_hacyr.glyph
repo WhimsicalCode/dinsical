@@ -1,0 +1,130 @@
+{
+glyphname = Shacyr;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (651,669);
+}
+);
+guides = (
+{
+angle = 90;
+pos = (78,0);
+},
+{
+angle = 90;
+pos = (154,0);
+},
+{
+angle = 90;
+pos = (365,0);
+},
+{
+angle = 90;
+pos = (442,0);
+},
+{
+angle = 90;
+pos = (657,0);
+},
+{
+angle = 90;
+pos = (734,0);
+},
+{
+pos = (0,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(72,0,l),
+(732,0,l),
+(732,680,l),
+(640,680,l),
+(640,81,l),
+(448,81,l),
+(448,680,l),
+(356,680,l),
+(356,81,l),
+(164,81,l),
+(164,680,l),
+(72,680,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=H";
+com.fontlab.metricsRight = "=H";
+};
+width = 803;
+},
+{
+anchors = (
+{
+name = top;
+pos = (651,669);
+}
+);
+guides = (
+{
+angle = 90;
+pos = (58,0);
+},
+{
+angle = 90;
+pos = (187,0);
+},
+{
+angle = 90;
+pos = (334,0);
+},
+{
+angle = 90;
+pos = (463,0);
+},
+{
+angle = 90;
+pos = (611,0);
+},
+{
+angle = 90;
+pos = (740,0);
+},
+{
+pos = (0,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(55,0,l),
+(742,0,l),
+(742,680,l),
+(606,680,l),
+(606,119,l),
+(466,119,l),
+(466,680,l),
+(330,680,l),
+(330,119,l),
+(191,119,l),
+(191,680,l),
+(55,680,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=H";
+com.fontlab.metricsRight = "=H";
+};
+width = 796;
+}
+);
+unicode = 1064;
+}

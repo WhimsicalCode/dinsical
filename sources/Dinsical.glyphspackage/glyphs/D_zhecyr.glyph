@@ -1,0 +1,60 @@
+{
+glyphname = Dzhecyr;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(252,-164,l),
+(343,-164,l),
+(343,0,l),
+(523,0,l),
+(523,680,l),
+(431,680,l),
+(431,81,l),
+(163,81,l),
+(163,680,l),
+(71,680,l),
+(71,0,l),
+(252,0,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=H";
+com.fontlab.metricsRight = "=H";
+};
+width = 594;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(226,-164,l),
+(362,-164,l),
+(362,0,l),
+(533,0,l),
+(533,680,l),
+(397,680,l),
+(397,119,l),
+(191,119,l),
+(191,680,l),
+(55,680,l),
+(55,0,l),
+(226,0,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=H";
+com.fontlab.metricsRight = "=H";
+};
+width = 588;
+}
+);
+unicode = 1039;
+}

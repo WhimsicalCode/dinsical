@@ -1,0 +1,24 @@
+{
+glyphname = divisionslash;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = fraction;
+}
+);
+width = 184;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = fraction;
+}
+);
+width = 210;
+}
+);
+unicode = 8725;
+}

@@ -1,0 +1,68 @@
+{
+glyphname = Shchacyr;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(723,-164,l),
+(815,-164,l),
+(815,81,l),
+(732,81,l),
+(732,680,l),
+(639,680,l),
+(639,81,l),
+(448,81,l),
+(448,680,l),
+(356,680,l),
+(356,81,l),
+(164,81,l),
+(164,680,l),
+(72,680,l),
+(72,0,l),
+(723,0,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=H";
+com.fontlab.metricsRight = "=Decyr";
+};
+width = 833;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(718,-164,l),
+(854,-164,l),
+(854,119,l),
+(742,119,l),
+(742,680,l),
+(606,680,l),
+(606,119,l),
+(466,119,l),
+(466,680,l),
+(330,680,l),
+(330,119,l),
+(191,119,l),
+(191,680,l),
+(55,680,l),
+(55,0,l),
+(718,-1,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=H";
+com.fontlab.metricsRight = "=Decyr";
+};
+width = 863;
+}
+);
+unicode = 1065;
+}

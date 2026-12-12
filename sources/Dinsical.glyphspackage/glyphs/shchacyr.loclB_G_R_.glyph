@@ -1,0 +1,51 @@
+{
+glyphname = shchacyr.loclBGR;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = shacyr.loclBGR;
+},
+{
+closed = 1;
+nodes = (
+(734,-164,l),
+(820,-164,l),
+(820,78,l),
+(734,78,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=|n";
+com.fontlab.metricsRight = "=0";
+com.fontlab.recipe = shchacyr;
+};
+width = 820;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = shacyr.loclBGR;
+},
+{
+closed = 1;
+nodes = (
+(717,-164,l),
+(845,-164,l),
+(845,113,l),
+(717,113,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=|n";
+com.fontlab.metricsRight = "=0";
+com.fontlab.recipe = shchacyr;
+};
+width = 845;
+}
+);
+}

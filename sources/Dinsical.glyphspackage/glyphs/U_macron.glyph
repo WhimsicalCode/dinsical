@@ -1,0 +1,44 @@
+{
+glyphname = Umacron;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (312.318,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = U;
+},
+{
+pos = (311,181);
+ref = macroncmb;
+}
+);
+width = 622;
+},
+{
+anchors = (
+{
+name = top;
+pos = (304.811,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = U;
+},
+{
+pos = (313,168);
+ref = macroncmb;
+}
+);
+width = 627;
+}
+);
+unicode = 362;
+}

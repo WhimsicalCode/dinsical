@@ -1,0 +1,53 @@
+{
+color = (153,255,255,255);
+glyphname = jcircumflex;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (112.278,503.576);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (112,5);
+ref = circumflexcomb;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "jdotless+circumflexcomb";
+};
+width = 227;
+},
+{
+anchors = (
+{
+name = top;
+pos = (121.453,513.585);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (121,2);
+ref = circumflexcomb;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "jdotless+circumflexcomb";
+};
+width = 239;
+}
+);
+unicode = 309;
+}

@@ -1,0 +1,74 @@
+{
+glyphname = scedilla;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (241.49,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 39D9E1CF;
+};
+ref = s;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+alignment = -1;
+attr = {
+identifier = FED1B01B;
+};
+pos = (-18,0);
+ref = cedilla;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 498;
+},
+{
+anchors = (
+{
+name = top;
+pos = (245.66,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 3E5884D8;
+};
+ref = s;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+alignment = -1;
+attr = {
+identifier = 7311DE24;
+};
+pos = (-12,0);
+ref = cedilla;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 502;
+}
+);
+unicode = 351;
+}

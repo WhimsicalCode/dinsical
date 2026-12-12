@@ -1,0 +1,114 @@
+{
+glyphname = Egrave;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = A1B09B7F;
+};
+ref = E;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 39AF46DB;
+};
+pos = (298,177);
+ref = gravecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 65;
+},
+{
+position = 314;
+width = 64;
+},
+{
+position = 615;
+width = 65;
+}
+);
+vhints = (
+{
+position = 79;
+width = 72;
+}
+);
+};
+};
+width = 570;
+},
+{
+anchors = (
+{
+name = top;
+pos = (263.075,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = A05989DB;
+};
+ref = E;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 91ADEC20;
+};
+pos = (295,166);
+ref = gravecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 113;
+},
+{
+position = 287;
+width = 113;
+},
+{
+position = 568;
+width = 113;
+}
+);
+vhints = (
+{
+position = 58;
+width = 130;
+}
+);
+};
+};
+width = 574;
+}
+);
+unicode = 200;
+}

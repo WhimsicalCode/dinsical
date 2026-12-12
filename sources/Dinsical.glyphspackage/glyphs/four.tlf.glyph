@@ -1,0 +1,37 @@
+{
+glyphname = four.tlf;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = D4D0BF35;
+};
+ref = four;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 542;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 0DF7EF02;
+};
+ref = four;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 556;
+}
+);
+}

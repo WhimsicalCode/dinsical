@@ -1,0 +1,68 @@
+{
+glyphname = cedilla;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(172,-150,l),
+(256,-150,l),
+(312,12,l),
+(239,12,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -148;
+width = 160;
+}
+);
+vhints = (
+{
+position = 186;
+width = 121;
+}
+);
+};
+};
+width = 492;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(147,-155,l),
+(265,-155,l),
+(321,13,l),
+(219,13,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -154;
+width = 166;
+}
+);
+vhints = (
+{
+position = 154;
+width = 164;
+}
+);
+};
+};
+width = 492;
+}
+);
+unicode = 184;
+}

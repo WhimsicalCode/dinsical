@@ -1,0 +1,72 @@
+{
+glyphname = ubreve;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (265.298,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 8EB270BC;
+};
+ref = u;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = A73733A9;
+};
+pos = (265,0);
+ref = brevecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 538;
+},
+{
+anchors = (
+{
+name = top;
+pos = (266.132,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 904BBE8A;
+};
+ref = u;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = E5C76A19;
+};
+pos = (268,0);
+ref = brevecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 542;
+}
+);
+unicode = 365;
+}

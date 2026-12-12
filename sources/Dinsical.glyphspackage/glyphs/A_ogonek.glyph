@@ -1,0 +1,74 @@
+{
+glyphname = Aogonek;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (302.788,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 0ED84BA9;
+};
+ref = A;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+alignment = -1;
+attr = {
+identifier = 688F8FA6;
+};
+pos = (183,0);
+ref = ogonek;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 627;
+},
+{
+anchors = (
+{
+name = top;
+pos = (307.792,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 0A836589;
+};
+ref = A;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+alignment = -1;
+attr = {
+identifier = 4B0C2CDA;
+};
+pos = (157,0);
+ref = ogonek;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 633;
+}
+);
+unicode = 260;
+}

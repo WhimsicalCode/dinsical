@@ -1,0 +1,58 @@
+{
+glyphname = ecaron;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (250.788,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = e;
+},
+{
+pos = (256,0);
+ref = caroncmb;
+}
+);
+width = 509;
+},
+{
+anchors = (
+{
+name = top;
+pos = (255.792,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 4A1C2C4D;
+};
+ref = e;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = AFCC122E;
+};
+pos = (259,13);
+ref = caroncmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 514;
+}
+);
+unicode = 283;
+}

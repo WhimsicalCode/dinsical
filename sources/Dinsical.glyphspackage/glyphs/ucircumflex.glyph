@@ -1,0 +1,120 @@
+{
+glyphname = ucircumflex;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (255.298,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 4A0CFE23;
+};
+ref = u;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = "13165147";
+};
+pos = (265,0);
+ref = circumflexcomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -6;
+width = 60;
+},
+{
+position = 480;
+width = 19;
+}
+);
+vhints = (
+{
+position = 74;
+width = 66;
+},
+{
+position = 373;
+width = 67;
+}
+);
+};
+};
+width = 538;
+},
+{
+anchors = (
+{
+name = top;
+pos = (256.132,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = DF4ED944;
+};
+ref = u;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = F617E5E5;
+};
+pos = (268,0);
+ref = circumflexcomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -6;
+width = 108;
+},
+{
+position = 492;
+width = 19;
+}
+);
+vhints = (
+{
+position = 53;
+width = 122;
+},
+{
+position = 337;
+width = 122;
+}
+);
+};
+};
+width = 542;
+}
+);
+unicode = 251;
+}

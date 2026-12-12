@@ -1,0 +1,30 @@
+{
+glyphname = three.osf;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = F8DCC2BF;
+};
+ref = three.tosf;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 512;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = three.tosf;
+}
+);
+width = 512;
+}
+);
+}

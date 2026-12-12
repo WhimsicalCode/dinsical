@@ -1,0 +1,60 @@
+{
+glyphname = Tdotbelow;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = E69A2B62;
+};
+ref = T;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = F8CB486A;
+};
+pos = (245,0);
+ref = dotbelowcomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 521;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 45AF0A75;
+};
+ref = T;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 2B20B66A;
+};
+pos = (251,0);
+ref = dotbelowcomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 525;
+}
+);
+unicode = 7788;
+}

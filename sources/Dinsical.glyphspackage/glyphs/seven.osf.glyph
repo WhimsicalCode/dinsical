@@ -1,0 +1,37 @@
+{
+glyphname = seven.osf;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 14B799F3;
+};
+ref = seven.tosf;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 512;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 7442EE8B;
+};
+ref = seven.tosf;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 512;
+}
+);
+}

@@ -1,0 +1,14 @@
+{
+glyphname = nonmarkingreturn;
+layers = (
+{
+layerId = m001;
+width = 217;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+width = 226;
+}
+);
+unicode = 13;
+}

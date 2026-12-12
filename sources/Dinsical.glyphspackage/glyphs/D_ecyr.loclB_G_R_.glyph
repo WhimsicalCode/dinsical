@@ -1,0 +1,61 @@
+{
+glyphname = Decyr.loclBGR;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+pos = (31,0);
+ref = Elcyr.loclBGR;
+},
+{
+closed = 1;
+nodes = (
+(10,-164,l),
+(102,-164,l),
+(102,0,l),
+(560,0,l),
+(560,-164,l),
+(652,-164,l),
+(652,81,l),
+(10,81,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=10";
+com.fontlab.metricsRight = "=10";
+com.fontlab.recipe = Decyr;
+};
+width = 661;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+pos = (38,0);
+ref = Elcyr.loclBGR;
+},
+{
+closed = 1;
+nodes = (
+(11,-164,l),
+(146,-164,l),
+(146,0,l),
+(543,0,l),
+(543,-164,l),
+(680,-164,l),
+(680,119,l),
+(11,119,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=10";
+com.fontlab.metricsRight = "=10";
+com.fontlab.recipe = Decyr;
+};
+width = 691;
+}
+);
+}

@@ -1,0 +1,26 @@
+{
+glyphname = sevensuperior;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+pos = (0,420);
+ref = seven.dnom;
+}
+);
+width = 346;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+pos = (0,420);
+ref = seven.dnom;
+}
+);
+width = 360;
+}
+);
+unicode = 8311;
+}

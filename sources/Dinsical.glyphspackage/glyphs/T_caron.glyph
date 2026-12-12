@@ -1,0 +1,60 @@
+{
+glyphname = Tcaron;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 60727BEC;
+};
+ref = T;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = E7BF8361;
+};
+pos = (246,180);
+ref = caroncmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 521;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 029B6630;
+};
+ref = T;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 150DD3AD;
+};
+pos = (251,180);
+ref = caroncmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 525;
+}
+);
+unicode = 356;
+}

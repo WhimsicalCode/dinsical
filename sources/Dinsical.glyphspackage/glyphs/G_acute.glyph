@@ -1,0 +1,32 @@
+{
+glyphname = Gacute;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = G;
+},
+{
+pos = (301,181);
+ref = acutecomb;
+}
+);
+width = 595;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = G;
+},
+{
+pos = (307,168);
+ref = acutecomb;
+}
+);
+width = 604;
+}
+);
+unicode = 500;
+}

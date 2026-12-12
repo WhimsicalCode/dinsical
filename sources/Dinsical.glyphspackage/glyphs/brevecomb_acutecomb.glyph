@@ -1,0 +1,39 @@
+{
+category = Mark;
+glyphname = brevecomb_acutecomb;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = brevecomb;
+},
+{
+pos = (0,179);
+ref = acutecomb;
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = top;
+pos = (0,629);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+alignment = 1;
+ref = brevecomb;
+},
+{
+pos = (0,171);
+ref = acutecomb;
+}
+);
+width = 0;
+}
+);
+}

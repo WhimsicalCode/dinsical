@@ -1,0 +1,30 @@
+{
+glyphname = nine.tlf;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 8A677F7B;
+};
+ref = nine;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 542;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = nine;
+}
+);
+width = 556;
+}
+);
+}

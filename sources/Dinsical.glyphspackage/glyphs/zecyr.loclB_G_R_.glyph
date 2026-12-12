@@ -1,0 +1,35 @@
+{
+glyphname = zecyr.loclBGR;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = zecyr;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.metricsLeft = "=zecyr";
+com.fontlab.metricsRight = "=zecyr";
+com.fontlab.recipe = zecyr;
+};
+width = 484;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = zecyr;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.metricsLeft = "=zecyr";
+com.fontlab.metricsRight = "=zecyr";
+com.fontlab.recipe = zecyr;
+};
+width = 521;
+}
+);
+}

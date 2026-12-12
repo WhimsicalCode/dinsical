@@ -1,0 +1,52 @@
+{
+glyphname = abreve;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = a;
+},
+{
+pos = (249,0);
+ref = brevecomb;
+}
+);
+width = 511;
+},
+{
+anchors = (
+{
+name = top;
+pos = (250.132,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = AA6AF3D2;
+};
+ref = a;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 764A7201;
+};
+pos = (250,0);
+ref = brevecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 521;
+}
+);
+unicode = 259;
+}

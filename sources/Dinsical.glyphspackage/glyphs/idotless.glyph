@@ -1,0 +1,96 @@
+{
+glyphname = idotless;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (119,0);
+},
+{
+name = top;
+pos = (119,499);
+}
+);
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(76,0,l),
+(162,0,l),
+(162,504,l),
+(76,504,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 480;
+width = 19;
+}
+);
+vhints = (
+{
+position = 84;
+width = 67;
+}
+);
+};
+};
+width = 239;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (124,0);
+},
+{
+name = top;
+pos = (124,512);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(60,0,l),
+(188,0,l),
+(188,514,l),
+(60,514,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 492;
+width = 19;
+}
+);
+vhints = (
+{
+position = 63;
+width = 121;
+}
+);
+};
+};
+width = 249;
+}
+);
+unicode = 305;
+}

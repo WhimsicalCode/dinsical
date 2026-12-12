@@ -1,0 +1,77 @@
+{
+color = (153,255,255,255);
+glyphname = Iocyr;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (292.828,676.894);
+},
+{
+name = b.cedilla;
+pos = (506.318,0);
+},
+{
+name = bottom;
+pos = (293.126,-83);
+},
+{
+name = top;
+pos = (271,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+pos = (293,174);
+ref = dieresiscmb;
+},
+{
+ref = E;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "Iecyr+dieresiscmb";
+};
+width = 552;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (281.151,679.396);
+},
+{
+name = b.cedilla;
+pos = (498.811,0);
+},
+{
+name = bottom;
+pos = (282.283,-83);
+},
+{
+name = top;
+pos = (271,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+pos = (281,166);
+ref = dieresiscmb;
+},
+{
+ref = E;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "Iecyr+dieresiscmb";
+};
+width = 531;
+}
+);
+unicode = 1025;
+}

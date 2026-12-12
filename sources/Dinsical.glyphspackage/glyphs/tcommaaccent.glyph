@@ -1,0 +1,32 @@
+{
+glyphname = tcommaaccent;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = t;
+},
+{
+pos = (205,0);
+ref = commaaccentcomb;
+}
+);
+width = 361;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = t;
+},
+{
+pos = (209,0);
+ref = commaaccentcomb;
+}
+);
+width = 370;
+}
+);
+unicode = 539;
+}

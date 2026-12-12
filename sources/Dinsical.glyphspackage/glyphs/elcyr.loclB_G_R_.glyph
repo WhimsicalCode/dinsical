@@ -1,0 +1,51 @@
+{
+glyphname = elcyr.loclBGR;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(12,0,l),
+(103,0,l),
+(228,380,l),
+(354,0,l),
+(446,0,l),
+(266,504,l),
+(191,504,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=v";
+com.fontlab.metricsRight = "=v";
+com.fontlab.recipe = elcyr;
+};
+width = 458;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(8,0,l),
+(146,0,l),
+(243,319,l),
+(345,0,l),
+(482,0,l),
+(297,514,l),
+(192,514,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=v";
+com.fontlab.metricsRight = "=v";
+com.fontlab.recipe = elcyr;
+};
+width = 490;
+}
+);
+}

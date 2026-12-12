@@ -1,0 +1,28 @@
+{
+glyphname = schwa;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+angle = 180;
+pos = (509,499);
+ref = e;
+}
+);
+width = 509;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+angle = 180;
+pos = (514,512);
+ref = e;
+}
+);
+width = 514;
+}
+);
+unicode = 601;
+}

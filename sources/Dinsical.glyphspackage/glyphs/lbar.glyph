@@ -1,0 +1,42 @@
+{
+glyphname = lbar;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = l;
+},
+{
+closed = 1;
+nodes = (
+(15,304,l),
+(254,304,l),
+(254,385,l),
+(15,385,l)
+);
+}
+);
+width = 298;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = l;
+},
+{
+closed = 1;
+nodes = (
+(8,291,l),
+(270,291,l),
+(270,411,l),
+(8,411,l)
+);
+}
+);
+width = 310;
+}
+);
+unicode = 410;
+}

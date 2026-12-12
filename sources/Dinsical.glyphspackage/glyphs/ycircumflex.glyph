@@ -1,0 +1,44 @@
+{
+glyphname = ycircumflex;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (237.576,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = y;
+},
+{
+pos = (244,0);
+ref = circumflexcomb;
+}
+);
+width = 483;
+},
+{
+anchors = (
+{
+name = top;
+pos = (247.585,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = y;
+},
+{
+pos = (250,0);
+ref = circumflexcomb;
+}
+);
+width = 499;
+}
+);
+unicode = 375;
+}

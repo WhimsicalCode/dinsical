@@ -1,0 +1,46 @@
+{
+glyphname = uogonek;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (265.298,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = u;
+},
+{
+alignment = -1;
+pos = (51,0);
+ref = ogonek;
+}
+);
+width = 523;
+},
+{
+anchors = (
+{
+name = top;
+pos = (266.132,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = u;
+},
+{
+alignment = -1;
+pos = (35,0);
+ref = ogonek;
+}
+);
+width = 542;
+}
+);
+unicode = 371;
+}

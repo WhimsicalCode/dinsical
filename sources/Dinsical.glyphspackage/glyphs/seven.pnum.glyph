@@ -1,0 +1,69 @@
+{
+glyphname = seven.pnum;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(91,0,l),
+(183,0,l),
+(407,599,l),
+(407,680,l),
+(36,680,l),
+(36,599,l),
+(319,599,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 615;
+width = 65;
+}
+);
+};
+};
+width = 443;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(87,0,l),
+(223,0,l),
+(435,562,l),
+(435,680,l),
+(30,680,l),
+(30,562,l),
+(301,562,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 568;
+width = 113;
+}
+);
+};
+};
+width = 462;
+}
+);
+}

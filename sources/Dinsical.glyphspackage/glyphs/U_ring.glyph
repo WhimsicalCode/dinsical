@@ -1,0 +1,72 @@
+{
+glyphname = Uring;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (312.318,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 5542289E;
+};
+ref = U;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = E1A5D0BE;
+};
+pos = (311,181);
+ref = ringcmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 622;
+},
+{
+anchors = (
+{
+name = top;
+pos = (304.811,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = F0991843;
+};
+ref = U;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = B9826168;
+};
+pos = (313,166);
+ref = ringcmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 627;
+}
+);
+unicode = 366;
+}

@@ -1,0 +1,46 @@
+{
+glyphname = dotbelowcomb;
+layers = (
+{
+anchors = (
+{
+name = _bottom;
+}
+);
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(-42,-172,l),
+(44,-172,l),
+(44,-86,l),
+(-42,-86,l)
+);
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _bottom;
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-64,-192,l),
+(62,-192,l),
+(62,-66,l),
+(-64,-66,l)
+);
+}
+);
+width = 0;
+}
+);
+unicode = 803;
+}

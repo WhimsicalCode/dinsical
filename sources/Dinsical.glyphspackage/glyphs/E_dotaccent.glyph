@@ -1,0 +1,72 @@
+{
+glyphname = Edotaccent;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (271,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 65E9B2A0;
+};
+ref = E;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = ACF8EE0E;
+};
+pos = (298,181);
+ref = dotaccentcmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 570;
+},
+{
+anchors = (
+{
+name = top;
+pos = (271,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 72A8B5FF;
+};
+ref = E;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 82D18845;
+};
+pos = (295,168);
+ref = dotaccentcmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 574;
+}
+);
+unicode = 278;
+}

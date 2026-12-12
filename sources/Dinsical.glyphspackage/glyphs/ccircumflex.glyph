@@ -1,0 +1,69 @@
+{
+color = (153,255,255,255);
+glyphname = ccircumflex;
+layers = (
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (228.894,0);
+},
+{
+name = bottom;
+pos = (227,-83);
+},
+{
+name = top;
+pos = (238.51,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = c;
+},
+{
+pos = (248,0);
+ref = circumflexcomb;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "c+circumflexcomb";
+};
+width = 460;
+},
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (231.396,0);
+},
+{
+name = bottom;
+pos = (227,-83);
+},
+{
+name = top;
+pos = (234.34,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = c;
+},
+{
+pos = (255,0);
+ref = circumflexcomb;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "c+circumflexcomb";
+};
+width = 467;
+}
+);
+unicode = 265;
+}

@@ -1,0 +1,32 @@
+{
+glyphname = Lacute;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = L;
+},
+{
+pos = (111,181);
+ref = acutecomb;
+}
+);
+width = 515;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = L;
+},
+{
+pos = (134,168);
+ref = acutecomb;
+}
+);
+width = 526;
+}
+);
+unicode = 313;
+}

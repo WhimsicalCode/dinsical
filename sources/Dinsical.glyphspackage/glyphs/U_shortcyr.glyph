@@ -1,0 +1,92 @@
+{
+glyphname = Ushortcyr;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (253.662,742.49);
+}
+);
+guides = (
+{
+angle = 90;
+name = h1;
+pos = (248,0);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 0E9E3225;
+};
+ref = Ucyr;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 4FEFDF3B;
+};
+pos = (254,243);
+ref = brevecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.recipe = "Ucyr+brevecomb";
+};
+width = 519;
+},
+{
+anchors = (
+{
+name = top;
+pos = (269.509,746.66);
+}
+);
+guides = (
+{
+angle = 90;
+name = h1;
+pos = (259,0);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 3397661E;
+};
+ref = Ucyr;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = B7A28C29;
+};
+pos = (270,235);
+ref = brevecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.recipe = "Ucyr+brevecomb";
+};
+width = 550;
+}
+);
+unicode = 1038;
+}

@@ -1,0 +1,60 @@
+{
+glyphname = Tcedilla;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 2C2329BF;
+};
+ref = T;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 2685DEF4;
+};
+pos = (-19,0);
+ref = cedillacmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 521;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 2CD60879;
+};
+ref = T;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 4521F351;
+};
+pos = (-17,0);
+ref = cedillacmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 525;
+}
+);
+unicode = 354;
+}

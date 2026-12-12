@@ -1,0 +1,58 @@
+{
+glyphname = Ygrave;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (261.682,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = Y;
+},
+{
+pos = (271,177);
+ref = gravecomb;
+}
+);
+width = 542;
+},
+{
+anchors = (
+{
+name = top;
+pos = (269.189,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 161C90C4;
+};
+ref = Y;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = FB8A32B5;
+};
+pos = (280,166);
+ref = gravecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 561;
+}
+);
+unicode = 7922;
+}

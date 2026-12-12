@@ -1,0 +1,110 @@
+{
+glyphname = onequarter;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = one.numr;
+},
+{
+pos = (346,0);
+ref = fraction;
+},
+{
+pos = (530,0);
+ref = four.dnom;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 74;
+width = 58;
+},
+{
+position = 661;
+width = 19;
+}
+);
+vhints = (
+{
+position = 97;
+width = 68;
+},
+{
+position = 582;
+width = 68;
+}
+);
+};
+};
+width = 876;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = one.numr;
+},
+{
+attr = {
+identifier = 64B8EA90;
+};
+pos = (360,0);
+ref = fraction;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = EA21CB2B;
+};
+pos = (570,0);
+ref = four.dnom;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 56;
+width = 88;
+},
+{
+position = 661;
+width = 19;
+}
+);
+vhints = (
+{
+position = 95;
+width = 102;
+},
+{
+position = 640;
+width = 101;
+}
+);
+};
+};
+width = 930;
+}
+);
+unicode = 188;
+}

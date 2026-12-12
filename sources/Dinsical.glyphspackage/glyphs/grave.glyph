@@ -1,0 +1,68 @@
+{
+glyphname = grave;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(335,566,l),
+(262,692,l),
+(157,692,l),
+(257,566,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 564;
+width = 123;
+}
+);
+vhints = (
+{
+position = 146;
+width = 180;
+}
+);
+};
+};
+width = 492;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(365,563,l),
+(306,695,l),
+(156,695,l),
+(251,563,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 579;
+width = 131;
+}
+);
+vhints = (
+{
+position = 125;
+width = 241;
+}
+);
+};
+};
+width = 492;
+}
+);
+unicode = 96;
+}

@@ -1,0 +1,92 @@
+{
+glyphname = K;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(70,0,l),
+(162,0,l),
+(162,189,l),
+(289,341,l),
+(491,0,l),
+(598,0,l),
+(349,413,l),
+(572,680,l),
+(460,680,l),
+(162,309,l),
+(162,680,l),
+(70,680,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 661;
+width = 19;
+}
+);
+vhints = (
+{
+position = 86;
+width = 72;
+}
+);
+};
+};
+width = 622;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(65,0,l),
+(203,0,l),
+(203,190,l),
+(290,297,l),
+(460,0,l),
+(620,0,l),
+(379,406,l),
+(604,680,l),
+(438,680,l),
+(203,370,l),
+(203,680,l),
+(65,680,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 661;
+width = 19;
+}
+);
+vhints = (
+{
+position = 65;
+width = 130;
+}
+);
+};
+};
+width = 639;
+}
+);
+unicode = 75;
+}

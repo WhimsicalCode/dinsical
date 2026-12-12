@@ -1,0 +1,32 @@
+{
+glyphname = Rdotbelow;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = R;
+},
+{
+pos = (308,0);
+ref = dotbelowcomb;
+}
+);
+width = 611;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = R;
+},
+{
+pos = (309,0);
+ref = dotbelowcomb;
+}
+);
+width = 618;
+}
+);
+unicode = 7770;
+}

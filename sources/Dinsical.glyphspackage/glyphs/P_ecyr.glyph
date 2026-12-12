@@ -1,0 +1,52 @@
+{
+glyphname = Pecyr;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(71,0,l),
+(163,0,l),
+(163,600,l),
+(451,600,l),
+(451,0,l),
+(543,0,l),
+(543,680,l),
+(71,680,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=H";
+com.fontlab.metricsRight = "=H";
+};
+width = 615;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(55,0,l),
+(193,0,l),
+(193,562,l),
+(411,562,l),
+(411,0,l),
+(547,0,l),
+(547,680,l),
+(55,680,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=H";
+com.fontlab.metricsRight = "=H";
+};
+width = 602;
+}
+);
+unicode = 1055;
+}

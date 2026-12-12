@@ -1,0 +1,81 @@
+{
+color = (153,255,255,255);
+glyphname = kjecyr;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (234.682,568.47);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = DB8ABC09;
+};
+ref = kacyr;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 204E68F0;
+};
+pos = (235,69);
+ref = acutecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "kacyr+acutecomb";
+};
+width = 500;
+},
+{
+anchors = (
+{
+name = top;
+pos = (242.189,580.981);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 732035EE;
+};
+ref = kacyr;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 1D9F838A;
+};
+pos = (242,69);
+ref = acutecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "kacyr+acutecomb";
+};
+width = 521;
+}
+);
+unicode = 1116;
+}

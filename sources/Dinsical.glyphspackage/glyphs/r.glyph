@@ -1,0 +1,120 @@
+{
+glyphname = r;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (211,499);
+}
+);
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(82,0,l),
+(166,0,l),
+(166,309,ls),
+(166,385,o),
+(209,432,o),
+(273,432,c),
+(299,432,o),
+(318,425,o),
+(352,404,c),
+(400,467,l),
+(379,493,o),
+(336,510,o),
+(297,510,cs),
+(240,510,o),
+(194,489,o),
+(166,440,c),
+(166,499,l),
+(82,499,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 444;
+width = 62;
+}
+);
+vhints = (
+{
+position = 84;
+width = 66;
+}
+);
+};
+};
+width = 414;
+},
+{
+anchors = (
+{
+name = top;
+pos = (215,512);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(63,0,l),
+(192,0,l),
+(192,301,ls),
+(192,362,o),
+(219,398,o),
+(271,398,cs),
+(299,398,o),
+(329,387,o),
+(350,370,c),
+(415,488,l),
+(391,512,o),
+(355,525,o),
+(315,523,c),
+(259,521,o),
+(211,498,o),
+(189,461,c),
+(189,512,l),
+(63,512,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 416;
+width = 108;
+},
+{
+position = 492;
+width = 19;
+}
+);
+vhints = (
+{
+position = 63;
+width = 122;
+}
+);
+};
+};
+width = 421;
+}
+);
+unicode = 114;
+}

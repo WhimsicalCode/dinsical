@@ -1,0 +1,42 @@
+{
+glyphname = lslash;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = l;
+},
+{
+closed = 1;
+nodes = (
+(14,307,l),
+(229,402,l),
+(229,481,l),
+(14,386,l)
+);
+}
+);
+width = 298;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = l;
+},
+{
+closed = 1;
+nodes = (
+(-7,262,l),
+(275,395,l),
+(275,511,l),
+(-7,377,l)
+);
+}
+);
+width = 310;
+}
+);
+unicode = 322;
+}

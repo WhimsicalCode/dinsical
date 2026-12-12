@@ -1,0 +1,62 @@
+{
+glyphname = emcyr;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(67,0,l),
+(152,0,l),
+(152,377,l),
+(313,73,l),
+(367,73,l),
+(525,377,l),
+(525,0,l),
+(611,0,l),
+(611,504,l),
+(511,504,l),
+(339,188,l),
+(167,504,l),
+(67,504,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=n";
+com.fontlab.metricsRight = "=|n";
+};
+width = 678;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(50,0,l),
+(178,0,l),
+(178,337,l),
+(320,73,l),
+(391,73,l),
+(532,337,l),
+(532,0,l),
+(660,0,l),
+(660,514,l),
+(495,514,l),
+(354,252,l),
+(215,514,l),
+(50,514,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=n";
+com.fontlab.metricsRight = "=|n";
+};
+width = 710;
+}
+);
+unicode = 1084;
+}

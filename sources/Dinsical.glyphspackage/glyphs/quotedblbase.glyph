@@ -1,0 +1,32 @@
+{
+glyphname = quotedblbase;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = comma;
+},
+{
+pos = (154,0);
+ref = comma;
+}
+);
+width = 330;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = comma;
+},
+{
+pos = (196,0);
+ref = comma;
+}
+);
+width = 388;
+}
+);
+unicode = 8222;
+}

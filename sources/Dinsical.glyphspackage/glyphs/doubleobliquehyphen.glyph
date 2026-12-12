@@ -1,0 +1,54 @@
+{
+glyphname = doubleobliquehyphen;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(79,260,l),
+(457,397,l),
+(429,474,l),
+(52,336,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(79,70,l),
+(457,207,l),
+(430,283,l),
+(52,145,l)
+);
+}
+);
+width = 508;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(79,248,l),
+(483,395,l),
+(444,504,l),
+(39,357,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(79,39,l),
+(483,186,l),
+(444,295,l),
+(39,149,l)
+);
+}
+);
+width = 522;
+}
+);
+unicode = 11799;
+}

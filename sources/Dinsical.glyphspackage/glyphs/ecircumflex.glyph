@@ -1,0 +1,100 @@
+{
+glyphname = ecircumflex;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (249.788,507.788);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = e;
+},
+{
+pos = (256,0);
+ref = circumflexcomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -6;
+width = 60;
+},
+{
+position = 237;
+width = 50;
+},
+{
+position = 445;
+width = 61;
+}
+);
+vhints = (
+{
+position = 58;
+width = 67;
+},
+{
+position = 370;
+width = 67;
+}
+);
+};
+};
+width = 509;
+},
+{
+anchors = (
+{
+name = top;
+pos = (254.792,512.792);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = e;
+},
+{
+pos = (259,0);
+ref = circumflexcomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -6;
+width = 105;
+},
+{
+position = 219;
+width = 84;
+},
+{
+position = 414;
+width = 105;
+}
+);
+vhints = (
+{
+position = 44;
+width = 121;
+},
+{
+position = 342;
+width = 122;
+}
+);
+};
+};
+width = 514;
+}
+);
+unicode = 234;
+}

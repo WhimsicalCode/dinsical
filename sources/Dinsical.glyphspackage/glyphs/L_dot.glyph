@@ -1,0 +1,32 @@
+{
+glyphname = Ldot;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = L;
+},
+{
+pos = (232,69);
+ref = periodcentered;
+}
+);
+width = 515;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = L;
+},
+{
+pos = (233,73);
+ref = periodcentered;
+}
+);
+width = 526;
+}
+);
+unicode = 319;
+}

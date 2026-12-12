@@ -1,0 +1,35 @@
+{
+glyphname = three;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+alignment = -1;
+attr = {
+identifier = 39D23B63;
+};
+pos = (22,0);
+ref = three.pnum;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 542;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+alignment = -1;
+pos = (26,0);
+ref = three.pnum;
+}
+);
+width = 556;
+}
+);
+unicode = 51;
+}

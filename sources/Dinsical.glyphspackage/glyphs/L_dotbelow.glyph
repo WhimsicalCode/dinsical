@@ -1,0 +1,32 @@
+{
+glyphname = Ldotbelow;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = L;
+},
+{
+pos = (306,0);
+ref = dotbelowcomb;
+}
+);
+width = 515;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = L;
+},
+{
+pos = (294,0);
+ref = dotbelowcomb;
+}
+);
+width = 526;
+}
+);
+unicode = 7734;
+}

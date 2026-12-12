@@ -1,0 +1,34 @@
+{
+glyphname = ohorntilde;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = ohorn;
+},
+{
+alignment = -1;
+pos = (206,-4);
+ref = tildecomb;
+}
+);
+width = 491;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = ohorn;
+},
+{
+alignment = -1;
+pos = (175,-2);
+ref = tildecomb;
+}
+);
+width = 506;
+}
+);
+unicode = 7905;
+}

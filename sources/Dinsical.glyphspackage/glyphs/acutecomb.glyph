@@ -1,0 +1,80 @@
+{
+glyphname = acutecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (0,499);
+}
+);
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(-33,566,l),
+(32,566,l),
+(118,692,l),
+(29,692,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 564;
+width = 123;
+}
+);
+vhints = (
+{
+position = -74;
+width = 181;
+}
+);
+};
+};
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (0,512);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-56,563,l),
+(54,563,l),
+(145,695,l),
+(2,695,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 579;
+width = 131;
+}
+);
+vhints = (
+{
+position = -91;
+width = 241;
+}
+);
+};
+};
+width = 0;
+}
+);
+unicode = 769;
+}

@@ -1,0 +1,78 @@
+{
+glyphname = Njecyr;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = H;
+},
+{
+closed = 1;
+nodes = (
+(512,0,l),
+(696,0,ls),
+(834,0,o),
+(916,70,o),
+(916,201,cs),
+(916,315,o),
+(833,397,o),
+(696,397,cs),
+(512,397,l),
+(512,315,l),
+(691,315,ls),
+(778,315,o),
+(824,268,o),
+(824,201,cs),
+(824,119,o),
+(779,81,o),
+(690,81,cs),
+(512,81,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=H";
+com.fontlab.metricsRight = "=Softcyr";
+};
+width = 975;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = H;
+},
+{
+closed = 1;
+nodes = (
+(513,0,l),
+(659,0,ls),
+(801,0,o),
+(886,83,o),
+(886,218,cs),
+(886,347,o),
+(799,427,o),
+(658,427,cs),
+(513,427,l),
+(513,308,l),
+(655,308,ls),
+(714,308,o),
+(750,275,o),
+(750,218,cs),
+(750,155,o),
+(716,119,o),
+(655,119,cs),
+(513,119,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=H";
+com.fontlab.metricsRight = "=Softcyr";
+};
+width = 932;
+}
+);
+unicode = 1034;
+}

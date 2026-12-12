@@ -1,0 +1,68 @@
+{
+glyphname = dotaccent;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(203,583,l),
+(292,583,l),
+(292,674,l),
+(203,674,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 581;
+width = 88;
+}
+);
+vhints = (
+{
+position = 211;
+width = 71;
+}
+);
+};
+};
+width = 492;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(182,588,l),
+(317,588,l),
+(317,687,l),
+(182,687,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 587;
+width = 98;
+}
+);
+vhints = (
+{
+position = 184;
+width = 125;
+}
+);
+};
+};
+width = 492;
+}
+);
+unicode = 729;
+}

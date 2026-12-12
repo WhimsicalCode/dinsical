@@ -1,0 +1,78 @@
+{
+glyphname = tilde;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (245.702,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+pos = (246,0);
+ref = tildecomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 562;
+width = 58;
+},
+{
+position = 599;
+width = 59;
+}
+);
+vhints = (
+{
+position = 124;
+width = 243;
+}
+);
+};
+};
+width = 492;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (244.868,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+pos = (245,0);
+ref = tildecomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 574;
+width = 92;
+},
+{
+position = 612;
+width = 92;
+}
+);
+vhints = (
+{
+position = 107;
+width = 278;
+}
+);
+};
+};
+width = 492;
+}
+);
+unicode = 732;
+}

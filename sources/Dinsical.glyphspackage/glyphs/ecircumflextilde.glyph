@@ -1,0 +1,32 @@
+{
+glyphname = ecircumflextilde;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = e;
+},
+{
+pos = (256,0);
+ref = circumflexcomb_tildecomb;
+}
+);
+width = 509;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = e;
+},
+{
+pos = (259,0);
+ref = circumflexcomb_tildecomb;
+}
+);
+width = 514;
+}
+);
+unicode = 7877;
+}

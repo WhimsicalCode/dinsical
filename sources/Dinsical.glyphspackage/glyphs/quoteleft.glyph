@@ -1,0 +1,68 @@
+{
+glyphname = quoteleft;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(47,467,l),
+(129,467,l),
+(129,716,l),
+(47,643,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 488;
+width = 226;
+}
+);
+vhints = (
+{
+position = 52;
+width = 65;
+}
+);
+};
+};
+width = 176;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(36,418,l),
+(157,418,l),
+(157,722,l),
+(36,619,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 426;
+width = 295;
+}
+);
+vhints = (
+{
+position = 38;
+width = 115;
+}
+);
+};
+};
+width = 192;
+}
+);
+unicode = 8216;
+}

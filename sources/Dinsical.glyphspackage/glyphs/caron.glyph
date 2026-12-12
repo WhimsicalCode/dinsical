@@ -1,0 +1,74 @@
+{
+glyphname = caron;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(212,558,l),
+(279,558,l),
+(391,701,l),
+(317,701,l),
+(246,613,l),
+(175,701,l),
+(101,701,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 555;
+width = 141;
+}
+);
+vhints = (
+{
+position = 114;
+width = 265;
+}
+);
+};
+};
+width = 492;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(199,563,l),
+(292,563,l),
+(411,712,l),
+(311,712,l),
+(246,637,l),
+(182,712,l),
+(81,712,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 562;
+width = 148;
+}
+);
+vhints = (
+{
+position = 88;
+width = 316;
+}
+);
+};
+};
+width = 492;
+}
+);
+unicode = 711;
+}

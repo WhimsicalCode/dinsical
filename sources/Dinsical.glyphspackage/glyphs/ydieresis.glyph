@@ -1,0 +1,100 @@
+{
+glyphname = ydieresis;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (231.172,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = y;
+},
+{
+pos = (244,0);
+ref = dieresiscmb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -150;
+width = 62;
+},
+{
+position = 480;
+width = 19;
+},
+{
+position = 569;
+width = 85;
+}
+);
+vhints = (
+{
+position = 93;
+width = 75;
+},
+{
+position = 262;
+width = 75;
+}
+);
+};
+};
+width = 483;
+},
+{
+anchors = (
+{
+name = top;
+pos = (242.849,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = y;
+},
+{
+pos = (250,-2);
+ref = dieresiscmb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -152;
+width = 110;
+},
+{
+position = 492;
+width = 19;
+},
+{
+position = 578;
+width = 114;
+}
+);
+vhints = (
+{
+position = 89;
+width = 106;
+},
+{
+position = 279;
+width = 105;
+}
+);
+};
+};
+width = 499;
+}
+);
+unicode = 255;
+}

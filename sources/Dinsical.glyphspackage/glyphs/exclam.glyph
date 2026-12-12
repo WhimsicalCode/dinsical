@@ -1,0 +1,102 @@
+{
+glyphname = exclam;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(110,205,l),
+(178,205,l),
+(195,680,l),
+(93,680,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(93,0,l),
+(195,0,l),
+(195,103,l),
+(93,103,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 91;
+},
+{
+position = 661;
+width = 19;
+}
+);
+vhints = (
+{
+position = 97;
+width = 88;
+},
+{
+position = 113;
+width = 56;
+}
+);
+};
+};
+width = 288;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(104,231,l),
+(199,231,l),
+(225,680,l),
+(79,680,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(85,0,l),
+(220,0,l),
+(220,133,l),
+(85,133,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 128;
+},
+{
+position = 661;
+width = 19;
+}
+);
+vhints = (
+{
+position = 86;
+width = 130;
+},
+{
+position = 105;
+width = 91;
+}
+);
+};
+};
+width = 304;
+}
+);
+unicode = 33;
+}

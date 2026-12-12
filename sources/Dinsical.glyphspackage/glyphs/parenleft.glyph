@@ -1,0 +1,76 @@
+{
+glyphname = parenleft;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(176,-83,c),
+(242,-83,l),
+(175,41,o),
+(139,184,o),
+(139,323,cs),
+(139,462,o),
+(174,604,o),
+(242,729,c),
+(177,729,l),
+(94,605,o),
+(53,468,o),
+(53,323,cs),
+(53,180,o),
+(94,43,o)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+vhints = (
+{
+position = 58;
+width = 68;
+}
+);
+};
+};
+width = 294;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(172,-83,c),
+(268,-83,l),
+(205,40,o),
+(170,183,o),
+(170,323,cs),
+(170,464,o),
+(202,605,o),
+(268,729,c),
+(173,729,l),
+(87,609,o),
+(42,473,o),
+(42,323,cs),
+(42,176,o),
+(87,39,o)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+vhints = (
+{
+position = 44;
+width = 121;
+}
+);
+};
+};
+width = 311;
+}
+);
+unicode = 40;
+}

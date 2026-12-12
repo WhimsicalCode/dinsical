@@ -1,0 +1,61 @@
+{
+color = (153,255,255,255);
+glyphname = ocyr;
+layers = (
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (230.106,0);
+},
+{
+name = bottom;
+pos = (257.298,-83);
+},
+{
+name = top;
+pos = (257.298,568.47);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = o;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "o%";
+};
+width = 491;
+},
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (227.604,0);
+},
+{
+name = bottom;
+pos = (258.132,-83);
+},
+{
+name = top;
+pos = (258.132,580.981);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = o;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "o%";
+};
+width = 506;
+}
+);
+unicode = 1086;
+}

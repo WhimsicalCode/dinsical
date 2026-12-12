@@ -1,0 +1,44 @@
+{
+glyphname = obarredcyrillic;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (256,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (62,-87);
+ref = hyphen;
+}
+);
+width = 491;
+},
+{
+anchors = (
+{
+name = top;
+pos = (256,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = o;
+},
+{
+pos = (73,-81);
+ref = hyphen;
+}
+);
+width = 506;
+}
+);
+unicode = 1257;
+}

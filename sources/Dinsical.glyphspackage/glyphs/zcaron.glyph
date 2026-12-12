@@ -1,0 +1,86 @@
+{
+glyphname = zcaron;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (223.702,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 9FCF6140;
+};
+ref = z;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+pos = (231,0);
+ref = caroncmb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 63;
+},
+{
+position = 438;
+width = 62;
+}
+);
+};
+};
+width = 462;
+},
+{
+anchors = (
+{
+name = top;
+pos = (222.868,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 4B0B83AB;
+};
+ref = z;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+pos = (233,13);
+ref = caroncmb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 102;
+},
+{
+position = 410;
+width = 102;
+}
+);
+};
+};
+width = 465;
+}
+);
+unicode = 382;
+}

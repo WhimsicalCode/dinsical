@@ -1,0 +1,7 @@
+fontmake==3.12.2
+gftools==0.10.10
+skia-pathops==0.9.2
+statmake==2.0.1
+fontparts
+fonttools[woff]
+xmltodict

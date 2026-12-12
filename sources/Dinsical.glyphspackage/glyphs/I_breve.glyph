@@ -1,0 +1,83 @@
+{
+color = (153,255,255,255);
+glyphname = Ibreve;
+layers = (
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (170.834,0);
+},
+{
+name = bottom;
+pos = (124.086,-83);
+},
+{
+name = top;
+pos = (123.384,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 0FD5E4BB;
+};
+ref = I;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = F47D262C;
+};
+pos = (123,181);
+ref = brevecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "I+brevecomb";
+};
+width = 246;
+},
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (198.358,0);
+},
+{
+name = bottom;
+pos = (129.925,-83);
+},
+{
+name = top;
+pos = (130.057,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = I;
+},
+{
+pos = (133,168);
+ref = brevecomb;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "I+brevecomb";
+};
+width = 266;
+}
+);
+unicode = 300;
+}

@@ -1,0 +1,116 @@
+{
+glyphname = zhecyr;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (710.452,552.938);
+}
+);
+guides = (
+{
+angle = 90;
+name = vertical;
+pos = (263,0);
+},
+{
+name = horizontal;
+pos = (0,499);
+},
+{
+angle = 90;
+name = vertical;
+pos = (748,0);
+},
+{
+name = horizontal;
+pos = (0,499);
+}
+);
+layerId = m001;
+shapes = (
+{
+pos = (282,0);
+ref = kacyr;
+},
+{
+closed = 1;
+nodes = (
+(12,0,l),
+(116,0,l),
+(268,227,l),
+(375,227,l),
+(375,303,l),
+(287,303,l),
+(139,504,l),
+(36,504,l),
+(204,286,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=|kacyr";
+com.fontlab.metricsRight = "=kacyr";
+com.fontlab.recipe = "k_k%";
+};
+width = 783;
+},
+{
+anchors = (
+{
+name = top;
+pos = (605.358,703.906);
+}
+);
+guides = (
+{
+angle = 90;
+name = vertical;
+pos = (111,0);
+},
+{
+name = horizontal;
+pos = (0,680);
+},
+{
+angle = 90;
+name = vertical;
+pos = (622,0);
+},
+{
+name = horizontal;
+pos = (0,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+pos = (291,0);
+ref = kacyr;
+},
+{
+closed = 1;
+nodes = (
+(8,0,l),
+(165,0,l),
+(281,213,l),
+(389,213,l),
+(389,324,l),
+(320,324,l),
+(185,514,l),
+(30,514,l),
+(183,311,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=|kacyr";
+com.fontlab.metricsRight = "=kacyr";
+com.fontlab.recipe = "k_k%";
+};
+width = 813;
+}
+);
+unicode = 1078;
+}

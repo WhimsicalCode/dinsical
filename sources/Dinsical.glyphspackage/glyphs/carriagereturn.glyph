@@ -1,0 +1,71 @@
+{
+glyphname = carriagereturn;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(291,497,l),
+(92,298,l),
+(291,99,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(827,261,l),
+(827,335,l),
+(230,335,l),
+(230,261,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(828,261,l),
+(828,680,l),
+(754,680,l),
+(754,261,l)
+);
+}
+);
+width = 921;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(342,490,l),
+(92,247,l),
+(342,3,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(869,177,l),
+(869,315,l),
+(260,315,l),
+(260,177,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(872,177,l),
+(872,629,l),
+(736,629,l),
+(736,177,l)
+);
+}
+);
+width = 964;
+}
+);
+metricLeft = leftArrow;
+unicode = 8629;
+}

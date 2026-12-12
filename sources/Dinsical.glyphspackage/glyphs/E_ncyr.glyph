@@ -1,0 +1,60 @@
+{
+color = (153,255,255,255);
+glyphname = Encyr;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (315.404,-83);
+},
+{
+name = top;
+pos = (315.106,742.49);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 62A902B5;
+};
+ref = H;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "H%";
+};
+width = 624;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (313.736,-83);
+},
+{
+name = top;
+pos = (312.604,746.66);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = H;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "H%";
+};
+width = 629;
+}
+);
+unicode = 1053;
+}

@@ -1,0 +1,102 @@
+{
+glyphname = Adieresis;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (313,181);
+ref = dieresiscmb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 164;
+width = 61;
+},
+{
+position = 661;
+width = 19;
+},
+{
+position = 749;
+width = 85;
+}
+);
+vhints = (
+{
+position = 163;
+width = 75;
+},
+{
+position = 331;
+width = 75;
+}
+);
+};
+};
+width = 627;
+},
+{
+anchors = (
+{
+name = top;
+pos = (307.792,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = A;
+},
+{
+pos = (317,166);
+ref = dieresiscmb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 132;
+width = 108;
+},
+{
+position = 661;
+width = 19;
+},
+{
+position = 745;
+width = 114;
+}
+);
+vhints = (
+{
+position = 151;
+width = 105;
+},
+{
+position = 340;
+width = 106;
+}
+);
+};
+};
+width = 633;
+}
+);
+unicode = 196;
+}

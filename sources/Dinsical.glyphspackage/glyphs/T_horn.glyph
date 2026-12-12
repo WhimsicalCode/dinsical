@@ -1,0 +1,146 @@
+{
+glyphname = Thorn;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(71,0,l),
+(163,0,l),
+(163,153,l),
+(322,153,ls),
+(460,153,o),
+(543,229,o),
+(543,354,cs),
+(543,486,o),
+(461,560,o),
+(322,560,cs),
+(163,560,l),
+(163,680,l),
+(71,680,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(163,234,l),
+(163,480,l),
+(317,480,ls),
+(404,480,o),
+(451,438,o),
+(451,353,cs),
+(451,273,o),
+(404,234,o),
+(317,234,cs)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 157;
+width = 64;
+},
+{
+position = 492;
+width = 64;
+},
+{
+position = 661;
+width = 19;
+}
+);
+vhints = (
+{
+position = 79;
+width = 72;
+},
+{
+position = 455;
+width = 72;
+}
+);
+};
+};
+width = 576;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(55,0,l),
+(193,0,l),
+(193,146,l),
+(318,146,ls),
+(462,146,o),
+(547,225,o),
+(547,354,cs),
+(547,488,o),
+(462,569,o),
+(320,569,cs),
+(193,569,l),
+(193,680,l),
+(55,680,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(193,264,l),
+(193,450,l),
+(316,450,ls),
+(377,450,o),
+(411,417,o),
+(411,354,cs),
+(411,297,o),
+(376,264,o),
+(316,264,cs)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 147;
+width = 112;
+},
+{
+position = 455;
+width = 113;
+},
+{
+position = 661;
+width = 19;
+}
+);
+vhints = (
+{
+position = 58;
+width = 130;
+},
+{
+position = 406;
+width = 129;
+}
+);
+};
+};
+width = 569;
+}
+);
+unicode = 222;
+}

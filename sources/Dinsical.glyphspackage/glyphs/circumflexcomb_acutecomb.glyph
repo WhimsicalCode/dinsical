@@ -1,0 +1,46 @@
+{
+category = Mark;
+glyphname = circumflexcomb_acutecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (0,499);
+}
+);
+layerId = m001;
+shapes = (
+{
+alignment = 1;
+ref = circumflexcomb;
+},
+{
+pos = (96,172);
+ref = acutecomb;
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (0,512);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+alignment = 1;
+ref = circumflexcomb;
+},
+{
+pos = (119,171);
+ref = acutecomb;
+}
+);
+width = 0;
+}
+);
+}

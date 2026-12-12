@@ -1,0 +1,66 @@
+{
+glyphname = hungarumlautcmb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (0,499);
+}
+);
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(-121,569,l),
+(-43,569,l),
+(81,695,l),
+(-20,695,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(34,569,l),
+(112,569,l),
+(236,695,l),
+(135,695,l)
+);
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (0,499);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-158,581,l),
+(-47,581,l),
+(90,713,l),
+(-50,713,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(39,581,l),
+(150,581,l),
+(288,713,l),
+(147,713,l)
+);
+}
+);
+width = 0;
+}
+);
+unicode = 779;
+}

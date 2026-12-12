@@ -1,0 +1,60 @@
+{
+glyphname = Tcommaaccent;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = D629A5FB;
+};
+ref = T;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 76AFF22E;
+};
+pos = (245,0);
+ref = commaaccentcomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 521;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 4A4B1343;
+};
+ref = T;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = E09FAA3A;
+};
+pos = (251,0);
+ref = commaaccentcomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 525;
+}
+);
+unicode = 538;
+}

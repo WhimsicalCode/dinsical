@@ -1,0 +1,75 @@
+{
+color = (153,255,255,255);
+glyphname = Tecyr;
+layers = (
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (216.49,0);
+},
+{
+name = bottom;
+pos = (245.086,-83);
+},
+{
+name = top;
+pos = (245.086,742.49);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 4F468260;
+};
+ref = T;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "T%";
+};
+width = 521;
+},
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (220.66,0);
+},
+{
+name = bottom;
+pos = (250.925,-83);
+},
+{
+name = top;
+pos = (250.925,746.66);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 4989C02B;
+};
+ref = T;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "T%";
+};
+width = 525;
+}
+);
+unicode = 1058;
+}

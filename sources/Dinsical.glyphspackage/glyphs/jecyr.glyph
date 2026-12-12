@@ -1,0 +1,45 @@
+{
+color = (153,255,255,255);
+glyphname = jecyr;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (135.702,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = j;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "j%";
+};
+width = 264;
+},
+{
+anchors = (
+{
+name = top;
+pos = (134.868,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = j;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "j%";
+};
+width = 264;
+}
+);
+unicode = 1112;
+}

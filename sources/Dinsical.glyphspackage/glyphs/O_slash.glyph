@@ -1,0 +1,102 @@
+{
+glyphname = Oslash;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (299.212,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = O;
+},
+{
+closed = 1;
+nodes = (
+(61,-19,l),
+(125,-19,l),
+(553,700,l),
+(490,700,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -8;
+width = 65;
+},
+{
+position = 623;
+width = 65;
+}
+);
+vhints = (
+{
+position = 65;
+width = 71;
+},
+{
+position = 464;
+width = 72;
+}
+);
+};
+};
+width = 613;
+},
+{
+anchors = (
+{
+name = top;
+pos = (294.208,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = O;
+},
+{
+closed = 1;
+nodes = (
+(48,-19,l),
+(123,-19,l),
+(557,705,l),
+(483,705,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -8;
+width = 115;
+},
+{
+position = 576;
+width = 114;
+}
+);
+vhints = (
+{
+position = 49;
+width = 130;
+},
+{
+position = 413;
+width = 129;
+}
+);
+};
+};
+width = 603;
+}
+);
+unicode = 216;
+}

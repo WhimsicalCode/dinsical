@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+/.build/
+fontbakery-*.*
+variable_ttf/
+instances/
+zips/
+*.zip
+overlay/**/*.plist
+**/*(Autosaved).*
+**/*.glyphspackage/UIState.plist
+fonts
+**/*.local.*
+
+# Private comparison fonts and extracted kerning data
+/din-*/
+/dev/public/kern-data/

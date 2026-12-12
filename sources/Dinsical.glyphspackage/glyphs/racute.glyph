@@ -1,0 +1,32 @@
+{
+glyphname = racute;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = r;
+},
+{
+pos = (182,0);
+ref = acutecomb;
+}
+);
+width = 414;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = r;
+},
+{
+pos = (191,0);
+ref = acutecomb;
+}
+);
+width = 421;
+}
+);
+unicode = 341;
+}

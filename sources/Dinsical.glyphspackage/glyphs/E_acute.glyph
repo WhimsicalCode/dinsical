@@ -1,0 +1,114 @@
+{
+glyphname = Eacute;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 4D8C9737;
+};
+ref = E;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 024203E4;
+};
+pos = (298,181);
+ref = acutecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 65;
+},
+{
+position = 314;
+width = 64;
+},
+{
+position = 615;
+width = 65;
+}
+);
+vhints = (
+{
+position = 79;
+width = 72;
+}
+);
+};
+};
+width = 570;
+},
+{
+anchors = (
+{
+name = top;
+pos = (263.075,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 429F81D7;
+};
+ref = E;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = D5D42DFC;
+};
+pos = (295,168);
+ref = acutecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 113;
+},
+{
+position = 287;
+width = 113;
+},
+{
+position = 568;
+width = 113;
+}
+);
+vhints = (
+{
+position = 58;
+width = 130;
+}
+);
+};
+};
+width = 574;
+}
+);
+unicode = 201;
+}

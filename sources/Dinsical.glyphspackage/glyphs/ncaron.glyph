@@ -1,0 +1,72 @@
+{
+glyphname = ncaron;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (271.702,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 0F17104A;
+};
+ref = n;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 8B292FC0;
+};
+pos = (270,0);
+ref = caroncmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 530;
+},
+{
+anchors = (
+{
+name = top;
+pos = (270.868,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 81C3541A;
+};
+ref = n;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = B3847F43;
+};
+pos = (276,13);
+ref = caroncmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 543;
+}
+);
+unicode = 328;
+}

@@ -1,0 +1,32 @@
+{
+glyphname = Pacute;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = P;
+},
+{
+pos = (296,180);
+ref = acutecomb;
+}
+);
+width = 581;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = P;
+},
+{
+pos = (291,180);
+ref = acutecomb;
+}
+);
+width = 585;
+}
+);
+unicode = 7764;
+}

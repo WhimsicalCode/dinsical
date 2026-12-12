@@ -1,0 +1,48 @@
+{
+glyphname = macroncmb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (0,499);
+}
+);
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(-136,594,l),
+(136,594,l),
+(136,664,l),
+(-136,664,l)
+);
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (0,512);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-143,583,l),
+(143,583,l),
+(143,675,l),
+(-143,675,l)
+);
+}
+);
+width = 0;
+}
+);
+unicode = 772;
+}

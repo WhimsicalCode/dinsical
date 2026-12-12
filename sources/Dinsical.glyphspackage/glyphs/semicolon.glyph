@@ -1,0 +1,94 @@
+{
+glyphname = semicolon;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(92,-144,l),
+(174,-70,l),
+(174,106,l),
+(92,106,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(71,333,l),
+(174,333,l),
+(174,440,l),
+(71,440,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 333;
+width = 90;
+}
+);
+vhints = (
+{
+position = 75;
+width = 87;
+},
+{
+position = 97;
+width = 64;
+}
+);
+};
+};
+width = 246;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(82,-163,l),
+(204,-62,l),
+(204,140,l),
+(82,140,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(64,333,l),
+(206,333,l),
+(206,479,l),
+(64,479,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 333;
+width = 140;
+}
+);
+vhints = (
+{
+position = 65;
+width = 137;
+},
+{
+position = 84;
+width = 115;
+}
+);
+};
+};
+width = 270;
+}
+);
+unicode = 59;
+}

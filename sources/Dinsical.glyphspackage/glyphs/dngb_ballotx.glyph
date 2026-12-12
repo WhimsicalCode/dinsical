@@ -1,0 +1,55 @@
+{
+category = Symbol;
+glyphname = dngb_ballotx;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(646,476,l),
+(591,531,l),
+(181,123,l),
+(236,68,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(645,123,l),
+(236,531,l),
+(181,476,l),
+(591,68,l)
+);
+}
+);
+width = 826;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(697,459,l),
+(574,581,l),
+(130,138,l),
+(252,17,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(696,138,l),
+(251,581,l),
+(129,459,l),
+(574,17,l)
+);
+}
+);
+width = 826;
+}
+);
+unicode = 10007;
+}

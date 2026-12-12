@@ -1,0 +1,58 @@
+{
+glyphname = edotaccent;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (250.788,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = e;
+},
+{
+pos = (256,0);
+ref = dotaccentcmb;
+}
+);
+width = 509;
+},
+{
+anchors = (
+{
+name = top;
+pos = (255.792,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 72D4DEB7;
+};
+ref = e;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 26262E27;
+};
+pos = (259,0);
+ref = dotaccentcmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 514;
+}
+);
+unicode = 279;
+}

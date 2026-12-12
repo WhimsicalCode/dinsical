@@ -1,0 +1,81 @@
+{
+color = (153,255,255,255);
+glyphname = Gjecyr;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (302.722,742.49);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = ECD53CE8;
+};
+ref = Gecyr;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 4CE2D1B0;
+};
+pos = (303,243);
+ref = acutecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "Gecyr+acutecomb";
+};
+width = 509;
+},
+{
+anchors = (
+{
+name = top;
+pos = (293.547,746.66);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = FE4DA9C2;
+};
+ref = Gecyr;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 4EECAB53;
+};
+pos = (294,235);
+ref = acutecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "Gecyr+acutecomb";
+};
+width = 505;
+}
+);
+unicode = 1027;
+}

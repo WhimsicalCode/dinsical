@@ -1,0 +1,32 @@
+{
+glyphname = Ehookabove;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = E;
+},
+{
+pos = (298,181);
+ref = hookabovecomb;
+}
+);
+width = 570;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = E;
+},
+{
+pos = (295,181);
+ref = hookabovecomb;
+}
+);
+width = 574;
+}
+);
+unicode = 7866;
+}

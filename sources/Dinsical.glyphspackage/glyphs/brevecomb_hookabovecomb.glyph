@@ -1,0 +1,44 @@
+{
+category = "Private Use";
+glyphname = brevecomb_hookabovecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (0,499);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = brevecomb;
+},
+{
+pos = (0,170);
+ref = hookabove_compact;
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (0,512);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = brevecomb;
+},
+{
+pos = (-26,170);
+ref = hookabove_compact;
+}
+);
+width = 0;
+}
+);
+}

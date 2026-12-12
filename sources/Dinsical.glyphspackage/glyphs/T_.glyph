@@ -1,0 +1,84 @@
+{
+glyphname = T;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(215,0,l),
+(306,0,l),
+(306,599,l),
+(499,599,l),
+(499,680,l),
+(22,680,l),
+(22,599,l),
+(215,599,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 615;
+width = 65;
+}
+);
+vhints = (
+{
+position = 208;
+width = 71;
+}
+);
+};
+};
+width = 521;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(194,0,l),
+(332,0,l),
+(332,562,l),
+(508,562,l),
+(508,680,l),
+(17,680,l),
+(17,562,l),
+(194,562,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 568;
+width = 113;
+}
+);
+vhints = (
+{
+position = 180;
+width = 131;
+}
+);
+};
+};
+width = 525;
+}
+);
+unicode = 84;
+}

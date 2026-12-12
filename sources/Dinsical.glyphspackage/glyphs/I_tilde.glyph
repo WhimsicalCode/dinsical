@@ -1,0 +1,69 @@
+{
+color = (153,255,255,255);
+glyphname = Itilde;
+layers = (
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (170.834,0);
+},
+{
+name = bottom;
+pos = (124.086,-83);
+},
+{
+name = top;
+pos = (123.384,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (123,177);
+ref = tildecomb;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "I+tildecomb";
+};
+width = 246;
+},
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (198.358,0);
+},
+{
+name = bottom;
+pos = (129.925,-83);
+},
+{
+name = top;
+pos = (130.057,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = I;
+},
+{
+pos = (133,166);
+ref = tildecomb;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "I+tildecomb";
+};
+width = 266;
+}
+);
+unicode = 296;
+}

@@ -1,0 +1,44 @@
+{
+glyphname = Ghestrokecyrillic;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+pos = (67,0);
+ref = Gecyr;
+},
+{
+closed = 1;
+nodes = (
+(15,306,l),
+(424,306,l),
+(424,387,l),
+(15,387,l)
+);
+}
+);
+width = 576;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+pos = (69,0);
+ref = Gecyr;
+},
+{
+closed = 1;
+nodes = (
+(10,285,l),
+(444,285,l),
+(444,403,l),
+(10,403,l)
+);
+}
+);
+width = 574;
+}
+);
+unicode = 1170;
+}

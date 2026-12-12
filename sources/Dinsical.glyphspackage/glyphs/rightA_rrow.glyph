@@ -1,0 +1,30 @@
+{
+glyphname = rightArrow;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+alignment = 1;
+pos = (892,0);
+ref = leftArrow;
+scale = (-1,1);
+}
+);
+width = 892;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+alignment = 1;
+pos = (892,0);
+ref = leftArrow;
+scale = (-1,1);
+}
+);
+width = 892;
+}
+);
+unicode = 8594;
+}

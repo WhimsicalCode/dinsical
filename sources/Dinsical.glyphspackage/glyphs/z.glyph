@@ -1,0 +1,88 @@
+{
+glyphname = z;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (231,499);
+}
+);
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(55,0,l),
+(407,0,l),
+(407,75,l),
+(151,75,l),
+(407,423,l),
+(407,499,l),
+(55,499,l),
+(55,423,l),
+(310,423,l),
+(55,75,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 63;
+},
+{
+position = 438;
+width = 62;
+}
+);
+};
+};
+width = 462;
+},
+{
+anchors = (
+{
+name = top;
+pos = (233,512);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(46,0,l),
+(419,0,l),
+(419,107,l),
+(189,107,l),
+(419,405,l),
+(419,512,l),
+(46,512,l),
+(46,405,l),
+(278,405,l),
+(46,107,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 102;
+},
+{
+position = 410;
+width = 102;
+}
+);
+};
+};
+width = 465;
+}
+);
+unicode = 122;
+}

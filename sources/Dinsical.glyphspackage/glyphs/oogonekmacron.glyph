@@ -1,0 +1,32 @@
+{
+glyphname = oogonekmacron;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = oogonek;
+},
+{
+pos = (249,0);
+ref = macroncmb;
+}
+);
+width = 512;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = oogonek;
+},
+{
+pos = (257,0);
+ref = macroncmb;
+}
+);
+width = 513;
+}
+);
+unicode = 493;
+}

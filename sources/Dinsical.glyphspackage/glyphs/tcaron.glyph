@@ -1,0 +1,32 @@
+{
+glyphname = tcaron;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = t;
+},
+{
+pos = (295,27);
+ref = caroncmb.alt;
+}
+);
+width = 361;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = t;
+},
+{
+pos = (309,102);
+ref = caroncmb.alt;
+}
+);
+width = 370;
+}
+);
+unicode = 357;
+}

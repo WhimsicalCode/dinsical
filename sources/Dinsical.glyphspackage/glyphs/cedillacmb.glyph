@@ -1,0 +1,46 @@
+{
+glyphname = cedillacmb;
+layers = (
+{
+anchors = (
+{
+name = _bottom;
+}
+);
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(172,-150,l),
+(256,-150,l),
+(312,12,l),
+(239,12,l)
+);
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _bottom;
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(147,-155,l),
+(265,-155,l),
+(321,13,l),
+(219,13,l)
+);
+}
+);
+width = 0;
+}
+);
+unicode = 807;
+}

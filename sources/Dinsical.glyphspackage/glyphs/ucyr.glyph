@@ -1,0 +1,69 @@
+{
+color = (153,255,255,255);
+glyphname = ucyr;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (235.616,-83);
+},
+{
+name = dot;
+pos = (358.238,-107.808);
+},
+{
+name = t.ring;
+pos = (232.874,556.596);
+},
+{
+name = top;
+pos = (232.874,568.47);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = y;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "y%";
+};
+width = 483;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (228.943,-83);
+},
+{
+name = dot;
+pos = (384.094,-104.472);
+},
+{
+name = t.ring;
+pos = (243.717,558.264);
+},
+{
+name = top;
+pos = (243.717,580.981);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = y;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "y%";
+};
+width = 499;
+}
+);
+unicode = 1091;
+}

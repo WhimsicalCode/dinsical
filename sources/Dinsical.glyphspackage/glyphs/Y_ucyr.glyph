@@ -1,0 +1,86 @@
+{
+glyphname = Yucyr;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (434.94,742.49);
+}
+);
+guides = (
+{
+angle = 90;
+name = h1;
+pos = (426,0);
+}
+);
+layerId = m001;
+shapes = (
+{
+pos = (181,0);
+ref = O;
+},
+{
+closed = 1;
+nodes = (
+(71,0,l),
+(163,0,l),
+(163,306,l),
+(292,306,l),
+(292,387,l),
+(163,387,l),
+(163,680,l),
+(71,680,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=H";
+com.fontlab.metricsRight = "=O";
+};
+width = 794;
+},
+{
+anchors = (
+{
+name = top;
+pos = (459.962,746.66);
+}
+);
+guides = (
+{
+angle = 90;
+name = h1;
+pos = (456,0);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+pos = (220,0);
+ref = O;
+},
+{
+closed = 1;
+nodes = (
+(55,0,l),
+(193,0,l),
+(193,285,l),
+(336,285,l),
+(336,403,l),
+(193,403,l),
+(193,680,l),
+(55,680,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=H";
+com.fontlab.metricsRight = "=O";
+};
+width = 824;
+}
+);
+unicode = 1070;
+}

@@ -1,0 +1,46 @@
+{
+glyphname = Zhedescendercyrillic;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = Zhecyr;
+},
+{
+closed = 1;
+nodes = (
+(892,0,l),
+(953,0,l),
+(953,-164,l),
+(1045,-164,l),
+(1045,81,l),
+(892,81,l)
+);
+}
+);
+width = 1055;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = Zhecyr;
+},
+{
+closed = 1;
+nodes = (
+(854,0,l),
+(916,0,l),
+(916,-164,l),
+(1053,-164,l),
+(1053,119,l),
+(854,119,l)
+);
+}
+);
+width = 1063;
+}
+);
+unicode = 1174;
+}

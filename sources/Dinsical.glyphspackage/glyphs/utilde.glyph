@@ -1,0 +1,97 @@
+{
+color = (153,255,255,255);
+glyphname = utilde;
+layers = (
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (311.682,0);
+},
+{
+name = bottom;
+pos = (262.702,-83);
+},
+{
+name = top;
+pos = (265.298,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 3F92341F;
+};
+ref = u;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 61F9050F;
+};
+pos = (265,-4);
+ref = tildecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "u+tildecomb";
+};
+width = 538;
+},
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (319.189,0);
+},
+{
+name = bottom;
+pos = (261.868,-83);
+},
+{
+name = top;
+pos = (266.132,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 7D5AC26D;
+};
+ref = u;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 5422A6A3;
+};
+pos = (268,-2);
+ref = tildecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "u+tildecomb";
+};
+width = 542;
+}
+);
+unicode = 361;
+}

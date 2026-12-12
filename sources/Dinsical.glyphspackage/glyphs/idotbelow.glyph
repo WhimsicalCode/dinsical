@@ -1,0 +1,44 @@
+{
+glyphname = idotbelow;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (118.682,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = i;
+},
+{
+pos = (124,0);
+ref = dotbelowcomb;
+}
+);
+width = 248;
+},
+{
+anchors = (
+{
+name = top;
+pos = (126.189,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = i;
+},
+{
+pos = (127,0);
+ref = dotbelowcomb;
+}
+);
+width = 256;
+}
+);
+unicode = 7883;
+}

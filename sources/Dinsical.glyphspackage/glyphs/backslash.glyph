@@ -1,0 +1,68 @@
+{
+glyphname = backslash;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(271,-10,l),
+(345,-10,l),
+(126,681,l),
+(53,681,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 661;
+width = 19;
+}
+);
+vhints = (
+{
+position = 58;
+width = 270;
+}
+);
+};
+};
+width = 396;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(259,-10,l),
+(366,-10,l),
+(150,686,l),
+(42,686,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 666;
+width = 19;
+}
+);
+vhints = (
+{
+position = 44;
+width = 311;
+}
+);
+};
+};
+width = 408;
+}
+);
+unicode = 92;
+}

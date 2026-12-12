@@ -1,0 +1,49 @@
+{
+glyphname = ylongcyr.loclBGR;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (378.742,568.47);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = softcyr.loclBGR;
+},
+{
+pos = (536,0);
+ref = idotless;
+}
+);
+userData = {
+com.fontlab.recipe = softcyr.loclBGR_idotless;
+};
+width = 775;
+},
+{
+anchors = (
+{
+name = top;
+pos = (361.226,580.981);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = softcyr.loclBGR;
+},
+{
+pos = (526,0);
+ref = idotless;
+}
+);
+userData = {
+com.fontlab.recipe = softcyr.loclBGR_idotless;
+};
+width = 775;
+}
+);
+}

@@ -1,0 +1,72 @@
+{
+glyphname = Ecaron;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (271,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = E28E537E;
+};
+ref = E;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = B054F6B4;
+};
+pos = (298,181);
+ref = caroncmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 570;
+},
+{
+anchors = (
+{
+name = top;
+pos = (271,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 738CAE0F;
+};
+ref = E;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 82266AA7;
+};
+pos = (295,181);
+ref = caroncmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 574;
+}
+);
+unicode = 282;
+}

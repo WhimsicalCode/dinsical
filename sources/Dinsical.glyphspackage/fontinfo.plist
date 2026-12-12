@@ -1,0 +1,3937 @@
+{
+.appVersion = "3436";
+.formatVersion = 3;
+classes = (
+{
+code = " zero.dnom one.dnom two.dnom three.dnom four.dnom five.dnom six.dnom seven.dnom eight.dnom nine.dnom ";
+name = figuresDenominator;
+},
+{
+code = " zero one two three four five six seven eight nine ";
+name = figures;
+},
+{
+code = " zero.numr one.numr two.numr three.numr four.numr five.numr six.numr seven.numr eight.numr nine.numr ";
+name = figuresNumerator;
+},
+{
+code = " Decyr.loclBGR Elcyr.loclBGR vecyr.loclBGR gecyr.loclBGR decyr.loclBGR zhecyr.loclBGR zecyr.loclBGR icyr.loclBGR ishortcyr.loclBGR kacyr.loclBGR elcyr.loclBGR pecyr.loclBGR tecyr.loclBGR tsecyr.loclBGR shacyr.loclBGR shchacyr.loclBGR hardcyr.loclBGR ylongcyr.loclBGR softcyr.loclBGR yucyr.loclBGR igravecyr.loclBGR ";
+name = BGR;
+},
+{
+code = " Decyr Elcyr vecyr gecyr decyr zhecyr zecyr icyr ishortcyr kacyr elcyr pecyr tecyr tsecyr shacyr shchacyr hardcyr ylongcyr softcyr yucyr igravecyr ";
+name = CYR;
+},
+{
+code = "
+  gravecomb acutecomb circumflexcomb tildecomb brevecomb dieresiscmb
+  ringcmb hungarumlautcmb caroncmb dotaccentcmb macroncmb
+  commaturnedabovecmb hookabovecomb
+ ";
+name = softdotted_marks;
+}
+);
+customParameters = (
+{
+name = glyphOrder;
+value = (
+);
+},
+{
+name = note;
+value = "";
+},
+{
+name = licenses;
+value = "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org";
+},
+{
+name = licenseURL;
+value = "https://openfontlicense.org";
+},
+{
+name = preferredFamilyNames;
+value = Dinsical;
+},
+{
+name = uniqueID;
+value = Dinsical;
+},
+{
+name = versionString;
+value = "Version 4.006; git-3971ef33-release";
+},
+{
+name = codePageRanges;
+value = (
+"1252",
+"bit 29"
+);
+},
+{
+name = openTypeOS2FamilyClass;
+value = (
+0,
+0
+);
+},
+{
+name = panose;
+value = (
+2,
+11,
+5,
+4,
+3,
+2,
+2,
+3,
+2,
+4
+);
+},
+{
+name = fsType;
+value = (
+);
+},
+{
+name = "Use Typo Metrics";
+value = 1;
+},
+{
+name = "Has WWS Names";
+value = 1;
+},
+{
+name = "meta Table";
+value = (
+{
+data = "Latn, Cyrl";
+tag = dlng;
+},
+{
+data = "Latn, Cyrl";
+tag = slng;
+}
+);
+},
+{
+name = unicodeRanges;
+value = (
+0,
+1,
+2,
+3,
+5,
+6,
+31,
+33,
+35,
+62
+);
+},
+{
+name = vendorID;
+value = PBNG;
+},
+{
+name = trademarks;
+value = "";
+}
+);
+date = "2025-02-07 18:57:40 +0000";
+familyName = Dinsical;
+featurePrefixes = (
+{
+code = "languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem latn MOL;
+languagesystem latn PLK;
+languagesystem latn ROM;
+languagesystem latn NLD;
+languagesystem cyrl dflt;
+languagesystem cyrl BGR;
+";
+name = Languagesystems;
+},
+{
+code = "# GSUB
+lookup rtlaLookup {
+  lookupflag 0;
+  sub \\parenleft by \\parenright;
+  sub \\parenright by \\parenleft;
+  sub \\less by \\greater;
+  sub \\greater by \\less;
+  sub \\bracketleft by \\bracketright;
+  sub \\bracketright by \\bracketleft;
+  sub \\braceleft by \\braceright;
+  sub \\braceright by \\braceleft;
+  sub \\guilsinglleft by \\guilsinglright;
+  sub \\guilsinglright by \\guilsinglleft;
+} rtlaLookup;
+
+lookup supsLookup {
+  lookupflag 0;
+  sub \\zero by \\zerosuperior;
+  sub \\one by \\onesuperior;
+  sub \\two by \\twosuperior;
+  sub \\three by \\threesuperior;
+  sub \\four by \\foursuperior;
+  sub \\five by \\fivesuperior;
+  sub \\six by \\sixsuperior;
+  sub \\seven by \\sevensuperior;
+  sub \\eight by \\eightsuperior;
+  sub \\nine by \\ninesuperior;
+} supsLookup;
+
+lookup SingleSubstitutionlookup6 {
+  lookupflag 0;
+  sub \\A by \\ordfeminine;
+  sub \\O by \\ordmasculine;
+  sub \\a by \\ordfeminine;
+  sub \\o by \\ordmasculine;
+} SingleSubstitutionlookup6;
+
+lookup ordnLookup {
+  lookupflag 0;
+  sub [\\zero \\one \\two \\three \\four \\five \\six \\seven \\eight \\nine ][\\A \\a ]'lookup SingleSubstitutionlookup6;
+  sub [\\zero \\one \\two \\three \\four \\five \\six \\seven \\eight \\nine ][\\O \\o ]'lookup SingleSubstitutionlookup6;
+} ordnLookup;
+
+lookup dligLatinLookup {
+  lookupflag 0;
+  sub \\t \\t  by \\t_t;
+} dligLatinLookup;
+
+lookup ligaLatinLookup {
+  lookupflag 0;
+  sub \\f \\i  by \\fi;
+  sub \\f \\l  by \\fl;
+} ligaLatinLookup;
+
+# GPOS
+lookup kernHorizontalKerninginLatinlookup0 {
+  lookupflag 0;
+  pos \\B \\Ydieresis -10;
+  pos \\B \\Yacute -10;
+  pos \\B \\Y -10;
+  pos \\B \\V -14;
+  pos \\E \\oe -15;
+  pos \\E \\odieresis -15;
+  pos \\E \\otilde -15;
+  pos \\E \\ocircumflex -15;
+  pos \\E \\oacute -15;
+  pos \\E \\ograve -15;
+  pos \\E \\edieresis -15;
+  pos \\E \\ecircumflex -15;
+  pos \\E \\eacute -15;
+  pos \\E \\egrave -15;
+  pos \\E \\ccedilla -15;
+  pos \\E \\q -15;
+  pos \\E \\o -15;
+  pos \\E \\g -26;
+  pos \\E \\e -15;
+  pos \\E \\d -15;
+  pos \\E \\c -15;
+  pos \\F \\i -12;
+  pos \\R \\oe -13;
+  pos \\R \\ydieresis -3;
+  pos \\R \\thorn -7;
+  pos \\R \\yacute -3;
+  pos \\R \\udieresis -7;
+  pos \\R \\ucircumflex -7;
+  pos \\R \\uacute -7;
+  pos \\R \\ugrave -7;
+  pos \\R \\odieresis -13;
+  pos \\R \\otilde -13;
+  pos \\R \\ocircumflex -13;
+  pos \\R \\oacute -13;
+  pos \\R \\ograve -13;
+  pos \\R \\ntilde -7;
+  pos \\R \\idieresis -7;
+  pos \\R \\icircumflex -7;
+  pos \\R \\iacute -7;
+  pos \\R \\igrave -7;
+  pos \\R \\edieresis -13;
+  pos \\R \\ecircumflex -13;
+  pos \\R \\eacute -13;
+  pos \\R \\egrave -13;
+  pos \\R \\ccedilla -13;
+  pos \\R \\ae -8;
+  pos \\R \\aring -8;
+  pos \\R \\adieresis -8;
+  pos \\R \\atilde -8;
+  pos \\R \\acircumflex -8;
+  pos \\R \\aacute -8;
+  pos \\R \\agrave -8;
+  pos \\R \\y -3;
+  pos \\R \\w -3;
+  pos \\R \\v -3;
+  pos \\R \\u -7;
+  pos \\R \\r -7;
+  pos \\R \\q -13;
+  pos \\R \\p -7;
+  pos \\R \\o -13;
+  pos \\R \\n -7;
+  pos \\R \\m -7;
+  pos \\R \\l -7;
+  pos \\R \\k -7;
+  pos \\R \\i -7;
+  pos \\R \\h -7;
+  pos \\R \\g -13;
+  pos \\R \\e -13;
+  pos \\R \\d -13;
+  pos \\R \\c -13;
+  pos \\R \\b -7;
+  pos \\R \\a -8;
+  pos \\R \\W 10;
+  pos \\S \\Ydieresis -10;
+  pos \\S \\Yacute -10;
+  pos \\S \\Y -10;
+  pos \\T \\z -72;
+  pos \\Z \\oe -18;
+  pos \\Z \\odieresis -18;
+  pos \\Z \\otilde -18;
+  pos \\Z \\ocircumflex -18;
+  pos \\Z \\oacute -18;
+  pos \\Z \\ograve -18;
+  pos \\Z \\edieresis -18;
+  pos \\Z \\ecircumflex -18;
+  pos \\Z \\eacute -18;
+  pos \\Z \\egrave -18;
+  pos \\Z \\ccedilla -18;
+  pos \\Z \\o -18;
+  pos \\Z \\e -18;
+  pos \\Z \\c -18;
+  pos \\g \\g 10;
+  pos \\j \\j 20;
+  pos \\n \\quotedblright -10;
+  pos \\n \\quoteright -10;
+  pos \\Idieresis \\Idieresis 92;
+  pos \\idieresis \\idieresis 103;
+  pos \\quoteleft \\AE -164;
+  pos \\quotedblleft \\AE -164;
+  # ── Pairs missing from upstream ─────────────────
+  pos \\T \\J -96;
+  pos \\P \\J -79;
+  pos \\V \\J -66;
+  pos \\F \\J -59;
+  pos \\W \\J -55;
+  pos \\Y \\J -82;
+  pos \\Yacute \\J -82;
+  pos \\Ydieresis \\J -82;
+  pos \\T \\m -54;        # Tm  (was grouped with straight-LC at -12)
+  pos \\T \\u -54;
+  pos \\T \\ugrave -54;
+  pos \\T \\uacute -54;
+  pos \\T \\ucircumflex -54;
+  pos \\T \\udieresis -54;
+  pos \\F \\m -24;        # Fm  (was grouped with straight-LC at -12)
+  pos \\F \\u -30;
+  pos \\F \\ugrave -30;
+  pos \\F \\uacute -30;
+  pos \\F \\ucircumflex -30;
+  pos \\F \\udieresis -30;
+  pos \\Y \\z -46;
+  pos \\Yacute \\z -46;
+  pos \\Ydieresis \\z -46;
+  pos \\Y \\m -49;
+  pos \\Yacute \\m -49;
+  pos \\Ydieresis \\m -49;
+  pos \\Y \\u -48;
+  pos \\Yacute \\u -48;
+  pos \\Ydieresis \\u -48;
+  pos \\Y \\ugrave -48;
+  pos \\Yacute \\ugrave -48;
+  pos \\Ydieresis \\ugrave -48;
+  pos \\Y \\uacute -48;
+  pos \\Yacute \\uacute -48;
+  pos \\Ydieresis \\uacute -48;
+  pos \\Y \\ucircumflex -48;
+  pos \\Yacute \\ucircumflex -48;
+  pos \\Ydieresis \\ucircumflex -48;
+  pos \\Y \\udieresis -48;
+  pos \\Yacute \\udieresis -48;
+  pos \\Ydieresis \\udieresis -48;
+} kernHorizontalKerninginLatinlookup0;
+
+lookup kernHorizontalKerninginLatinlookup1 {
+  lookupflag 0;
+  # ── Specific pair overrides ────────────────────────────────────────────
+  # These Format-1 rules take precedence over the class-based (Format-2)
+  # rules below.
+  pos \\A \\T -72;       # AT  force specific pair so it survives class-subtable split
+  pos \\L \\v -34;       # Lv  (class rule has -93)
+  pos \\L \\w -30;
+  pos \\L \\y -16;
+  pos \\L \\yacute -16;
+  pos \\L \\ydieresis -16;
+  pos \\T \\d -40;       # Td  (class rule has -82 for open bowl)
+  pos \\T \\q -40;
+  pos \\Y \\S -24;
+  pos \\Yacute \\S -24;
+  pos \\Ydieresis \\S -24;
+  pos \\Y \\f -10;
+  pos \\Yacute \\f -10;
+  pos \\Ydieresis \\f -10;
+  pos \\V \\S -12;
+  pos \\W \\S -6;
+  # A-group × @kc6_second_* (T)
+  pos \\Agrave \\T -72;
+  pos \\Aacute \\T -72;
+  pos \\Acircumflex \\T -72;
+  pos \\Atilde \\T -72;
+  pos \\Adieresis \\T -72;
+  pos \\Aring \\T -72;
+  # A-group × @kc6_second_* (U-set)
+  pos \\A \\Ugrave -15;
+  pos \\A \\Uacute -15;
+  pos \\A \\Ucircumflex -15;
+  pos \\A \\Udieresis -15;
+  pos \\Agrave \\U -15;
+  pos \\Agrave \\Ugrave -15;
+  pos \\Agrave \\Uacute -15;
+  pos \\Agrave \\Ucircumflex -15;
+  pos \\Agrave \\Udieresis -15;
+  pos \\Aacute \\U -15;
+  pos \\Aacute \\Ugrave -15;
+  pos \\Aacute \\Uacute -15;
+  pos \\Aacute \\Ucircumflex -15;
+  pos \\Aacute \\Udieresis -15;
+  pos \\Acircumflex \\U -15;
+  pos \\Acircumflex \\Ugrave -15;
+  pos \\Acircumflex \\Uacute -15;
+  pos \\Acircumflex \\Ucircumflex -15;
+  pos \\Acircumflex \\Udieresis -15;
+  pos \\Atilde \\U -15;
+  pos \\Atilde \\Ugrave -15;
+  pos \\Atilde \\Uacute -15;
+  pos \\Atilde \\Ucircumflex -15;
+  pos \\Atilde \\Udieresis -15;
+  pos \\Adieresis \\U -15;
+  pos \\Adieresis \\Ugrave -15;
+  pos \\Adieresis \\Uacute -15;
+  pos \\Adieresis \\Ucircumflex -15;
+  pos \\Adieresis \\Udieresis -15;
+  pos \\Aring \\U -15;
+  pos \\Aring \\Ugrave -15;
+  pos \\Aring \\Uacute -15;
+  pos \\Aring \\Ucircumflex -15;
+  pos \\Aring \\Udieresis -15;
+  # A-group × @kc6_second_* (V)
+  pos \\Agrave \\V -46;
+  pos \\Aacute \\V -46;
+  pos \\Acircumflex \\V -46;
+  pos \\Atilde \\V -46;
+  pos \\Adieresis \\V -46;
+  pos \\Aring \\V -46;
+  # A-group × @kc6_second_* (W)
+  pos \\Agrave \\W -27;
+  pos \\Aacute \\W -27;
+  pos \\Acircumflex \\W -27;
+  pos \\Atilde \\W -27;
+  pos \\Adieresis \\W -27;
+  pos \\Aring \\W -27;
+  # A-group × @kc6_second_* (Y-set)
+  pos \\A \\Yacute -59;
+  pos \\A \\Ydieresis -59;
+  pos \\Agrave \\Y -59;
+  pos \\Agrave \\Yacute -59;
+  pos \\Agrave \\Ydieresis -59;
+  pos \\Aacute \\Y -59;
+  pos \\Aacute \\Yacute -59;
+  pos \\Aacute \\Ydieresis -59;
+  pos \\Acircumflex \\Y -59;
+  pos \\Acircumflex \\Yacute -59;
+  pos \\Acircumflex \\Ydieresis -59;
+  pos \\Atilde \\Y -59;
+  pos \\Atilde \\Yacute -59;
+  pos \\Atilde \\Ydieresis -59;
+  pos \\Adieresis \\Y -59;
+  pos \\Adieresis \\Yacute -59;
+  pos \\Adieresis \\Ydieresis -59;
+  pos \\Aring \\Y -59;
+  pos \\Aring \\Yacute -59;
+  pos \\Aring \\Ydieresis -59;
+  # A-group × @kc6_second_* (period-set): Dinsical stylistic
+  pos \\A \\period 20;
+  pos \\A \\quotesinglbase 20;
+  pos \\A \\quotedblbase 20;
+  pos \\Agrave \\period 20;
+  pos \\Agrave \\quotesinglbase 20;
+  pos \\Agrave \\quotedblbase 20;
+  pos \\Aacute \\period 20;
+  pos \\Aacute \\quotesinglbase 20;
+  pos \\Aacute \\quotedblbase 20;
+  pos \\Acircumflex \\period 20;
+  pos \\Acircumflex \\quotesinglbase 20;
+  pos \\Acircumflex \\quotedblbase 20;
+  pos \\Atilde \\period 20;
+  pos \\Atilde \\quotesinglbase 20;
+  pos \\Atilde \\quotedblbase 20;
+  pos \\Adieresis \\period 20;
+  pos \\Adieresis \\quotesinglbase 20;
+  pos \\Adieresis \\quotedblbase 20;
+  pos \\Aring \\period 20;
+  pos \\Aring \\quotesinglbase 20;
+  pos \\Aring \\quotedblbase 20;
+  # A-group × @kc6_second_* (quoteright-set)
+  pos \\A \\quoteright -54;
+  pos \\A \\quotedblright -54;
+  pos \\Agrave \\quoteright -54;
+  pos \\Agrave \\quotedblright -54;
+  pos \\Aacute \\quoteright -54;
+  pos \\Aacute \\quotedblright -54;
+  pos \\Acircumflex \\quoteright -54;
+  pos \\Acircumflex \\quotedblright -54;
+  pos \\Atilde \\quoteright -54;
+  pos \\Atilde \\quotedblright -54;
+  pos \\Adieresis \\quoteright -54;
+  pos \\Adieresis \\quotedblright -54;
+  pos \\Aring \\quoteright -54;
+  pos \\Aring \\quotedblright -54;
+  # A-group × v/w/y‑group: force Format-1 pairs to bypass a FEA compiler quirk
+  # where an earlier Format-2 subtable with coverage=A-group swallows these pairs
+  # with value 0.
+  pos \\A \\v -36;
+  pos \\Agrave \\v -36;
+  pos \\Aacute \\v -36;
+  pos \\Acircumflex \\v -36;
+  pos \\Atilde \\v -36;
+  pos \\Adieresis \\v -36;
+  pos \\Aring \\v -36;
+  pos \\A \\w -29;
+  pos \\Agrave \\w -29;
+  pos \\Aacute \\w -29;
+  pos \\Acircumflex \\w -29;
+  pos \\Atilde \\w -29;
+  pos \\Adieresis \\w -29;
+  pos \\Aring \\w -29;
+  pos \\A \\y -31;
+  pos \\Agrave \\y -31;
+  pos \\Aacute \\y -31;
+  pos \\Acircumflex \\y -31;
+  pos \\Atilde \\y -31;
+  pos \\Adieresis \\y -31;
+  pos \\Aring \\y -31;
+  pos \\A \\yacute -31;
+  pos \\Agrave \\yacute -31;
+  pos \\Aacute \\yacute -31;
+  pos \\Acircumflex \\yacute -31;
+  pos \\Atilde \\yacute -31;
+  pos \\Adieresis \\yacute -31;
+  pos \\Aring \\yacute -31;
+  pos \\A \\ydieresis -31;
+  pos \\Agrave \\ydieresis -31;
+  pos \\Aacute \\ydieresis -31;
+  pos \\Acircumflex \\ydieresis -31;
+  pos \\Atilde \\ydieresis -31;
+  pos \\Adieresis \\ydieresis -31;
+  pos \\Aring \\ydieresis -31;
+  subtable;
+  # ── Class-based rules ──────────────────────────────────────────────────
+  @kc6_first_1 = [ \\A \\Agrave \\Aacute \\Acircumflex \\Atilde \\Adieresis \\Aring ];
+  @kc6_first_2 = [ \\B ];
+  @kc6_first_3 = [ \\F ];
+  @kc6_first_4 = [ \\K ];
+  @kc6_first_5 = [ \\L ];
+  @kc6_first_6 = [ \\P ];
+  @kc6_first_7 = [ \\T ];
+  @kc6_first_8 = [ \\U \\Ugrave \\Uacute \\Ucircumflex \\Udieresis ];
+  @kc6_first_9 = [ \\V ];
+  @kc6_first_10 = [ \\W ];
+  @kc6_first_11 = [ \\X ];
+  @kc6_first_12 = [ \\Y \\Yacute \\Ydieresis ];
+  @kc6_second_1 = [ \\C \\G \\O \\Q \\Ccedilla \\Ograve \\Oacute \\Ocircumflex \\Otilde \\Odieresis \\Oslash \\OE ];
+  @kc6_second_2 = [ \\T ];
+  @kc6_second_3 = [ \\U \\Ugrave \\Uacute \\Ucircumflex \\Udieresis ];
+  @kc6_second_4 = [ \\V ];
+  @kc6_second_5 = [ \\W ];
+  @kc6_second_6 = [ \\Y \\Yacute \\Ydieresis ];
+  @kc6_second_7 = [ \\period \\quotesinglbase \\quotedblbase ];
+  @kc6_second_8 = [ \\quoteright \\quotedblright ];
+  @kc6_second_9 = [ \\v \\w \\y \\yacute \\ydieresis ];
+  @kc6_second_10 = [ \\A \\Agrave \\Aacute \\Acircumflex \\Atilde \\Adieresis \\Aring \\AE ];
+  @kc6_second_11 = [ \\a \\agrave \\aacute \\acircumflex \\atilde \\adieresis \\aring \\ae ];
+  @kc6_second_12 = [ \\b \\h \\i \\k \\l \\m \\n \\p \\r \\u \\igrave \\iacute \\icircumflex \\idieresis \\ntilde \\ugrave
+  \\uacute \\ucircumflex \\udieresis \\thorn ];
+  @kc6_second_13 = [ \\c \\e \\o \\ccedilla \\egrave \\eacute \\ecircumflex \\edieresis \\ograve \\oacute
+  \\ocircumflex \\otilde \\odieresis \\oe ];
+  @kc6_second_13b = [ \\d \\g \\q ];
+  @kc6_second_14 = [ \\s \\scaron ];
+  @kc6_second_15 = [ \\hyphen ];
+  @kc6_second_16 = [ \\quoteleft \\quotedblleft ];
+  @kc6_second_17 = [ \\backslash ];
+  @kc6_second_18 = [ \\colon \\semicolon ];
+  @kc6_second_19 = [ \\x ];
+  @kc6_second_20 = [ \\guillemotright ];
+  pos @kc6_first_1 @kc6_second_1 -20;    # A+C/G/O/Q
+  pos @kc6_first_1 @kc6_second_2 -72;    # A+T
+  pos @kc6_first_1 @kc6_second_3 -15;    # A+U
+  pos @kc6_first_1 @kc6_second_4 -46;    # A+V
+  pos @kc6_first_1 @kc6_second_5 -27;    # A+W
+  pos @kc6_first_1 @kc6_second_6 -59;    # A+Y
+  pos @kc6_first_1 @kc6_second_7 20;
+  pos @kc6_first_1 @kc6_second_8 -54;
+  pos @kc6_first_1 @kc6_second_9 -32;   # A+v/w/y avg (blocked by subtable split; handled via Format-1 above)
+  pos @kc6_first_2 @kc6_second_4 -1;
+  pos @kc6_first_2 @kc6_second_5 -5;
+  pos @kc6_first_3 @kc6_second_7 -100;
+  pos @kc6_first_3 @kc6_second_9 -20;
+  pos @kc6_first_3 @kc6_second_10 -70;
+  pos @kc6_first_3 @kc6_second_11 -51;
+  pos @kc6_first_3 @kc6_second_13 -42;
+  pos @kc6_first_3 @kc6_second_13b -14;
+  pos @kc6_first_3 @kc6_second_14 -47;
+  pos @kc6_first_4 @kc6_second_1 -26;
+  pos @kc6_first_4 @kc6_second_9 -40;
+  pos @kc6_first_4 @kc6_second_11 -10;
+  pos @kc6_first_4 @kc6_second_13 -11;
+  pos @kc6_first_4 @kc6_second_13b -8;
+  pos @kc6_first_5 @kc6_second_1 -30;
+  pos @kc6_first_5 @kc6_second_2 -90;
+  pos @kc6_first_5 @kc6_second_3 -30;
+  pos @kc6_first_5 @kc6_second_4 -60;
+  pos @kc6_first_5 @kc6_second_5 -36;
+  pos @kc6_first_5 @kc6_second_6 -90;
+  pos @kc6_first_5 @kc6_second_8 -104;
+  pos @kc6_first_5 @kc6_second_9 -93;
+  pos @kc6_first_5 @kc6_second_15 -24;
+  pos @kc6_first_5 @kc6_second_16 -123;
+  pos @kc6_first_5 @kc6_second_17 -51;
+  pos @kc6_first_6 @kc6_second_7 -140;
+  pos @kc6_first_6 @kc6_second_10 -45;
+  pos @kc6_first_6 @kc6_second_11 -8;
+  pos @kc6_first_7 @kc6_second_1 -24;
+  pos @kc6_first_7 @kc6_second_5 20;
+  pos @kc6_first_7 @kc6_second_7 -98;
+  pos @kc6_first_7 @kc6_second_9 -48;
+  pos @kc6_first_7 @kc6_second_10 -72;
+  pos @kc6_first_7 @kc6_second_11 -72;
+  pos @kc6_first_7 @kc6_second_13 -66;
+  pos @kc6_first_7 @kc6_second_13b -40;
+  pos @kc6_first_7 @kc6_second_14 -50;
+  pos @kc6_first_7 @kc6_second_15 -72;
+  pos @kc6_first_7 @kc6_second_18 -20;
+  pos @kc6_first_7 @kc6_second_19 -37;
+  pos @kc6_first_8 @kc6_second_7 -21;
+  pos @kc6_first_8 @kc6_second_10 -25;
+  pos @kc6_first_9 @kc6_second_1 -7;     # V+C/G/O/Q
+  pos @kc6_first_9 @kc6_second_7 -90;
+  pos @kc6_first_9 @kc6_second_9 1;
+  pos @kc6_first_9 @kc6_second_10 -46;   # V+A
+  pos @kc6_first_9 @kc6_second_11 -40;
+  pos @kc6_first_9 @kc6_second_13 -39;
+  pos @kc6_first_9 @kc6_second_15 -40;
+  pos @kc6_first_9 @kc6_second_18 -19;
+  pos @kc6_first_9 @kc6_second_20 -10;
+  pos @kc6_first_10 @kc6_second_1 -7;    # W+C/G/O/Q
+  pos @kc6_first_10 @kc6_second_7 -60;
+  pos @kc6_first_10 @kc6_second_10 -27;  # W+A
+  pos @kc6_first_10 @kc6_second_11 -19;
+  pos @kc6_first_10 @kc6_second_13 -18;
+  pos @kc6_first_10 @kc6_second_15 -32;
+  pos @kc6_first_11 @kc6_second_1 -7;
+  pos @kc6_first_11 @kc6_second_13 -10;
+  pos @kc6_first_12 @kc6_second_1 -12;    # Y+C/G/O/Q
+  pos @kc6_first_12 @kc6_second_7 -96;    # Y+period
+  pos @kc6_first_12 @kc6_second_9 -28;    # Y+v/w/y avg
+  pos @kc6_first_12 @kc6_second_10 -59;   # Y+A
+  pos @kc6_first_12 @kc6_second_11 -56;   # Y+a
+  pos @kc6_first_12 @kc6_second_13 -58;   # Y+c/e/o
+  pos @kc6_first_12 @kc6_second_13b -56;  # Y+d/g/q
+  pos @kc6_first_12 @kc6_second_14 -56;   # Y+s
+  pos @kc6_first_12 @kc6_second_15 -92;   # Y+hyphen
+  pos @kc6_first_12 @kc6_second_18 -53;   # Y+colon/semi
+  pos @kc6_first_12 @kc6_second_19 -43;   # Y+x
+} kernHorizontalKerninginLatinlookup1;
+
+lookup kernHorizontalKerninginLatinlookup3 {
+  lookupflag 0;
+  @kc8_first_1 = [ \\f ];
+  @kc8_first_2 = [ \\a \\d \\g \\h \\i \\j \\m \\n \\q \\u \\agrave \\aacute \\acircumflex \\atilde \\adieresis \\aring
+  \\igrave \\iacute \\icircumflex \\idieresis \\ntilde \\ugrave \\uacute
+  \\ucircumflex \\udieresis \\fi ];
+  @kc8_first_3 = [ \\b \\c \\e \\o \\p \\ae \\ccedilla \\egrave \\eacute \\ecircumflex \\edieresis \\ograve \\oacute
+  \\ocircumflex \\otilde \\odieresis \\oslash \\thorn \\oe ];
+  @kc8_first_4 = [ \\r ];
+  @kc8_first_5 = [ \\v \\w \\y \\yacute \\ydieresis ];
+  @kc8_first_6 = [ \\x ];
+  @kc8_second_1 = [ \\f \\fi \\fl ];
+  @kc8_second_2 = [ \\period \\quotesinglbase \\quotedblbase ];
+  @kc8_second_3 = [ \\quoteright \\quotedblright ];
+  @kc8_second_4 = [ \\x ];
+  @kc8_second_5 = [ \\c \\d \\e \\g \\o \\q \\ccedilla \\egrave \\eacute \\ecircumflex \\edieresis \\ograve \\oacute
+  \\ocircumflex \\otilde \\odieresis \\oe ];
+  pos @kc8_first_1 @kc8_second_1 19;
+  pos @kc8_first_1 @kc8_second_2 -40;
+  pos @kc8_first_1 @kc8_second_3 31;
+  pos @kc8_first_2 @kc8_second_3 -2;
+  pos @kc8_first_3 @kc8_second_4 -10;
+  pos @kc8_first_4 @kc8_second_2 -63;
+  pos @kc8_first_5 @kc8_second_2 -65;
+  pos @kc8_first_5 @kc8_second_3 9;
+  pos @kc8_first_6 @kc8_second_5 -13;
+} kernHorizontalKerninginLatinlookup3;
+
+lookup kernHorizontalKerninglookup4 {
+  lookupflag 0;
+  @kc9_first_1 = [ \\hyphen ];
+  @kc9_first_2 = [ \\quoteleft \\quotedblleft ];
+  @kc9_first_3 = [ \\quoteright \\quotedblright ];
+  @kc9_first_4 = [ \\guillemotleft ];
+  @kc9_first_5 = [ \\guillemotright ];
+  @kc9_first_6 = [ \\quotedblbase ];
+  @kc9_second_1 = [ \\T ];
+  @kc9_second_2 = [ \\V ];
+  @kc9_second_3 = [ \\W ];
+  @kc9_second_4 = [ \\Y \\Yacute \\Ydieresis ];
+  @kc9_second_5 = [ \\A \\Agrave \\Aacute \\Acircumflex \\Atilde \\Adieresis \\Aring \\AE ];
+  @kc9_second_6 = [ \\J ];
+  @kc9_second_7 = [ \\c \\d \\e \\g \\o \\q \\ccedilla \\egrave \\eacute \\ecircumflex \\edieresis \\ograve \\oacute
+  \\ocircumflex \\otilde \\odieresis \\oe ];
+  @kc9_second_8 = [ \\s \\scaron ];
+  @kc9_second_9 = [ \\v \\w \\y \\yacute \\ydieresis ];
+  pos @kc9_first_1 @kc9_second_1 -72;
+  pos @kc9_first_1 @kc9_second_2 -64;
+  pos @kc9_first_1 @kc9_second_3 -32;
+  pos @kc9_first_1 @kc9_second_4 -92;
+  pos @kc9_first_2 @kc9_second_2 20;
+  pos @kc9_first_2 @kc9_second_4 20;
+  pos @kc9_first_2 @kc9_second_5 -54;
+  pos @kc9_first_2 @kc9_second_6 -77;
+  pos @kc9_first_3 @kc9_second_7 -65;
+  pos @kc9_first_3 @kc9_second_8 -45;
+  pos @kc9_first_3 @kc9_second_9 16;
+  pos @kc9_first_4 @kc9_second_2 -10;
+  pos @kc9_first_4 @kc9_second_4 -51;
+  pos @kc9_first_5 @kc9_second_1 -51;
+  pos @kc9_first_5 @kc9_second_4 -61;
+  pos @kc9_first_6 @kc9_second_1 -72;
+  pos @kc9_first_6 @kc9_second_2 -72;
+  pos @kc9_first_6 @kc9_second_4 -72;
+} kernHorizontalKerninglookup4;
+
+lookup kernHorizontalKerningExtra useExtension {
+  lookupflag 0;
+  # BEGIN imported kerning pairs, factorized to class rules
+  # Source pairs: 7301  |  left classes: 104  |  right classes: 108  |  rules: 1276
+  @kcE_first_1 = [ \\space ];
+  @kcE_first_2 = [ \\quotesingle ];
+  @kcE_first_3 = [ \\parenleft ];
+  @kcE_first_4 = [ \\hyphen ];
+  @kcE_first_5 = [ \\period ];
+  @kcE_first_6 = [ \\slash ];
+  @kcE_first_7 = [ \\seven ];
+  @kcE_first_8 = [ \\A \\Agrave \\Aacute \\Acircumflex \\Atilde \\Adieresis \\Aring ];
+  @kcE_first_9 = [ \\B ];
+  @kcE_first_10 = [ \\C \\Ccedilla \\Cacute \\Ccircumflex \\Cdotaccent \\Ccaron ];
+  @kcE_first_11 = [ \\D \\Eth \\Dcaron \\Dcroat ];
+  @kcE_first_12 = [ \\E \\AE \\Egrave \\Eacute \\Ecircumflex \\Edieresis \\Emacron \\Ebreve \\Edotaccent \\Eogonek \\Ecaron \\OE ];
+  @kcE_first_13 = [ \\F ];
+  @kcE_first_14 = [ \\G \\Gcircumflex \\Gbreve \\Gdotaccent \\Gcommaaccent ];
+  @kcE_first_15 = [ \\J \\IJ \\Jcircumflex \\Utilde \\Umacron \\Ubreve \\Uring \\Uhungarumlaut ];
+  @kcE_first_16 = [ \\K ];
+  @kcE_first_17 = [ \\L ];
+  @kcE_first_18 = [ \\P ];
+  @kcE_first_19 = [ \\Q ];
+  @kcE_first_20 = [ \\R ];
+  @kcE_first_21 = [ \\S ];
+  @kcE_first_22 = [ \\T ];
+  @kcE_first_23 = [ \\U \\Ugrave \\Uacute \\Ucircumflex \\Udieresis ];
+  @kcE_first_24 = [ \\V ];
+  @kcE_first_25 = [ \\W ];
+  @kcE_first_26 = [ \\X ];
+  @kcE_first_27 = [ \\Y \\Yacute \\Ydieresis ];
+  @kcE_first_28 = [ \\Z ];
+  @kcE_first_29 = [ \\a \\m \\n \\agrave \\aacute \\acircumflex \\atilde \\adieresis \\aring \\ntilde \\amacron \\abreve \\aogonek \\hcircumflex \\hbar \\nacute \\ncommaaccent \\ncaron \\eng ];
+  @kcE_first_30 = [ \\b \\p \\thorn ];
+  @kcE_first_31 = [ \\c \\ccedilla ];
+  @kcE_first_32 = [ \\e \\ae \\egrave \\eacute \\ecircumflex \\edieresis \\oe ];
+  @kcE_first_33 = [ \\f ];
+  @kcE_first_34 = [ \\h ];
+  @kcE_first_35 = [ \\k \\kcommaaccent ];
+  @kcE_first_36 = [ \\l \\lcommaaccent ];
+  @kcE_first_37 = [ \\o \\ograve \\oacute \\ocircumflex \\otilde \\odieresis ];
+  @kcE_first_38 = [ \\r ];
+  @kcE_first_39 = [ \\t \\tcedilla \\tcommaaccent ];
+  @kcE_first_40 = [ \\v \\yacute \\ydieresis ];
+  @kcE_first_41 = [ \\w ];
+  @kcE_first_42 = [ \\x ];
+  @kcE_first_43 = [ \\y ];
+  @kcE_first_44 = [ \\exclamdown ];
+  @kcE_first_45 = [ \\guillemotleft ];
+  @kcE_first_46 = [ \\guillemotright ];
+  @kcE_first_47 = [ \\questiondown ];
+  @kcE_first_48 = [ \\Oslash ];
+  @kcE_first_49 = [ \\Thorn ];
+  @kcE_first_50 = [ \\Amacron \\Abreve \\Aogonek ];
+  @kcE_first_51 = [ \\cacute \\ccircumflex \\cdotaccent \\ccaron ];
+  @kcE_first_52 = [ \\dcaron ];
+  @kcE_first_53 = [ \\emacron \\ebreve \\edotaccent \\eogonek \\ecaron ];
+  @kcE_first_54 = [ \\Kcommaaccent ];
+  @kcE_first_55 = [ \\Lacute \\Lcommaaccent ];
+  @kcE_first_56 = [ \\lcaron ];
+  @kcE_first_57 = [ \\omacron \\obreve \\ohungarumlaut ];
+  @kcE_first_58 = [ \\Racute \\Rcommaaccent \\Rcaron ];
+  @kcE_first_59 = [ \\racute \\rcommaaccent \\rcaron ];
+  @kcE_first_60 = [ \\Sacute \\Scircumflex \\Scedilla \\Scaron \\Scommaaccent ];
+  @kcE_first_61 = [ \\Tcedilla \\Tcaron \\Tcommaaccent ];
+  @kcE_first_62 = [ \\Tbar ];
+  @kcE_first_63 = [ \\Wcircumflex \\Wgrave \\Wacute \\Wdieresis ];
+  @kcE_first_64 = [ \\wcircumflex \\wgrave \\wacute \\wdieresis ];
+  @kcE_first_65 = [ \\Ycircumflex \\Ygrave ];
+  @kcE_first_66 = [ \\ycircumflex \\ygrave ];
+  @kcE_first_67 = [ \\Zacute \\Zdotaccent \\Zcaron ];
+  @kcE_first_68 = [ \\Alpha ];
+  @kcE_first_69 = [ \\alpha ];
+  @kcE_first_70 = [ \\Djecyr \\Tshecyr ];
+  @kcE_first_71 = [ \\Gjecyr \\Gheupturncyrillic ];
+  @kcE_first_72 = [ \\Ljecyr \\Njecyr \\Hardcyr \\Softcyr ];
+  @kcE_first_73 = [ \\Kjecyr \\Zhecyr \\Kacyr ];
+  @kcE_first_74 = [ \\Ushortcyr ];
+  @kcE_first_75 = [ \\Acyr ];
+  @kcE_first_76 = [ \\Becyr ];
+  @kcE_first_77 = [ \\Vecyr \\Zecyr ];
+  @kcE_first_78 = [ \\Gecyr ];
+  @kcE_first_79 = [ \\Decyr \\Tsecyr \\Shchacyr ];
+  @kcE_first_80 = [ \\Ocyr \\Ereversedcyr \\Yucyr ];
+  @kcE_first_81 = [ \\Ercyr ];
+  @kcE_first_82 = [ \\Escyr ];
+  @kcE_first_83 = [ \\Tecyr ];
+  @kcE_first_84 = [ \\Ucyr ];
+  @kcE_first_85 = [ \\Efcyr ];
+  @kcE_first_86 = [ \\Hacyr ];
+  @kcE_first_87 = [ \\acyr \\vecyr \\zecyr ];
+  @kcE_first_88 = [ \\becyr ];
+  @kcE_first_89 = [ \\gecyr \\gjecyr \\gheupturncyrillic ];
+  @kcE_first_90 = [ \\decyr \\tsecyr \\shchacyr ];
+  @kcE_first_91 = [ \\iecyr \\ercyr \\iegravecyr \\iocyr ];
+  @kcE_first_92 = [ \\ocyr \\efcyr \\ereversedcyr \\yucyr ];
+  @kcE_first_93 = [ \\escyr ];
+  @kcE_first_94 = [ \\tecyr ];
+  @kcE_first_95 = [ \\ucyr \\ushortcyr ];
+  @kcE_first_96 = [ \\hacyr ];
+  @kcE_first_97 = [ \\hardcyr \\softcyr \\ljecyr \\njecyr ];
+  @kcE_first_98 = [ \\djecyr \\tshecyr ];
+  @kcE_first_99 = [ \\quoteleft \\quotedblleft ];
+  @kcE_first_100 = [ \\quoteright ];
+  @kcE_first_101 = [ \\quotesinglbase ];
+  @kcE_first_102 = [ \\bullet ];
+  @kcE_first_103 = [ \\guilsinglleft ];
+  @kcE_first_104 = [ \\guilsinglright ];
+  @kcE_second_1 = [ \\T ];
+  @kcE_second_2 = [ \\V ];
+  @kcE_second_3 = [ \\W ];
+  @kcE_second_4 = [ \\Y \\Yacute \\Ydieresis ];
+  @kcE_second_5 = [ \\backslash ];
+  @kcE_second_6 = [ \\Tcedilla \\Tcaron \\Tcommaaccent ];
+  @kcE_second_7 = [ \\Wcircumflex \\Wgrave \\Wacute \\Wdieresis ];
+  @kcE_second_8 = [ \\Ycircumflex \\Ygrave ];
+  @kcE_second_9 = [ \\period ];
+  @kcE_second_10 = [ \\A \\Agrave \\Aacute \\Acircumflex \\Atilde \\Adieresis \\Aring ];
+  @kcE_second_11 = [ \\J ];
+  @kcE_second_12 = [ \\t \\tcedilla \\tcaron \\tcommaaccent ];
+  @kcE_second_13 = [ \\Amacron \\Abreve \\Aogonek ];
+  @kcE_second_14 = [ \\Jcircumflex ];
+  @kcE_second_15 = [ \\Alpha ];
+  @kcE_second_16 = [ \\j ];
+  @kcE_second_17 = [ \\S ];
+  @kcE_second_18 = [ \\X ];
+  @kcE_second_19 = [ \\v ];
+  @kcE_second_20 = [ \\w ];
+  @kcE_second_21 = [ \\x ];
+  @kcE_second_22 = [ \\y \\yacute \\ydieresis ];
+  @kcE_second_23 = [ \\Sacute \\Scircumflex \\Scedilla \\Scaron \\Scommaaccent ];
+  @kcE_second_24 = [ \\Tbar ];
+  @kcE_second_25 = [ \\wcircumflex \\wgrave \\wacute \\wdieresis ];
+  @kcE_second_26 = [ \\ycircumflex \\ygrave ];
+  @kcE_second_27 = [ \\Ushortcyr ];
+  @kcE_second_28 = [ \\Tecyr ];
+  @kcE_second_29 = [ \\Ucyr ];
+  @kcE_second_30 = [ \\Hacyr ];
+  @kcE_second_31 = [ \\tecyr ];
+  @kcE_second_32 = [ \\hacyr ];
+  @kcE_second_33 = [ \\space ];
+  @kcE_second_34 = [ \\quotesingle ];
+  @kcE_second_35 = [ \\quoteright ];
+  @kcE_second_36 = [ \\seven ];
+  @kcE_second_37 = [ \\slash ];
+  @kcE_second_38 = [ \\asterisk ];
+  @kcE_second_39 = [ \\hyphen ];
+  @kcE_second_40 = [ \\colon \\semicolon ];
+  @kcE_second_41 = [ \\question ];
+  @kcE_second_42 = [ \\c \\e \\o \\ccedilla \\egrave \\eacute \\ecircumflex \\edieresis \\ograve \\oacute \\ocircumflex \\otilde \\odieresis \\oe ];
+  @kcE_second_43 = [ \\d \\q ];
+  @kcE_second_44 = [ \\f ];
+  @kcE_second_45 = [ \\l ];
+  @kcE_second_46 = [ \\u \\ugrave \\uacute \\ucircumflex \\udieresis ];
+  @kcE_second_47 = [ \\guillemotleft \\guilsinglleft ];
+  @kcE_second_48 = [ \\registered ];
+  @kcE_second_49 = [ \\Cacute \\Ccircumflex \\Cdotaccent \\Ccaron \\Gcircumflex \\Gbreve \\Gdotaccent \\Gcommaaccent \\Omacron \\Obreve \\Ohungarumlaut ];
+  @kcE_second_50 = [ \\cacute \\ccircumflex \\cdotaccent \\ccaron \\emacron \\ebreve \\edotaccent \\eogonek \\ecaron \\omacron \\obreve \\ohungarumlaut ];
+  @kcE_second_51 = [ \\dcaron \\dcroat ];
+  @kcE_second_52 = [ \\Utilde \\Umacron \\Ubreve \\Uring \\Uhungarumlaut \\Uogonek ];
+  @kcE_second_53 = [ \\utilde \\umacron \\ubreve \\uring \\uhungarumlaut \\uogonek ];
+  @kcE_second_54 = [ \\bullet ];
+  @kcE_second_55 = [ \\AE ];
+  @kcE_second_56 = [ \\Z \\Zacute \\Zdotaccent \\Zcaron ];
+  @kcE_second_57 = [ \\oslash ];
+  @kcE_second_58 = [ \\amacron \\abreve \\aogonek ];
+  @kcE_second_59 = [ \\gcircumflex \\gbreve \\gdotaccent \\gcommaaccent ];
+  @kcE_second_60 = [ \\sacute \\scircumflex \\scedilla \\scommaaccent ];
+  @kcE_second_61 = [ \\U \\Ugrave \\Uacute \\Ucircumflex \\Udieresis ];
+  @kcE_second_62 = [ \\guillemotright ];
+  @kcE_second_63 = [ \\guilsinglright ];
+  @kcE_second_64 = [ \\exclam ];
+  @kcE_second_65 = [ \\C \\G \\O \\Q \\Ccedilla \\Ograve \\Oacute \\Ocircumflex \\Otilde \\Odieresis \\OE ];
+  @kcE_second_66 = [ \\zacute \\zdotaccent \\zcaron ];
+  @kcE_second_67 = [ \\g ];
+  @kcE_second_68 = [ \\m ];
+  @kcE_second_69 = [ \\s \\scaron ];
+  @kcE_second_70 = [ \\z ];
+  @kcE_second_71 = [ \\a \\agrave \\aacute \\acircumflex \\atilde \\adieresis \\aring \\ae ];
+  @kcE_second_72 = [ \\idieresis ];
+  @kcE_second_73 = [ \\Djecyr \\Tshecyr ];
+  @kcE_second_74 = [ \\parenright ];
+  @kcE_second_75 = [ \\b \\h \\k \\n \\p \\r \\germandbls \\igrave \\iacute \\icircumflex \\ntilde \\thorn \\hcircumflex \\hbar \\itilde \\imacron \\ibreve \\iogonek \\idotless \\ij \\jcircumflex \\kcommaaccent \\lacute \\lcommaaccent \\lcaron \\nacute \\ncommaaccent \\ncaron \\eng \\racute \\rcommaaccent \\rcaron \\jdotless ];
+  @kcE_second_76 = [ \\i ];
+  @kcE_second_77 = [ \\Oslash ];
+  @kcE_second_78 = [ \\quotedblright ];
+  @kcE_second_79 = [ \\comma \\quotesinglbase \\quotedblbase \\ellipsis ];
+  @kcE_second_80 = [ \\Acyr ];
+  @kcE_second_81 = [ \\Decyr ];
+  @kcE_second_82 = [ \\Elcyr ];
+  @kcE_second_83 = [ \\Ocyr ];
+  @kcE_second_84 = [ \\Escyr ];
+  @kcE_second_85 = [ \\acyr ];
+  @kcE_second_86 = [ \\vecyr \\gecyr \\icyr \\kacyr \\emcyr \\encyr \\pecyr \\ercyr \\tsecyr \\shacyr \\shchacyr \\ylongcyr \\softcyr \\yucyr \\djecyr \\gjecyr \\iukrcyr \\yukrcyr \\jecyr \\njecyr \\tshecyr \\kjecyr \\igravecyr \\dzhecyr \\gheupturncyrillic ];
+  @kcE_second_87 = [ \\decyr ];
+  @kcE_second_88 = [ \\iecyr \\ocyr \\escyr \\iegravecyr \\eukrcyr ];
+  @kcE_second_89 = [ \\zhecyr ];
+  @kcE_second_90 = [ \\zecyr ];
+  @kcE_second_91 = [ \\ishortcyr ];
+  @kcE_second_92 = [ \\elcyr \\ljecyr ];
+  @kcE_second_93 = [ \\ucyr ];
+  @kcE_second_94 = [ \\yacyr ];
+  @kcE_second_95 = [ \\iocyr ];
+  @kcE_second_96 = [ \\ushortcyr ];
+  @kcE_second_97 = [ \\Checyr ];
+  @kcE_second_98 = [ \\Efcyr ];
+  @kcE_second_99 = [ \\Zecyr ];
+  @kcE_second_100 = [ \\Yacyr ];
+  @kcE_second_101 = [ \\becyr ];
+  @kcE_second_102 = [ \\efcyr ];
+  @kcE_second_103 = [ \\checyr ];
+  @kcE_second_104 = [ \\ereversedcyr ];
+  @kcE_second_105 = [ \\Ljecyr ];
+  @kcE_second_106 = [ \\Jecyr ];
+  @kcE_second_107 = [ \\Zhecyr ];
+  @kcE_second_108 = [ \\hardcyr ];
+  pos @kcE_first_1 @kcE_second_1 -11;
+  pos @kcE_first_1 @kcE_second_2 -27;
+  pos @kcE_first_1 @kcE_second_3 -19;
+  pos @kcE_first_1 @kcE_second_4 -18;
+  pos @kcE_first_1 @kcE_second_5 -27;
+  pos @kcE_first_1 @kcE_second_6 -11;
+  pos @kcE_first_1 @kcE_second_7 -19;
+  pos @kcE_first_1 @kcE_second_8 -18;
+  pos @kcE_first_2 @kcE_second_1 38;
+  pos @kcE_first_2 @kcE_second_2 14;
+  pos @kcE_first_2 @kcE_second_3 14;
+  pos @kcE_first_2 @kcE_second_4 7;
+  pos @kcE_first_2 @kcE_second_5 14;
+  pos @kcE_first_2 @kcE_second_6 38;
+  pos @kcE_first_2 @kcE_second_7 14;
+  pos @kcE_first_2 @kcE_second_8 7;
+  pos @kcE_first_2 @kcE_second_9 -80;
+  pos @kcE_first_2 @kcE_second_10 -80;
+  pos @kcE_first_2 @kcE_second_11 -78;
+  pos @kcE_first_2 @kcE_second_12 6;
+  pos @kcE_first_2 @kcE_second_13 -80;
+  pos @kcE_first_2 @kcE_second_14 -78;
+  pos @kcE_first_2 @kcE_second_15 -80;
+  pos @kcE_first_3 @kcE_second_16 18;
+  pos @kcE_first_4 @kcE_second_5 -64;
+  pos @kcE_first_4 @kcE_second_6 -68;
+  pos @kcE_first_4 @kcE_second_7 -30;
+  pos @kcE_first_4 @kcE_second_8 -92;
+  pos @kcE_first_4 @kcE_second_10 -14;
+  pos @kcE_first_4 @kcE_second_11 -34;
+  pos @kcE_first_4 @kcE_second_13 -14;
+  pos @kcE_first_4 @kcE_second_14 -34;
+  pos @kcE_first_4 @kcE_second_15 -15;
+  pos @kcE_first_4 @kcE_second_17 -7;
+  pos @kcE_first_4 @kcE_second_18 -46;
+  pos @kcE_first_4 @kcE_second_19 -11;
+  pos @kcE_first_4 @kcE_second_20 -5;
+  pos @kcE_first_4 @kcE_second_21 -27;
+  pos @kcE_first_4 @kcE_second_22 -11;
+  pos @kcE_first_4 @kcE_second_23 -7;
+  pos @kcE_first_4 @kcE_second_24 -34;
+  pos @kcE_first_4 @kcE_second_25 -5;
+  pos @kcE_first_4 @kcE_second_26 -11;
+  pos @kcE_first_4 @kcE_second_27 -30;
+  pos @kcE_first_4 @kcE_second_28 -60;
+  pos @kcE_first_4 @kcE_second_29 -30;
+  pos @kcE_first_4 @kcE_second_30 -20;
+  pos @kcE_first_4 @kcE_second_31 -20;
+  pos @kcE_first_4 @kcE_second_32 -20;
+  pos @kcE_first_5 @kcE_second_33 -21;
+  pos @kcE_first_5 @kcE_second_34 -80;
+  pos @kcE_first_5 @kcE_second_35 -77;
+  pos @kcE_first_6 @kcE_second_36 20;
+  pos @kcE_first_7 @kcE_second_37 -41;
+  pos @kcE_first_8 @kcE_second_5 -46;
+  pos @kcE_first_8 @kcE_second_6 -72;
+  pos @kcE_first_8 @kcE_second_7 -27;
+  pos @kcE_first_8 @kcE_second_8 -59;
+  pos @kcE_first_8 @kcE_second_12 -9;
+  pos @kcE_first_8 @kcE_second_25 -29;
+  pos @kcE_first_8 @kcE_second_26 -31;
+  pos @kcE_first_8 @kcE_second_34 -80;
+  pos @kcE_first_8 @kcE_second_38 -82;
+  pos @kcE_first_8 @kcE_second_39 -14;
+  pos @kcE_first_8 @kcE_second_40 7;
+  pos @kcE_first_8 @kcE_second_41 -36;
+  pos @kcE_first_8 @kcE_second_42 -6;
+  pos @kcE_first_8 @kcE_second_43 -4;
+  pos @kcE_first_8 @kcE_second_44 -2;
+  pos @kcE_first_8 @kcE_second_45 -2;
+  pos @kcE_first_8 @kcE_second_46 -4;
+  pos @kcE_first_8 @kcE_second_47 -16;
+  pos @kcE_first_8 @kcE_second_48 -43;
+  pos @kcE_first_8 @kcE_second_49 -20;
+  pos @kcE_first_8 @kcE_second_50 -6;
+  pos @kcE_first_8 @kcE_second_51 -4;
+  pos @kcE_first_8 @kcE_second_52 -15;
+  pos @kcE_first_8 @kcE_second_53 -4;
+  pos @kcE_first_8 @kcE_second_54 -22;
+  pos @kcE_first_9 @kcE_second_5 -8;
+  pos @kcE_first_9 @kcE_second_8 -20;
+  pos @kcE_first_9 @kcE_second_10 -4;
+  pos @kcE_first_9 @kcE_second_11 -8;
+  pos @kcE_first_9 @kcE_second_13 -4;
+  pos @kcE_first_9 @kcE_second_14 -8;
+  pos @kcE_first_9 @kcE_second_18 -16;
+  pos @kcE_first_9 @kcE_second_55 -23;
+  pos @kcE_first_10 @kcE_second_1 -18;
+  pos @kcE_first_10 @kcE_second_6 -18;
+  pos @kcE_first_11 @kcE_second_1 -24;
+  pos @kcE_first_11 @kcE_second_2 -15;
+  pos @kcE_first_11 @kcE_second_3 -10;
+  pos @kcE_first_11 @kcE_second_4 -22;
+  pos @kcE_first_11 @kcE_second_5 -15;
+  pos @kcE_first_11 @kcE_second_6 -24;
+  pos @kcE_first_11 @kcE_second_7 -10;
+  pos @kcE_first_11 @kcE_second_8 -22;
+  pos @kcE_first_11 @kcE_second_9 -16;
+  pos @kcE_first_11 @kcE_second_10 -16;
+  pos @kcE_first_11 @kcE_second_11 -13;
+  pos @kcE_first_11 @kcE_second_13 -16;
+  pos @kcE_first_11 @kcE_second_14 -13;
+  pos @kcE_first_11 @kcE_second_18 -25;
+  pos @kcE_first_11 @kcE_second_55 -35;
+  pos @kcE_first_11 @kcE_second_56 -6;
+  pos @kcE_first_12 @kcE_second_19 -18;
+  pos @kcE_first_12 @kcE_second_20 -18;
+  pos @kcE_first_12 @kcE_second_22 -18;
+  pos @kcE_first_12 @kcE_second_25 -18;
+  pos @kcE_first_12 @kcE_second_26 -18;
+  pos @kcE_first_13 @kcE_second_13 -60;
+  pos @kcE_first_13 @kcE_second_14 -59;
+  pos @kcE_first_13 @kcE_second_26 -30;
+  pos @kcE_first_13 @kcE_second_50 -42;
+  pos @kcE_first_13 @kcE_second_51 -14;
+  pos @kcE_first_13 @kcE_second_53 -30;
+  pos @kcE_first_13 @kcE_second_57 -17;
+  pos @kcE_first_13 @kcE_second_58 -48;
+  pos @kcE_first_13 @kcE_second_59 -14;
+  pos @kcE_first_13 @kcE_second_60 -17;
+  pos @kcE_first_14 @kcE_second_1 -24;
+  pos @kcE_first_14 @kcE_second_2 -7;
+  pos @kcE_first_14 @kcE_second_3 -7;
+  pos @kcE_first_14 @kcE_second_4 -11;
+  pos @kcE_first_14 @kcE_second_5 -7;
+  pos @kcE_first_14 @kcE_second_6 -24;
+  pos @kcE_first_14 @kcE_second_7 -7;
+  pos @kcE_first_14 @kcE_second_8 -11;
+  pos @kcE_first_14 @kcE_second_9 -9;
+  pos @kcE_first_14 @kcE_second_10 -20;
+  pos @kcE_first_14 @kcE_second_11 -14;
+  pos @kcE_first_14 @kcE_second_13 -20;
+  pos @kcE_first_14 @kcE_second_14 -14;
+  pos @kcE_first_14 @kcE_second_18 -7;
+  pos @kcE_first_14 @kcE_second_55 -32;
+  pos @kcE_first_15 @kcE_second_10 -15;
+  pos @kcE_first_15 @kcE_second_11 -8;
+  pos @kcE_first_15 @kcE_second_13 -15;
+  pos @kcE_first_15 @kcE_second_14 -8;
+  pos @kcE_first_15 @kcE_second_55 -25;
+  pos @kcE_first_16 @kcE_second_17 -6;
+  pos @kcE_first_16 @kcE_second_23 -6;
+  pos @kcE_first_16 @kcE_second_25 -25;
+  pos @kcE_first_16 @kcE_second_26 -24;
+  pos @kcE_first_16 @kcE_second_34 -7;
+  pos @kcE_first_16 @kcE_second_35 -4;
+  pos @kcE_first_16 @kcE_second_38 -23;
+  pos @kcE_first_16 @kcE_second_39 -41;
+  pos @kcE_first_16 @kcE_second_46 -3;
+  pos @kcE_first_16 @kcE_second_47 -50;
+  pos @kcE_first_16 @kcE_second_48 -41;
+  pos @kcE_first_16 @kcE_second_49 -24;
+  pos @kcE_first_16 @kcE_second_50 -11;
+  pos @kcE_first_16 @kcE_second_51 -8;
+  pos @kcE_first_16 @kcE_second_52 -3;
+  pos @kcE_first_16 @kcE_second_53 -3;
+  pos @kcE_first_16 @kcE_second_54 -43;
+  pos @kcE_first_16 @kcE_second_59 -8;
+  pos @kcE_first_16 @kcE_second_61 -3;
+  pos @kcE_first_16 @kcE_second_62 -19;
+  pos @kcE_first_16 @kcE_second_63 -19;
+  pos @kcE_first_17 @kcE_second_6 -90;
+  pos @kcE_first_17 @kcE_second_7 -36;
+  pos @kcE_first_17 @kcE_second_8 -90;
+  pos @kcE_first_17 @kcE_second_9 16;
+  pos @kcE_first_17 @kcE_second_25 -30;
+  pos @kcE_first_17 @kcE_second_26 -16;
+  pos @kcE_first_17 @kcE_second_34 -84;
+  pos @kcE_first_17 @kcE_second_38 -50;
+  pos @kcE_first_17 @kcE_second_41 -13;
+  pos @kcE_first_17 @kcE_second_47 -14;
+  pos @kcE_first_17 @kcE_second_48 -40;
+  pos @kcE_first_17 @kcE_second_49 -30;
+  pos @kcE_first_17 @kcE_second_52 -30;
+  pos @kcE_first_17 @kcE_second_54 -14;
+  pos @kcE_first_17 @kcE_second_62 -7;
+  pos @kcE_first_17 @kcE_second_63 -7;
+  pos @kcE_first_18 @kcE_second_4 -8;
+  pos @kcE_first_18 @kcE_second_8 -8;
+  pos @kcE_first_18 @kcE_second_13 -66;
+  pos @kcE_first_18 @kcE_second_14 -79;
+  pos @kcE_first_18 @kcE_second_18 -18;
+  pos @kcE_first_18 @kcE_second_34 21;
+  pos @kcE_first_18 @kcE_second_35 23;
+  pos @kcE_first_18 @kcE_second_42 -6;
+  pos @kcE_first_18 @kcE_second_50 -6;
+  pos @kcE_first_18 @kcE_second_58 -20;
+  pos @kcE_first_19 @kcE_second_2 -14;
+  pos @kcE_first_19 @kcE_second_3 -11;
+  pos @kcE_first_19 @kcE_second_4 -20;
+  pos @kcE_first_19 @kcE_second_5 -14;
+  pos @kcE_first_19 @kcE_second_7 -11;
+  pos @kcE_first_19 @kcE_second_8 -20;
+  pos @kcE_first_19 @kcE_second_9 10;
+  pos @kcE_first_19 @kcE_second_40 10;
+  pos @kcE_first_19 @kcE_second_64 14;
+  pos @kcE_first_20 @kcE_second_1 -4;
+  pos @kcE_first_20 @kcE_second_2 -11;
+  pos @kcE_first_20 @kcE_second_4 -19;
+  pos @kcE_first_20 @kcE_second_5 -11;
+  pos @kcE_first_20 @kcE_second_6 -4;
+  pos @kcE_first_20 @kcE_second_7 -8;
+  pos @kcE_first_20 @kcE_second_8 -19;
+  pos @kcE_first_20 @kcE_second_11 -4;
+  pos @kcE_first_20 @kcE_second_14 -4;
+  pos @kcE_first_20 @kcE_second_39 -19;
+  pos @kcE_first_20 @kcE_second_47 -33;
+  pos @kcE_first_20 @kcE_second_49 -2;
+  pos @kcE_first_20 @kcE_second_50 -10;
+  pos @kcE_first_20 @kcE_second_51 -8;
+  pos @kcE_first_20 @kcE_second_54 -8;
+  pos @kcE_first_20 @kcE_second_62 -10;
+  pos @kcE_first_20 @kcE_second_63 -10;
+  pos @kcE_first_20 @kcE_second_65 -2;
+  pos @kcE_first_21 @kcE_second_1 -12;
+  pos @kcE_first_21 @kcE_second_2 -7;
+  pos @kcE_first_21 @kcE_second_3 -7;
+  pos @kcE_first_21 @kcE_second_5 -7;
+  pos @kcE_first_21 @kcE_second_6 -12;
+  pos @kcE_first_21 @kcE_second_7 -7;
+  pos @kcE_first_21 @kcE_second_8 -12;
+  pos @kcE_first_21 @kcE_second_10 -7;
+  pos @kcE_first_21 @kcE_second_13 -7;
+  pos @kcE_first_21 @kcE_second_19 -15;
+  pos @kcE_first_21 @kcE_second_20 -7;
+  pos @kcE_first_21 @kcE_second_21 -10;
+  pos @kcE_first_21 @kcE_second_22 -7;
+  pos @kcE_first_21 @kcE_second_25 -7;
+  pos @kcE_first_21 @kcE_second_26 -7;
+  pos @kcE_first_21 @kcE_second_39 16;
+  pos @kcE_first_21 @kcE_second_55 -13;
+  pos @kcE_first_22 @kcE_second_1 13;
+  pos @kcE_first_22 @kcE_second_6 13;
+  pos @kcE_first_22 @kcE_second_12 -7;
+  pos @kcE_first_22 @kcE_second_13 -72;
+  pos @kcE_first_22 @kcE_second_14 -96;
+  pos @kcE_first_22 @kcE_second_25 -48;
+  pos @kcE_first_22 @kcE_second_26 -48;
+  pos @kcE_first_22 @kcE_second_33 -11;
+  pos @kcE_first_22 @kcE_second_34 38;
+  pos @kcE_first_22 @kcE_second_35 38;
+  pos @kcE_first_22 @kcE_second_41 20;
+  pos @kcE_first_22 @kcE_second_44 -7;
+  pos @kcE_first_22 @kcE_second_47 -30;
+  pos @kcE_first_22 @kcE_second_49 -24;
+  pos @kcE_first_22 @kcE_second_50 -66;
+  pos @kcE_first_22 @kcE_second_51 -40;
+  pos @kcE_first_22 @kcE_second_53 -54;
+  pos @kcE_first_22 @kcE_second_54 -38;
+  pos @kcE_first_22 @kcE_second_57 -44;
+  pos @kcE_first_22 @kcE_second_58 -72;
+  pos @kcE_first_22 @kcE_second_60 -50;
+  pos @kcE_first_22 @kcE_second_62 -20;
+  pos @kcE_first_22 @kcE_second_63 -20;
+  pos @kcE_first_22 @kcE_second_66 -31;
+  pos @kcE_first_23 @kcE_second_11 -8;
+  pos @kcE_first_23 @kcE_second_13 -15;
+  pos @kcE_first_23 @kcE_second_14 -8;
+  pos @kcE_first_24 @kcE_second_13 -46;
+  pos @kcE_first_24 @kcE_second_14 -66;
+  pos @kcE_first_24 @kcE_second_21 -15;
+  pos @kcE_first_24 @kcE_second_23 -12;
+  pos @kcE_first_24 @kcE_second_25 -8;
+  pos @kcE_first_24 @kcE_second_26 -7;
+  pos @kcE_first_24 @kcE_second_33 -27;
+  pos @kcE_first_24 @kcE_second_34 14;
+  pos @kcE_first_24 @kcE_second_35 14;
+  pos @kcE_first_24 @kcE_second_43 -46;
+  pos @kcE_first_24 @kcE_second_44 -4;
+  pos @kcE_first_24 @kcE_second_46 -27;
+  pos @kcE_first_24 @kcE_second_47 -43;
+  pos @kcE_first_24 @kcE_second_48 -31;
+  pos @kcE_first_24 @kcE_second_49 -7;
+  pos @kcE_first_24 @kcE_second_50 -51;
+  pos @kcE_first_24 @kcE_second_51 -46;
+  pos @kcE_first_24 @kcE_second_53 -27;
+  pos @kcE_first_24 @kcE_second_54 -34;
+  pos @kcE_first_24 @kcE_second_57 -51;
+  pos @kcE_first_24 @kcE_second_58 -45;
+  pos @kcE_first_24 @kcE_second_59 -46;
+  pos @kcE_first_24 @kcE_second_60 -40;
+  pos @kcE_first_24 @kcE_second_63 -23;
+  pos @kcE_first_24 @kcE_second_66 -21;
+  pos @kcE_first_24 @kcE_second_67 -46;
+  pos @kcE_first_24 @kcE_second_68 -31;
+  pos @kcE_first_24 @kcE_second_69 -40;
+  pos @kcE_first_24 @kcE_second_70 -21;
+  pos @kcE_first_25 @kcE_second_13 -27;
+  pos @kcE_first_25 @kcE_second_14 -55;
+  pos @kcE_first_25 @kcE_second_19 -7;
+  pos @kcE_first_25 @kcE_second_21 -10;
+  pos @kcE_first_25 @kcE_second_22 -7;
+  pos @kcE_first_25 @kcE_second_23 -6;
+  pos @kcE_first_25 @kcE_second_26 -7;
+  pos @kcE_first_25 @kcE_second_33 -19;
+  pos @kcE_first_25 @kcE_second_34 14;
+  pos @kcE_first_25 @kcE_second_35 14;
+  pos @kcE_first_25 @kcE_second_40 -18;
+  pos @kcE_first_25 @kcE_second_43 -27;
+  pos @kcE_first_25 @kcE_second_44 -4;
+  pos @kcE_first_25 @kcE_second_46 -11;
+  pos @kcE_first_25 @kcE_second_47 -33;
+  pos @kcE_first_25 @kcE_second_48 -4;
+  pos @kcE_first_25 @kcE_second_49 -7;
+  pos @kcE_first_25 @kcE_second_50 -31;
+  pos @kcE_first_25 @kcE_second_51 -27;
+  pos @kcE_first_25 @kcE_second_53 -11;
+  pos @kcE_first_25 @kcE_second_54 -27;
+  pos @kcE_first_25 @kcE_second_57 -31;
+  pos @kcE_first_25 @kcE_second_58 -34;
+  pos @kcE_first_25 @kcE_second_59 -27;
+  pos @kcE_first_25 @kcE_second_60 -36;
+  pos @kcE_first_25 @kcE_second_62 -9;
+  pos @kcE_first_25 @kcE_second_63 -9;
+  pos @kcE_first_25 @kcE_second_66 -17;
+  pos @kcE_first_25 @kcE_second_67 -27;
+  pos @kcE_first_25 @kcE_second_68 -11;
+  pos @kcE_first_25 @kcE_second_69 -36;
+  pos @kcE_first_25 @kcE_second_70 -17;
+  pos @kcE_first_26 @kcE_second_19 -34;
+  pos @kcE_first_26 @kcE_second_20 -28;
+  pos @kcE_first_26 @kcE_second_22 -28;
+  pos @kcE_first_26 @kcE_second_25 -28;
+  pos @kcE_first_26 @kcE_second_26 -28;
+  pos @kcE_first_26 @kcE_second_39 -46;
+  pos @kcE_first_26 @kcE_second_43 -6;
+  pos @kcE_first_26 @kcE_second_47 -39;
+  pos @kcE_first_26 @kcE_second_48 -27;
+  pos @kcE_first_26 @kcE_second_49 -7;
+  pos @kcE_first_26 @kcE_second_50 -10;
+  pos @kcE_first_26 @kcE_second_51 -6;
+  pos @kcE_first_26 @kcE_second_54 -37;
+  pos @kcE_first_26 @kcE_second_62 -4;
+  pos @kcE_first_26 @kcE_second_63 -4;
+  pos @kcE_first_27 @kcE_second_13 -59;
+  pos @kcE_first_27 @kcE_second_14 -82;
+  pos @kcE_first_27 @kcE_second_23 -24;
+  pos @kcE_first_27 @kcE_second_25 -23;
+  pos @kcE_first_27 @kcE_second_26 -33;
+  pos @kcE_first_27 @kcE_second_33 -18;
+  pos @kcE_first_27 @kcE_second_34 7;
+  pos @kcE_first_27 @kcE_second_35 7;
+  pos @kcE_first_27 @kcE_second_47 -62;
+  pos @kcE_first_27 @kcE_second_48 -20;
+  pos @kcE_first_27 @kcE_second_49 -12;
+  pos @kcE_first_27 @kcE_second_50 -58;
+  pos @kcE_first_27 @kcE_second_51 -56;
+  pos @kcE_first_27 @kcE_second_53 -48;
+  pos @kcE_first_27 @kcE_second_54 -71;
+  pos @kcE_first_27 @kcE_second_57 -66;
+  pos @kcE_first_27 @kcE_second_58 -56;
+  pos @kcE_first_27 @kcE_second_59 -56;
+  pos @kcE_first_27 @kcE_second_60 -56;
+  pos @kcE_first_27 @kcE_second_62 -37;
+  pos @kcE_first_27 @kcE_second_63 -37;
+  pos @kcE_first_27 @kcE_second_66 -46;
+  pos @kcE_first_28 @kcE_second_19 -8;
+  pos @kcE_first_28 @kcE_second_20 -18;
+  pos @kcE_first_28 @kcE_second_22 -16;
+  pos @kcE_first_28 @kcE_second_25 -18;
+  pos @kcE_first_28 @kcE_second_26 -16;
+  pos @kcE_first_28 @kcE_second_46 -12;
+  pos @kcE_first_28 @kcE_second_50 -18;
+  pos @kcE_first_28 @kcE_second_53 -12;
+  pos @kcE_first_29 @kcE_second_19 -3;
+  pos @kcE_first_29 @kcE_second_20 -2;
+  pos @kcE_first_29 @kcE_second_22 -4;
+  pos @kcE_first_29 @kcE_second_25 -2;
+  pos @kcE_first_29 @kcE_second_26 -4;
+  pos @kcE_first_30 @kcE_second_19 -2;
+  pos @kcE_first_30 @kcE_second_20 -3;
+  pos @kcE_first_30 @kcE_second_22 -4;
+  pos @kcE_first_30 @kcE_second_25 -3;
+  pos @kcE_first_30 @kcE_second_26 -4;
+  pos @kcE_first_31 @kcE_second_42 -12;
+  pos @kcE_first_31 @kcE_second_50 -12;
+  pos @kcE_first_31 @kcE_second_58 -12;
+  pos @kcE_first_31 @kcE_second_71 -12;
+  pos @kcE_first_32 @kcE_second_22 -4;
+  pos @kcE_first_32 @kcE_second_26 -4;
+  pos @kcE_first_33 @kcE_second_34 17;
+  pos @kcE_first_33 @kcE_second_39 -4;
+  pos @kcE_first_33 @kcE_second_41 24;
+  pos @kcE_first_33 @kcE_second_42 -2;
+  pos @kcE_first_33 @kcE_second_50 -2;
+  pos @kcE_first_33 @kcE_second_57 -2;
+  pos @kcE_first_33 @kcE_second_72 13;
+  pos @kcE_first_34 @kcE_second_19 -7;
+  pos @kcE_first_34 @kcE_second_20 -9;
+  pos @kcE_first_34 @kcE_second_22 -7;
+  pos @kcE_first_34 @kcE_second_25 -9;
+  pos @kcE_first_34 @kcE_second_26 -7;
+  pos @kcE_first_35 @kcE_second_22 -20;
+  pos @kcE_first_35 @kcE_second_26 -20;
+  pos @kcE_first_35 @kcE_second_39 -30;
+  pos @kcE_first_35 @kcE_second_42 -12;
+  pos @kcE_first_35 @kcE_second_43 -9;
+  pos @kcE_first_35 @kcE_second_46 -18;
+  pos @kcE_first_35 @kcE_second_50 -12;
+  pos @kcE_first_35 @kcE_second_51 -9;
+  pos @kcE_first_35 @kcE_second_53 -18;
+  pos @kcE_first_35 @kcE_second_58 -6;
+  pos @kcE_first_35 @kcE_second_59 -9;
+  pos @kcE_first_35 @kcE_second_60 -12;
+  pos @kcE_first_35 @kcE_second_67 -9;
+  pos @kcE_first_35 @kcE_second_69 -12;
+  pos @kcE_first_35 @kcE_second_71 -6;
+  pos @kcE_first_36 @kcE_second_9 5;
+  pos @kcE_first_36 @kcE_second_12 -5;
+  pos @kcE_first_36 @kcE_second_19 -4;
+  pos @kcE_first_36 @kcE_second_20 -4;
+  pos @kcE_first_36 @kcE_second_22 -4;
+  pos @kcE_first_36 @kcE_second_25 -4;
+  pos @kcE_first_36 @kcE_second_26 -4;
+  pos @kcE_first_36 @kcE_second_34 -20;
+  pos @kcE_first_36 @kcE_second_35 -20;
+  pos @kcE_first_36 @kcE_second_38 -22;
+  pos @kcE_first_36 @kcE_second_39 -10;
+  pos @kcE_first_36 @kcE_second_45 -2;
+  pos @kcE_first_36 @kcE_second_48 -20;
+  pos @kcE_first_37 @kcE_second_19 -2;
+  pos @kcE_first_37 @kcE_second_20 -4;
+  pos @kcE_first_37 @kcE_second_22 -4;
+  pos @kcE_first_37 @kcE_second_25 -4;
+  pos @kcE_first_37 @kcE_second_26 -4;
+  pos @kcE_first_38 @kcE_second_34 12;
+  pos @kcE_first_38 @kcE_second_35 15;
+  pos @kcE_first_38 @kcE_second_39 -14;
+  pos @kcE_first_38 @kcE_second_41 20;
+  pos @kcE_first_38 @kcE_second_42 -18;
+  pos @kcE_first_38 @kcE_second_43 -18;
+  pos @kcE_first_38 @kcE_second_50 -18;
+  pos @kcE_first_38 @kcE_second_51 -18;
+  pos @kcE_first_38 @kcE_second_57 -10;
+  pos @kcE_first_38 @kcE_second_58 -24;
+  pos @kcE_first_38 @kcE_second_59 -18;
+  pos @kcE_first_38 @kcE_second_60 -8;
+  pos @kcE_first_38 @kcE_second_67 -18;
+  pos @kcE_first_38 @kcE_second_69 -8;
+  pos @kcE_first_38 @kcE_second_71 -24;
+  pos @kcE_first_39 @kcE_second_9 5;
+  pos @kcE_first_39 @kcE_second_34 5;
+  pos @kcE_first_39 @kcE_second_35 5;
+  pos @kcE_first_39 @kcE_second_39 -12;
+  pos @kcE_first_40 @kcE_second_39 -11;
+  pos @kcE_first_40 @kcE_second_42 -4;
+  pos @kcE_first_40 @kcE_second_43 -8;
+  pos @kcE_first_40 @kcE_second_47 -4;
+  pos @kcE_first_40 @kcE_second_50 -4;
+  pos @kcE_first_40 @kcE_second_51 -8;
+  pos @kcE_first_40 @kcE_second_57 -13;
+  pos @kcE_first_40 @kcE_second_58 -5;
+  pos @kcE_first_40 @kcE_second_59 -8;
+  pos @kcE_first_40 @kcE_second_60 -12;
+  pos @kcE_first_40 @kcE_second_67 -8;
+  pos @kcE_first_40 @kcE_second_69 -12;
+  pos @kcE_first_40 @kcE_second_71 -5;
+  pos @kcE_first_41 @kcE_second_39 -5;
+  pos @kcE_first_41 @kcE_second_43 -2;
+  pos @kcE_first_41 @kcE_second_47 -4;
+  pos @kcE_first_41 @kcE_second_51 -2;
+  pos @kcE_first_41 @kcE_second_57 -8;
+  pos @kcE_first_41 @kcE_second_58 -4;
+  pos @kcE_first_41 @kcE_second_59 -2;
+  pos @kcE_first_41 @kcE_second_60 -9;
+  pos @kcE_first_41 @kcE_second_67 -2;
+  pos @kcE_first_41 @kcE_second_69 -9;
+  pos @kcE_first_41 @kcE_second_71 -4;
+  pos @kcE_first_42 @kcE_second_39 -27;
+  pos @kcE_first_42 @kcE_second_47 -7;
+  pos @kcE_first_42 @kcE_second_50 -8;
+  pos @kcE_first_42 @kcE_second_51 -9;
+  pos @kcE_first_42 @kcE_second_57 -7;
+  pos @kcE_first_42 @kcE_second_59 -9;
+  pos @kcE_first_43 @kcE_second_39 -13;
+  pos @kcE_first_43 @kcE_second_42 -7;
+  pos @kcE_first_43 @kcE_second_43 -6;
+  pos @kcE_first_43 @kcE_second_47 -2;
+  pos @kcE_first_43 @kcE_second_50 -7;
+  pos @kcE_first_43 @kcE_second_51 -6;
+  pos @kcE_first_43 @kcE_second_57 -7;
+  pos @kcE_first_43 @kcE_second_58 -6;
+  pos @kcE_first_43 @kcE_second_59 -6;
+  pos @kcE_first_43 @kcE_second_60 -9;
+  pos @kcE_first_43 @kcE_second_67 -6;
+  pos @kcE_first_43 @kcE_second_69 -9;
+  pos @kcE_first_43 @kcE_second_71 -6;
+  pos @kcE_first_44 @kcE_second_1 -16;
+  pos @kcE_first_44 @kcE_second_2 -19;
+  pos @kcE_first_44 @kcE_second_3 -13;
+  pos @kcE_first_44 @kcE_second_4 -30;
+  pos @kcE_first_44 @kcE_second_5 -19;
+  pos @kcE_first_44 @kcE_second_6 -16;
+  pos @kcE_first_44 @kcE_second_7 -13;
+  pos @kcE_first_44 @kcE_second_8 -30;
+  pos @kcE_first_44 @kcE_second_16 30;
+  pos @kcE_first_45 @kcE_second_1 -20;
+  pos @kcE_first_45 @kcE_second_3 -9;
+  pos @kcE_first_45 @kcE_second_5 -23;
+  pos @kcE_first_45 @kcE_second_6 -20;
+  pos @kcE_first_45 @kcE_second_7 -9;
+  pos @kcE_first_45 @kcE_second_8 -37;
+  pos @kcE_first_45 @kcE_second_18 -4;
+  pos @kcE_first_45 @kcE_second_27 -20;
+  pos @kcE_first_45 @kcE_second_28 -60;
+  pos @kcE_first_45 @kcE_second_29 -20;
+  pos @kcE_first_45 @kcE_second_73 -60;
+  pos @kcE_first_46 @kcE_second_2 -43;
+  pos @kcE_first_46 @kcE_second_3 -33;
+  pos @kcE_first_46 @kcE_second_5 -43;
+  pos @kcE_first_46 @kcE_second_6 -30;
+  pos @kcE_first_46 @kcE_second_7 -33;
+  pos @kcE_first_46 @kcE_second_8 -62;
+  pos @kcE_first_46 @kcE_second_10 -16;
+  pos @kcE_first_46 @kcE_second_11 -10;
+  pos @kcE_first_46 @kcE_second_13 -16;
+  pos @kcE_first_46 @kcE_second_14 -10;
+  pos @kcE_first_46 @kcE_second_15 -16;
+  pos @kcE_first_46 @kcE_second_18 -39;
+  pos @kcE_first_46 @kcE_second_19 -4;
+  pos @kcE_first_46 @kcE_second_20 -4;
+  pos @kcE_first_46 @kcE_second_21 -7;
+  pos @kcE_first_46 @kcE_second_22 -4;
+  pos @kcE_first_46 @kcE_second_25 -4;
+  pos @kcE_first_46 @kcE_second_26 -4;
+  pos @kcE_first_47 @kcE_second_1 -61;
+  pos @kcE_first_47 @kcE_second_2 -63;
+  pos @kcE_first_47 @kcE_second_3 -50;
+  pos @kcE_first_47 @kcE_second_4 -82;
+  pos @kcE_first_47 @kcE_second_5 -63;
+  pos @kcE_first_47 @kcE_second_6 -61;
+  pos @kcE_first_47 @kcE_second_7 -50;
+  pos @kcE_first_47 @kcE_second_8 -82;
+  pos @kcE_first_47 @kcE_second_16 73;
+  pos @kcE_first_48 @kcE_second_10 -16;
+  pos @kcE_first_48 @kcE_second_13 -16;
+  pos @kcE_first_48 @kcE_second_55 -32;
+  pos @kcE_first_49 @kcE_second_2 -23;
+  pos @kcE_first_49 @kcE_second_3 -6;
+  pos @kcE_first_49 @kcE_second_4 -38;
+  pos @kcE_first_49 @kcE_second_5 -23;
+  pos @kcE_first_49 @kcE_second_7 -6;
+  pos @kcE_first_49 @kcE_second_8 -38;
+  pos @kcE_first_49 @kcE_second_9 -68;
+  pos @kcE_first_49 @kcE_second_10 -18;
+  pos @kcE_first_49 @kcE_second_13 -18;
+  pos @kcE_first_49 @kcE_second_18 -32;
+  pos @kcE_first_49 @kcE_second_55 -59;
+  pos @kcE_first_50 @kcE_second_1 -72;
+  pos @kcE_first_50 @kcE_second_2 -46;
+  pos @kcE_first_50 @kcE_second_3 -27;
+  pos @kcE_first_50 @kcE_second_4 -59;
+  pos @kcE_first_50 @kcE_second_5 -46;
+  pos @kcE_first_50 @kcE_second_6 -72;
+  pos @kcE_first_50 @kcE_second_7 -27;
+  pos @kcE_first_50 @kcE_second_8 -59;
+  pos @kcE_first_50 @kcE_second_9 7;
+  pos @kcE_first_50 @kcE_second_12 -9;
+  pos @kcE_first_50 @kcE_second_19 -36;
+  pos @kcE_first_50 @kcE_second_20 -29;
+  pos @kcE_first_50 @kcE_second_22 -31;
+  pos @kcE_first_50 @kcE_second_25 -29;
+  pos @kcE_first_50 @kcE_second_26 -31;
+  pos @kcE_first_50 @kcE_second_34 -80;
+  pos @kcE_first_50 @kcE_second_35 -80;
+  pos @kcE_first_50 @kcE_second_38 -82;
+  pos @kcE_first_50 @kcE_second_39 -14;
+  pos @kcE_first_50 @kcE_second_40 7;
+  pos @kcE_first_50 @kcE_second_41 -36;
+  pos @kcE_first_50 @kcE_second_42 -6;
+  pos @kcE_first_50 @kcE_second_43 -4;
+  pos @kcE_first_50 @kcE_second_44 -2;
+  pos @kcE_first_50 @kcE_second_45 -2;
+  pos @kcE_first_50 @kcE_second_46 -4;
+  pos @kcE_first_50 @kcE_second_47 -16;
+  pos @kcE_first_50 @kcE_second_48 -43;
+  pos @kcE_first_50 @kcE_second_49 -20;
+  pos @kcE_first_50 @kcE_second_50 -6;
+  pos @kcE_first_50 @kcE_second_51 -4;
+  pos @kcE_first_50 @kcE_second_52 -15;
+  pos @kcE_first_50 @kcE_second_53 -4;
+  pos @kcE_first_50 @kcE_second_54 -22;
+  pos @kcE_first_50 @kcE_second_61 -15;
+  pos @kcE_first_50 @kcE_second_65 -20;
+  pos @kcE_first_51 @kcE_second_21 -3;
+  pos @kcE_first_51 @kcE_second_42 -12;
+  pos @kcE_first_51 @kcE_second_50 -12;
+  pos @kcE_first_51 @kcE_second_58 -12;
+  pos @kcE_first_51 @kcE_second_71 -12;
+  pos @kcE_first_52 @kcE_second_16 25;
+  pos @kcE_first_52 @kcE_second_19 19;
+  pos @kcE_first_52 @kcE_second_20 19;
+  pos @kcE_first_52 @kcE_second_21 16;
+  pos @kcE_first_52 @kcE_second_22 16;
+  pos @kcE_first_52 @kcE_second_25 19;
+  pos @kcE_first_52 @kcE_second_26 16;
+  pos @kcE_first_52 @kcE_second_34 79;
+  pos @kcE_first_52 @kcE_second_35 79;
+  pos @kcE_first_52 @kcE_second_41 65;
+  pos @kcE_first_52 @kcE_second_44 9;
+  pos @kcE_first_52 @kcE_second_45 6;
+  pos @kcE_first_52 @kcE_second_46 10;
+  pos @kcE_first_52 @kcE_second_53 10;
+  pos @kcE_first_52 @kcE_second_64 39;
+  pos @kcE_first_52 @kcE_second_68 10;
+  pos @kcE_first_52 @kcE_second_72 6;
+  pos @kcE_first_52 @kcE_second_74 51;
+  pos @kcE_first_52 @kcE_second_75 6;
+  pos @kcE_first_52 @kcE_second_76 20;
+  pos @kcE_first_53 @kcE_second_21 -4;
+  pos @kcE_first_53 @kcE_second_22 -4;
+  pos @kcE_first_53 @kcE_second_26 -4;
+  pos @kcE_first_54 @kcE_second_17 -6;
+  pos @kcE_first_54 @kcE_second_19 -36;
+  pos @kcE_first_54 @kcE_second_20 -25;
+  pos @kcE_first_54 @kcE_second_22 -24;
+  pos @kcE_first_54 @kcE_second_23 -6;
+  pos @kcE_first_54 @kcE_second_25 -25;
+  pos @kcE_first_54 @kcE_second_26 -24;
+  pos @kcE_first_54 @kcE_second_34 -7;
+  pos @kcE_first_54 @kcE_second_35 -4;
+  pos @kcE_first_54 @kcE_second_38 -23;
+  pos @kcE_first_54 @kcE_second_39 -41;
+  pos @kcE_first_54 @kcE_second_42 -11;
+  pos @kcE_first_54 @kcE_second_43 -8;
+  pos @kcE_first_54 @kcE_second_46 -3;
+  pos @kcE_first_54 @kcE_second_47 -50;
+  pos @kcE_first_54 @kcE_second_48 -41;
+  pos @kcE_first_54 @kcE_second_49 -24;
+  pos @kcE_first_54 @kcE_second_50 -11;
+  pos @kcE_first_54 @kcE_second_51 -8;
+  pos @kcE_first_54 @kcE_second_52 -3;
+  pos @kcE_first_54 @kcE_second_53 -3;
+  pos @kcE_first_54 @kcE_second_54 -43;
+  pos @kcE_first_54 @kcE_second_59 -8;
+  pos @kcE_first_54 @kcE_second_61 -3;
+  pos @kcE_first_54 @kcE_second_62 -19;
+  pos @kcE_first_54 @kcE_second_63 -19;
+  pos @kcE_first_54 @kcE_second_65 -24;
+  pos @kcE_first_54 @kcE_second_67 -8;
+  pos @kcE_first_54 @kcE_second_77 -20;
+  pos @kcE_first_55 @kcE_second_1 -90;
+  pos @kcE_first_55 @kcE_second_2 -60;
+  pos @kcE_first_55 @kcE_second_3 -36;
+  pos @kcE_first_55 @kcE_second_4 -90;
+  pos @kcE_first_55 @kcE_second_5 -60;
+  pos @kcE_first_55 @kcE_second_6 -90;
+  pos @kcE_first_55 @kcE_second_7 -36;
+  pos @kcE_first_55 @kcE_second_8 -90;
+  pos @kcE_first_55 @kcE_second_9 16;
+  pos @kcE_first_55 @kcE_second_19 -34;
+  pos @kcE_first_55 @kcE_second_20 -30;
+  pos @kcE_first_55 @kcE_second_22 -16;
+  pos @kcE_first_55 @kcE_second_25 -30;
+  pos @kcE_first_55 @kcE_second_26 -16;
+  pos @kcE_first_55 @kcE_second_34 -84;
+  pos @kcE_first_55 @kcE_second_35 -84;
+  pos @kcE_first_55 @kcE_second_38 -50;
+  pos @kcE_first_55 @kcE_second_39 -24;
+  pos @kcE_first_55 @kcE_second_41 -13;
+  pos @kcE_first_55 @kcE_second_47 -14;
+  pos @kcE_first_55 @kcE_second_48 -40;
+  pos @kcE_first_55 @kcE_second_49 -30;
+  pos @kcE_first_55 @kcE_second_52 -30;
+  pos @kcE_first_55 @kcE_second_54 -14;
+  pos @kcE_first_55 @kcE_second_61 -30;
+  pos @kcE_first_55 @kcE_second_62 -7;
+  pos @kcE_first_55 @kcE_second_63 -7;
+  pos @kcE_first_55 @kcE_second_65 -30;
+  pos @kcE_first_56 @kcE_second_16 15;
+  pos @kcE_first_56 @kcE_second_19 17;
+  pos @kcE_first_56 @kcE_second_20 17;
+  pos @kcE_first_56 @kcE_second_21 13;
+  pos @kcE_first_56 @kcE_second_22 13;
+  pos @kcE_first_56 @kcE_second_25 17;
+  pos @kcE_first_56 @kcE_second_26 13;
+  pos @kcE_first_56 @kcE_second_34 69;
+  pos @kcE_first_56 @kcE_second_35 69;
+  pos @kcE_first_56 @kcE_second_41 39;
+  pos @kcE_first_56 @kcE_second_46 7;
+  pos @kcE_first_56 @kcE_second_53 7;
+  pos @kcE_first_56 @kcE_second_64 29;
+  pos @kcE_first_56 @kcE_second_68 7;
+  pos @kcE_first_56 @kcE_second_74 42;
+  pos @kcE_first_57 @kcE_second_19 -2;
+  pos @kcE_first_57 @kcE_second_20 -4;
+  pos @kcE_first_57 @kcE_second_21 -16;
+  pos @kcE_first_57 @kcE_second_22 -4;
+  pos @kcE_first_57 @kcE_second_25 -4;
+  pos @kcE_first_57 @kcE_second_26 -4;
+  pos @kcE_first_58 @kcE_second_1 -4;
+  pos @kcE_first_58 @kcE_second_2 -11;
+  pos @kcE_first_58 @kcE_second_3 -8;
+  pos @kcE_first_58 @kcE_second_4 -19;
+  pos @kcE_first_58 @kcE_second_5 -11;
+  pos @kcE_first_58 @kcE_second_6 -4;
+  pos @kcE_first_58 @kcE_second_7 -8;
+  pos @kcE_first_58 @kcE_second_8 -19;
+  pos @kcE_first_58 @kcE_second_11 -4;
+  pos @kcE_first_58 @kcE_second_14 -4;
+  pos @kcE_first_58 @kcE_second_39 -19;
+  pos @kcE_first_58 @kcE_second_42 -10;
+  pos @kcE_first_58 @kcE_second_43 -8;
+  pos @kcE_first_58 @kcE_second_47 -33;
+  pos @kcE_first_58 @kcE_second_49 -2;
+  pos @kcE_first_58 @kcE_second_50 -10;
+  pos @kcE_first_58 @kcE_second_51 -8;
+  pos @kcE_first_58 @kcE_second_54 -8;
+  pos @kcE_first_58 @kcE_second_62 -10;
+  pos @kcE_first_58 @kcE_second_63 -10;
+  pos @kcE_first_58 @kcE_second_65 -2;
+  pos @kcE_first_59 @kcE_second_9 -67;
+  pos @kcE_first_59 @kcE_second_34 12;
+  pos @kcE_first_59 @kcE_second_35 15;
+  pos @kcE_first_59 @kcE_second_39 -14;
+  pos @kcE_first_59 @kcE_second_41 20;
+  pos @kcE_first_59 @kcE_second_42 -18;
+  pos @kcE_first_59 @kcE_second_43 -18;
+  pos @kcE_first_59 @kcE_second_50 -18;
+  pos @kcE_first_59 @kcE_second_51 -18;
+  pos @kcE_first_59 @kcE_second_57 -10;
+  pos @kcE_first_59 @kcE_second_58 -24;
+  pos @kcE_first_59 @kcE_second_59 -18;
+  pos @kcE_first_59 @kcE_second_60 -8;
+  pos @kcE_first_59 @kcE_second_67 -18;
+  pos @kcE_first_59 @kcE_second_69 -8;
+  pos @kcE_first_59 @kcE_second_71 -24;
+  pos @kcE_first_60 @kcE_second_1 -12;
+  pos @kcE_first_60 @kcE_second_2 -7;
+  pos @kcE_first_60 @kcE_second_3 -7;
+  pos @kcE_first_60 @kcE_second_4 -12;
+  pos @kcE_first_60 @kcE_second_5 -7;
+  pos @kcE_first_60 @kcE_second_6 -12;
+  pos @kcE_first_60 @kcE_second_7 -7;
+  pos @kcE_first_60 @kcE_second_8 -12;
+  pos @kcE_first_60 @kcE_second_10 -7;
+  pos @kcE_first_60 @kcE_second_13 -7;
+  pos @kcE_first_60 @kcE_second_19 -15;
+  pos @kcE_first_60 @kcE_second_20 -7;
+  pos @kcE_first_60 @kcE_second_21 -10;
+  pos @kcE_first_60 @kcE_second_22 -7;
+  pos @kcE_first_60 @kcE_second_25 -7;
+  pos @kcE_first_60 @kcE_second_26 -7;
+  pos @kcE_first_60 @kcE_second_39 16;
+  pos @kcE_first_60 @kcE_second_55 -13;
+  pos @kcE_first_61 @kcE_second_1 13;
+  pos @kcE_first_61 @kcE_second_6 13;
+  pos @kcE_first_61 @kcE_second_9 -98;
+  pos @kcE_first_61 @kcE_second_10 -72;
+  pos @kcE_first_61 @kcE_second_11 -96;
+  pos @kcE_first_61 @kcE_second_12 -7;
+  pos @kcE_first_61 @kcE_second_13 -72;
+  pos @kcE_first_61 @kcE_second_14 -96;
+  pos @kcE_first_61 @kcE_second_19 -48;
+  pos @kcE_first_61 @kcE_second_20 -48;
+  pos @kcE_first_61 @kcE_second_21 -37;
+  pos @kcE_first_61 @kcE_second_22 -48;
+  pos @kcE_first_61 @kcE_second_25 -48;
+  pos @kcE_first_61 @kcE_second_26 -48;
+  pos @kcE_first_61 @kcE_second_33 -11;
+  pos @kcE_first_61 @kcE_second_34 38;
+  pos @kcE_first_61 @kcE_second_35 38;
+  pos @kcE_first_61 @kcE_second_39 -68;
+  pos @kcE_first_61 @kcE_second_40 -20;
+  pos @kcE_first_61 @kcE_second_41 20;
+  pos @kcE_first_61 @kcE_second_42 -66;
+  pos @kcE_first_61 @kcE_second_43 -40;
+  pos @kcE_first_61 @kcE_second_44 -7;
+  pos @kcE_first_61 @kcE_second_46 -54;
+  pos @kcE_first_61 @kcE_second_47 -30;
+  pos @kcE_first_61 @kcE_second_49 -24;
+  pos @kcE_first_61 @kcE_second_50 -66;
+  pos @kcE_first_61 @kcE_second_51 -40;
+  pos @kcE_first_61 @kcE_second_53 -54;
+  pos @kcE_first_61 @kcE_second_54 -38;
+  pos @kcE_first_61 @kcE_second_55 -92;
+  pos @kcE_first_61 @kcE_second_57 -44;
+  pos @kcE_first_61 @kcE_second_58 -72;
+  pos @kcE_first_61 @kcE_second_60 -50;
+  pos @kcE_first_61 @kcE_second_62 -20;
+  pos @kcE_first_61 @kcE_second_63 -20;
+  pos @kcE_first_61 @kcE_second_65 -24;
+  pos @kcE_first_61 @kcE_second_66 -31;
+  pos @kcE_first_61 @kcE_second_68 -54;
+  pos @kcE_first_61 @kcE_second_69 -50;
+  pos @kcE_first_61 @kcE_second_70 -31;
+  pos @kcE_first_61 @kcE_second_71 -72;
+  pos @kcE_first_62 @kcE_second_39 -48;
+  pos @kcE_first_63 @kcE_second_9 -60;
+  pos @kcE_first_63 @kcE_second_10 -27;
+  pos @kcE_first_63 @kcE_second_11 -55;
+  pos @kcE_first_63 @kcE_second_13 -27;
+  pos @kcE_first_63 @kcE_second_14 -55;
+  pos @kcE_first_63 @kcE_second_17 -6;
+  pos @kcE_first_63 @kcE_second_19 -7;
+  pos @kcE_first_63 @kcE_second_21 -10;
+  pos @kcE_first_63 @kcE_second_22 -7;
+  pos @kcE_first_63 @kcE_second_23 -6;
+  pos @kcE_first_63 @kcE_second_26 -7;
+  pos @kcE_first_63 @kcE_second_33 -19;
+  pos @kcE_first_63 @kcE_second_34 14;
+  pos @kcE_first_63 @kcE_second_35 14;
+  pos @kcE_first_63 @kcE_second_39 -30;
+  pos @kcE_first_63 @kcE_second_40 -18;
+  pos @kcE_first_63 @kcE_second_42 -31;
+  pos @kcE_first_63 @kcE_second_43 -27;
+  pos @kcE_first_63 @kcE_second_44 -4;
+  pos @kcE_first_63 @kcE_second_46 -11;
+  pos @kcE_first_63 @kcE_second_47 -33;
+  pos @kcE_first_63 @kcE_second_48 -4;
+  pos @kcE_first_63 @kcE_second_49 -7;
+  pos @kcE_first_63 @kcE_second_50 -31;
+  pos @kcE_first_63 @kcE_second_51 -27;
+  pos @kcE_first_63 @kcE_second_53 -11;
+  pos @kcE_first_63 @kcE_second_54 -27;
+  pos @kcE_first_63 @kcE_second_55 -82;
+  pos @kcE_first_63 @kcE_second_57 -31;
+  pos @kcE_first_63 @kcE_second_58 -34;
+  pos @kcE_first_63 @kcE_second_59 -27;
+  pos @kcE_first_63 @kcE_second_60 -36;
+  pos @kcE_first_63 @kcE_second_62 -9;
+  pos @kcE_first_63 @kcE_second_63 -9;
+  pos @kcE_first_63 @kcE_second_65 -7;
+  pos @kcE_first_63 @kcE_second_66 -17;
+  pos @kcE_first_63 @kcE_second_67 -27;
+  pos @kcE_first_63 @kcE_second_68 -11;
+  pos @kcE_first_63 @kcE_second_69 -36;
+  pos @kcE_first_63 @kcE_second_70 -17;
+  pos @kcE_first_63 @kcE_second_71 -34;
+  pos @kcE_first_63 @kcE_second_77 -11;
+  pos @kcE_first_64 @kcE_second_9 -45;
+  pos @kcE_first_64 @kcE_second_35 3;
+  pos @kcE_first_64 @kcE_second_39 -5;
+  pos @kcE_first_64 @kcE_second_43 -2;
+  pos @kcE_first_64 @kcE_second_47 -4;
+  pos @kcE_first_64 @kcE_second_51 -2;
+  pos @kcE_first_64 @kcE_second_57 -8;
+  pos @kcE_first_64 @kcE_second_58 -4;
+  pos @kcE_first_64 @kcE_second_59 -2;
+  pos @kcE_first_64 @kcE_second_60 -9;
+  pos @kcE_first_64 @kcE_second_67 -2;
+  pos @kcE_first_64 @kcE_second_69 -9;
+  pos @kcE_first_64 @kcE_second_71 -4;
+  pos @kcE_first_65 @kcE_second_9 -96;
+  pos @kcE_first_65 @kcE_second_10 -59;
+  pos @kcE_first_65 @kcE_second_11 -82;
+  pos @kcE_first_65 @kcE_second_13 -59;
+  pos @kcE_first_65 @kcE_second_14 -82;
+  pos @kcE_first_65 @kcE_second_17 -24;
+  pos @kcE_first_65 @kcE_second_19 -28;
+  pos @kcE_first_65 @kcE_second_20 -23;
+  pos @kcE_first_65 @kcE_second_21 -43;
+  pos @kcE_first_65 @kcE_second_22 -33;
+  pos @kcE_first_65 @kcE_second_23 -24;
+  pos @kcE_first_65 @kcE_second_25 -23;
+  pos @kcE_first_65 @kcE_second_26 -33;
+  pos @kcE_first_65 @kcE_second_33 -18;
+  pos @kcE_first_65 @kcE_second_34 7;
+  pos @kcE_first_65 @kcE_second_35 7;
+  pos @kcE_first_65 @kcE_second_39 -92;
+  pos @kcE_first_65 @kcE_second_40 -53;
+  pos @kcE_first_65 @kcE_second_42 -58;
+  pos @kcE_first_65 @kcE_second_43 -56;
+  pos @kcE_first_65 @kcE_second_44 -10;
+  pos @kcE_first_65 @kcE_second_46 -48;
+  pos @kcE_first_65 @kcE_second_47 -62;
+  pos @kcE_first_65 @kcE_second_48 -20;
+  pos @kcE_first_65 @kcE_second_49 -12;
+  pos @kcE_first_65 @kcE_second_50 -58;
+  pos @kcE_first_65 @kcE_second_51 -56;
+  pos @kcE_first_65 @kcE_second_53 -48;
+  pos @kcE_first_65 @kcE_second_54 -71;
+  pos @kcE_first_65 @kcE_second_55 -113;
+  pos @kcE_first_65 @kcE_second_57 -66;
+  pos @kcE_first_65 @kcE_second_58 -56;
+  pos @kcE_first_65 @kcE_second_59 -56;
+  pos @kcE_first_65 @kcE_second_60 -56;
+  pos @kcE_first_65 @kcE_second_62 -37;
+  pos @kcE_first_65 @kcE_second_63 -37;
+  pos @kcE_first_65 @kcE_second_65 -12;
+  pos @kcE_first_65 @kcE_second_66 -46;
+  pos @kcE_first_65 @kcE_second_67 -56;
+  pos @kcE_first_65 @kcE_second_68 -49;
+  pos @kcE_first_65 @kcE_second_69 -56;
+  pos @kcE_first_65 @kcE_second_70 -46;
+  pos @kcE_first_65 @kcE_second_71 -56;
+  pos @kcE_first_65 @kcE_second_77 -22;
+  pos @kcE_first_66 @kcE_second_9 -66;
+  pos @kcE_first_66 @kcE_second_35 3;
+  pos @kcE_first_66 @kcE_second_39 -11;
+  pos @kcE_first_66 @kcE_second_42 -4;
+  pos @kcE_first_66 @kcE_second_43 -8;
+  pos @kcE_first_66 @kcE_second_47 -4;
+  pos @kcE_first_66 @kcE_second_50 -4;
+  pos @kcE_first_66 @kcE_second_51 -8;
+  pos @kcE_first_66 @kcE_second_57 -13;
+  pos @kcE_first_66 @kcE_second_58 -5;
+  pos @kcE_first_66 @kcE_second_59 -8;
+  pos @kcE_first_66 @kcE_second_60 -12;
+  pos @kcE_first_66 @kcE_second_67 -8;
+  pos @kcE_first_66 @kcE_second_69 -12;
+  pos @kcE_first_66 @kcE_second_71 -5;
+  pos @kcE_first_67 @kcE_second_19 -8;
+  pos @kcE_first_67 @kcE_second_20 -18;
+  pos @kcE_first_67 @kcE_second_22 -16;
+  pos @kcE_first_67 @kcE_second_25 -18;
+  pos @kcE_first_67 @kcE_second_26 -16;
+  pos @kcE_first_67 @kcE_second_42 -18;
+  pos @kcE_first_67 @kcE_second_46 -12;
+  pos @kcE_first_67 @kcE_second_50 -18;
+  pos @kcE_first_67 @kcE_second_53 -12;
+  pos @kcE_first_68 @kcE_second_9 7;
+  pos @kcE_first_68 @kcE_second_34 -80;
+  pos @kcE_first_68 @kcE_second_35 -80;
+  pos @kcE_first_68 @kcE_second_38 -82;
+  pos @kcE_first_68 @kcE_second_39 -15;
+  pos @kcE_first_68 @kcE_second_40 7;
+  pos @kcE_first_68 @kcE_second_47 -16;
+  pos @kcE_first_68 @kcE_second_48 -43;
+  pos @kcE_first_68 @kcE_second_54 -22;
+  pos @kcE_first_69 @kcE_second_9 5;
+  pos @kcE_first_69 @kcE_second_34 -20;
+  pos @kcE_first_69 @kcE_second_35 -20;
+  pos @kcE_first_69 @kcE_second_38 -22;
+  pos @kcE_first_69 @kcE_second_39 -9;
+  pos @kcE_first_69 @kcE_second_48 -20;
+  pos @kcE_first_70 @kcE_second_29 -20;
+  pos @kcE_first_70 @kcE_second_35 -70;
+  pos @kcE_first_70 @kcE_second_78 -70;
+  pos @kcE_first_71 @kcE_second_9 -90;
+  pos @kcE_first_71 @kcE_second_32 -110;
+  pos @kcE_first_71 @kcE_second_39 -80;
+  pos @kcE_first_71 @kcE_second_40 -60;
+  pos @kcE_first_71 @kcE_second_62 -80;
+  pos @kcE_first_71 @kcE_second_63 -80;
+  pos @kcE_first_71 @kcE_second_79 -90;
+  pos @kcE_first_71 @kcE_second_80 -80;
+  pos @kcE_first_71 @kcE_second_81 -50;
+  pos @kcE_first_71 @kcE_second_82 -50;
+  pos @kcE_first_71 @kcE_second_83 -20;
+  pos @kcE_first_71 @kcE_second_84 -20;
+  pos @kcE_first_71 @kcE_second_85 -130;
+  pos @kcE_first_71 @kcE_second_86 -110;
+  pos @kcE_first_71 @kcE_second_87 -130;
+  pos @kcE_first_71 @kcE_second_88 -130;
+  pos @kcE_first_71 @kcE_second_89 -110;
+  pos @kcE_first_71 @kcE_second_90 -130;
+  pos @kcE_first_71 @kcE_second_91 -110;
+  pos @kcE_first_71 @kcE_second_92 -130;
+  pos @kcE_first_71 @kcE_second_93 -110;
+  pos @kcE_first_71 @kcE_second_94 -130;
+  pos @kcE_first_71 @kcE_second_95 -130;
+  pos @kcE_first_71 @kcE_second_96 -110;
+  pos @kcE_first_72 @kcE_second_28 -50;
+  pos @kcE_first_72 @kcE_second_29 -30;
+  pos @kcE_first_72 @kcE_second_30 -20;
+  pos @kcE_first_72 @kcE_second_35 -60;
+  pos @kcE_first_72 @kcE_second_78 -60;
+  pos @kcE_first_72 @kcE_second_97 -30;
+  pos @kcE_first_73 @kcE_second_31 -20;
+  pos @kcE_first_73 @kcE_second_83 -10;
+  pos @kcE_first_73 @kcE_second_84 -10;
+  pos @kcE_first_73 @kcE_second_93 -20;
+  pos @kcE_first_73 @kcE_second_96 -20;
+  pos @kcE_first_73 @kcE_second_98 -10;
+  pos @kcE_first_74 @kcE_second_9 -90;
+  pos @kcE_first_74 @kcE_second_31 -30;
+  pos @kcE_first_74 @kcE_second_32 -40;
+  pos @kcE_first_74 @kcE_second_39 -30;
+  pos @kcE_first_74 @kcE_second_40 -40;
+  pos @kcE_first_74 @kcE_second_62 -40;
+  pos @kcE_first_74 @kcE_second_63 -40;
+  pos @kcE_first_74 @kcE_second_79 -90;
+  pos @kcE_first_74 @kcE_second_80 -60;
+  pos @kcE_first_74 @kcE_second_81 -30;
+  pos @kcE_first_74 @kcE_second_82 -30;
+  pos @kcE_first_74 @kcE_second_83 -20;
+  pos @kcE_first_74 @kcE_second_84 -10;
+  pos @kcE_first_74 @kcE_second_85 -60;
+  pos @kcE_first_74 @kcE_second_86 -40;
+  pos @kcE_first_74 @kcE_second_87 -60;
+  pos @kcE_first_74 @kcE_second_88 -60;
+  pos @kcE_first_74 @kcE_second_89 -40;
+  pos @kcE_first_74 @kcE_second_90 -50;
+  pos @kcE_first_74 @kcE_second_91 -40;
+  pos @kcE_first_74 @kcE_second_92 -60;
+  pos @kcE_first_74 @kcE_second_94 -60;
+  pos @kcE_first_74 @kcE_second_95 -60;
+  pos @kcE_first_74 @kcE_second_98 -20;
+  pos @kcE_first_74 @kcE_second_99 -10;
+  pos @kcE_first_74 @kcE_second_100 -10;
+  pos @kcE_first_74 @kcE_second_101 -40;
+  pos @kcE_first_74 @kcE_second_102 -60;
+  pos @kcE_first_74 @kcE_second_103 -50;
+  pos @kcE_first_74 @kcE_second_104 -50;
+  pos @kcE_first_75 @kcE_second_27 -20;
+  pos @kcE_first_75 @kcE_second_28 -60;
+  pos @kcE_first_75 @kcE_second_29 -20;
+  pos @kcE_first_75 @kcE_second_31 -30;
+  pos @kcE_first_75 @kcE_second_35 -80;
+  pos @kcE_first_75 @kcE_second_73 -60;
+  pos @kcE_first_75 @kcE_second_78 -80;
+  pos @kcE_first_75 @kcE_second_93 -30;
+  pos @kcE_first_75 @kcE_second_96 -30;
+  pos @kcE_first_75 @kcE_second_97 -40;
+  pos @kcE_first_75 @kcE_second_98 -20;
+  pos @kcE_first_75 @kcE_second_103 -30;
+  pos @kcE_first_76 @kcE_second_28 -20;
+  pos @kcE_first_76 @kcE_second_80 -10;
+  pos @kcE_first_76 @kcE_second_97 -20;
+  pos @kcE_first_77 @kcE_second_27 -10;
+  pos @kcE_first_77 @kcE_second_28 -10;
+  pos @kcE_first_77 @kcE_second_29 -10;
+  pos @kcE_first_77 @kcE_second_30 -10;
+  pos @kcE_first_77 @kcE_second_80 -10;
+  pos @kcE_first_78 @kcE_second_9 -90;
+  pos @kcE_first_78 @kcE_second_32 -110;
+  pos @kcE_first_78 @kcE_second_39 -80;
+  pos @kcE_first_78 @kcE_second_40 -60;
+  pos @kcE_first_78 @kcE_second_62 -80;
+  pos @kcE_first_78 @kcE_second_63 -80;
+  pos @kcE_first_78 @kcE_second_79 -90;
+  pos @kcE_first_78 @kcE_second_80 -80;
+  pos @kcE_first_78 @kcE_second_81 -50;
+  pos @kcE_first_78 @kcE_second_82 -50;
+  pos @kcE_first_78 @kcE_second_83 -20;
+  pos @kcE_first_78 @kcE_second_84 -20;
+  pos @kcE_first_78 @kcE_second_85 -130;
+  pos @kcE_first_78 @kcE_second_86 -110;
+  pos @kcE_first_78 @kcE_second_87 -130;
+  pos @kcE_first_78 @kcE_second_88 -130;
+  pos @kcE_first_78 @kcE_second_89 -110;
+  pos @kcE_first_78 @kcE_second_90 -130;
+  pos @kcE_first_78 @kcE_second_91 -110;
+  pos @kcE_first_78 @kcE_second_92 -130;
+  pos @kcE_first_78 @kcE_second_93 -110;
+  pos @kcE_first_78 @kcE_second_94 -130;
+  pos @kcE_first_78 @kcE_second_95 -130;
+  pos @kcE_first_78 @kcE_second_96 -110;
+  pos @kcE_first_78 @kcE_second_105 -50;
+  pos @kcE_first_79 @kcE_second_81 20;
+  pos @kcE_first_80 @kcE_second_27 -10;
+  pos @kcE_first_80 @kcE_second_28 -20;
+  pos @kcE_first_80 @kcE_second_29 -10;
+  pos @kcE_first_80 @kcE_second_30 -20;
+  pos @kcE_first_80 @kcE_second_99 -20;
+  pos @kcE_first_80 @kcE_second_106 -20;
+  pos @kcE_first_80 @kcE_second_107 -10;
+  pos @kcE_first_81 @kcE_second_9 -90;
+  pos @kcE_first_81 @kcE_second_27 -20;
+  pos @kcE_first_81 @kcE_second_29 -20;
+  pos @kcE_first_81 @kcE_second_30 -30;
+  pos @kcE_first_81 @kcE_second_79 -90;
+  pos @kcE_first_81 @kcE_second_80 -60;
+  pos @kcE_first_81 @kcE_second_81 -50;
+  pos @kcE_first_81 @kcE_second_82 -50;
+  pos @kcE_first_81 @kcE_second_85 -30;
+  pos @kcE_first_81 @kcE_second_87 -40;
+  pos @kcE_first_81 @kcE_second_88 -30;
+  pos @kcE_first_81 @kcE_second_94 -20;
+  pos @kcE_first_81 @kcE_second_95 -30;
+  pos @kcE_first_81 @kcE_second_105 -50;
+  pos @kcE_first_82 @kcE_second_31 -30;
+  pos @kcE_first_82 @kcE_second_93 -30;
+  pos @kcE_first_82 @kcE_second_96 -30;
+  pos @kcE_first_82 @kcE_second_103 -30;
+  pos @kcE_first_82 @kcE_second_108 -30;
+  pos @kcE_first_83 @kcE_second_9 -70;
+  pos @kcE_first_83 @kcE_second_32 -60;
+  pos @kcE_first_83 @kcE_second_39 -60;
+  pos @kcE_first_83 @kcE_second_40 -50;
+  pos @kcE_first_83 @kcE_second_62 -60;
+  pos @kcE_first_83 @kcE_second_63 -60;
+  pos @kcE_first_83 @kcE_second_79 -70;
+  pos @kcE_first_83 @kcE_second_80 -60;
+  pos @kcE_first_83 @kcE_second_81 -20;
+  pos @kcE_first_83 @kcE_second_82 -40;
+  pos @kcE_first_83 @kcE_second_83 -20;
+  pos @kcE_first_83 @kcE_second_84 -20;
+  pos @kcE_first_83 @kcE_second_85 -70;
+  pos @kcE_first_83 @kcE_second_86 -60;
+  pos @kcE_first_83 @kcE_second_88 -70;
+  pos @kcE_first_83 @kcE_second_91 -60;
+  pos @kcE_first_83 @kcE_second_92 -70;
+  pos @kcE_first_83 @kcE_second_93 -60;
+  pos @kcE_first_83 @kcE_second_94 -70;
+  pos @kcE_first_83 @kcE_second_95 -50;
+  pos @kcE_first_83 @kcE_second_96 -60;
+  pos @kcE_first_83 @kcE_second_98 -20;
+  pos @kcE_first_83 @kcE_second_104 -70;
+  pos @kcE_first_83 @kcE_second_105 -40;
+  pos @kcE_first_83 @kcE_second_108 -60;
+  pos @kcE_first_84 @kcE_second_9 -90;
+  pos @kcE_first_84 @kcE_second_31 -30;
+  pos @kcE_first_84 @kcE_second_32 -40;
+  pos @kcE_first_84 @kcE_second_39 -30;
+  pos @kcE_first_84 @kcE_second_40 -40;
+  pos @kcE_first_84 @kcE_second_62 -40;
+  pos @kcE_first_84 @kcE_second_63 -40;
+  pos @kcE_first_84 @kcE_second_79 -90;
+  pos @kcE_first_84 @kcE_second_80 -60;
+  pos @kcE_first_84 @kcE_second_81 -30;
+  pos @kcE_first_84 @kcE_second_82 -30;
+  pos @kcE_first_84 @kcE_second_83 -20;
+  pos @kcE_first_84 @kcE_second_84 -10;
+  pos @kcE_first_84 @kcE_second_85 -60;
+  pos @kcE_first_84 @kcE_second_86 -40;
+  pos @kcE_first_84 @kcE_second_87 -60;
+  pos @kcE_first_84 @kcE_second_88 -60;
+  pos @kcE_first_84 @kcE_second_89 -40;
+  pos @kcE_first_84 @kcE_second_90 -50;
+  pos @kcE_first_84 @kcE_second_91 -30;
+  pos @kcE_first_84 @kcE_second_92 -60;
+  pos @kcE_first_84 @kcE_second_94 -60;
+  pos @kcE_first_84 @kcE_second_95 -60;
+  pos @kcE_first_84 @kcE_second_98 -20;
+  pos @kcE_first_84 @kcE_second_99 -10;
+  pos @kcE_first_84 @kcE_second_100 -10;
+  pos @kcE_first_84 @kcE_second_101 -40;
+  pos @kcE_first_84 @kcE_second_102 -60;
+  pos @kcE_first_84 @kcE_second_103 -50;
+  pos @kcE_first_84 @kcE_second_104 -50;
+  pos @kcE_first_84 @kcE_second_105 -30;
+  pos @kcE_first_84 @kcE_second_106 -90;
+  pos @kcE_first_85 @kcE_second_27 -20;
+  pos @kcE_first_85 @kcE_second_28 -20;
+  pos @kcE_first_85 @kcE_second_29 -20;
+  pos @kcE_first_85 @kcE_second_30 -30;
+  pos @kcE_first_85 @kcE_second_80 -20;
+  pos @kcE_first_86 @kcE_second_39 -20;
+  pos @kcE_first_86 @kcE_second_83 -20;
+  pos @kcE_first_86 @kcE_second_84 -20;
+  pos @kcE_first_86 @kcE_second_93 -40;
+  pos @kcE_first_86 @kcE_second_96 -40;
+  pos @kcE_first_87 @kcE_second_93 -10;
+  pos @kcE_first_87 @kcE_second_96 -10;
+  pos @kcE_first_88 @kcE_second_31 -10;
+  pos @kcE_first_88 @kcE_second_32 -20;
+  pos @kcE_first_88 @kcE_second_93 -20;
+  pos @kcE_first_88 @kcE_second_96 -20;
+  pos @kcE_first_89 @kcE_second_9 -70;
+  pos @kcE_first_89 @kcE_second_39 -30;
+  pos @kcE_first_89 @kcE_second_79 -70;
+  pos @kcE_first_89 @kcE_second_85 -10;
+  pos @kcE_first_89 @kcE_second_87 -10;
+  pos @kcE_first_89 @kcE_second_88 -10;
+  pos @kcE_first_89 @kcE_second_92 -10;
+  pos @kcE_first_89 @kcE_second_95 -10;
+  pos @kcE_first_90 @kcE_second_87 20;
+  pos @kcE_first_91 @kcE_second_32 -10;
+  pos @kcE_first_91 @kcE_second_93 -10;
+  pos @kcE_first_91 @kcE_second_96 -10;
+  pos @kcE_first_92 @kcE_second_31 -10;
+  pos @kcE_first_92 @kcE_second_32 -20;
+  pos @kcE_first_92 @kcE_second_93 -10;
+  pos @kcE_first_92 @kcE_second_96 -10;
+  pos @kcE_first_93 @kcE_second_32 -10;
+  pos @kcE_first_94 @kcE_second_9 -50;
+  pos @kcE_first_94 @kcE_second_39 -20;
+  pos @kcE_first_94 @kcE_second_79 -50;
+  pos @kcE_first_94 @kcE_second_88 -10;
+  pos @kcE_first_94 @kcE_second_92 -10;
+  pos @kcE_first_94 @kcE_second_95 -10;
+  pos @kcE_first_94 @kcE_second_102 -10;
+  pos @kcE_first_95 @kcE_second_9 -50;
+  pos @kcE_first_95 @kcE_second_79 -50;
+  pos @kcE_first_95 @kcE_second_85 -10;
+  pos @kcE_first_95 @kcE_second_87 -10;
+  pos @kcE_first_95 @kcE_second_88 -10;
+  pos @kcE_first_95 @kcE_second_92 -20;
+  pos @kcE_first_95 @kcE_second_94 -10;
+  pos @kcE_first_95 @kcE_second_95 -10;
+  pos @kcE_first_95 @kcE_second_102 -10;
+  pos @kcE_first_96 @kcE_second_39 -20;
+  pos @kcE_first_96 @kcE_second_88 -20;
+  pos @kcE_first_96 @kcE_second_95 -20;
+  pos @kcE_first_96 @kcE_second_104 -10;
+  pos @kcE_first_97 @kcE_second_31 -30;
+  pos @kcE_first_97 @kcE_second_32 -20;
+  pos @kcE_first_97 @kcE_second_93 -20;
+  pos @kcE_first_97 @kcE_second_96 -20;
+  pos @kcE_first_97 @kcE_second_103 -20;
+  pos @kcE_first_98 @kcE_second_93 -20;
+  pos @kcE_first_98 @kcE_second_96 -10;
+  pos @kcE_first_99 @kcE_second_80 -80;
+  pos @kcE_first_99 @kcE_second_81 -50;
+  pos @kcE_first_99 @kcE_second_82 -50;
+  pos @kcE_first_99 @kcE_second_87 -30;
+  pos @kcE_first_99 @kcE_second_92 -30;
+  pos @kcE_first_99 @kcE_second_105 -50;
+  pos @kcE_first_100 @kcE_second_1 38;
+  pos @kcE_first_100 @kcE_second_2 12;
+  pos @kcE_first_100 @kcE_second_3 12;
+  pos @kcE_first_100 @kcE_second_4 5;
+  pos @kcE_first_100 @kcE_second_5 12;
+  pos @kcE_first_100 @kcE_second_6 38;
+  pos @kcE_first_100 @kcE_second_7 12;
+  pos @kcE_first_100 @kcE_second_8 5;
+  pos @kcE_first_100 @kcE_second_9 -87;
+  pos @kcE_first_100 @kcE_second_10 -83;
+  pos @kcE_first_100 @kcE_second_11 -66;
+  pos @kcE_first_100 @kcE_second_13 -83;
+  pos @kcE_first_100 @kcE_second_14 -66;
+  pos @kcE_first_100 @kcE_second_15 -83;
+  pos @kcE_first_100 @kcE_second_44 -3;
+  pos @kcE_first_100 @kcE_second_49 -7;
+  pos @kcE_first_100 @kcE_second_65 -7;
+  pos @kcE_first_101 @kcE_second_1 -66;
+  pos @kcE_first_101 @kcE_second_2 -96;
+  pos @kcE_first_101 @kcE_second_3 -73;
+  pos @kcE_first_101 @kcE_second_4 -89;
+  pos @kcE_first_101 @kcE_second_5 -96;
+  pos @kcE_first_101 @kcE_second_6 -66;
+  pos @kcE_first_101 @kcE_second_7 -73;
+  pos @kcE_first_101 @kcE_second_8 -89;
+  pos @kcE_first_101 @kcE_second_10 13;
+  pos @kcE_first_101 @kcE_second_12 -26;
+  pos @kcE_first_101 @kcE_second_13 13;
+  pos @kcE_first_101 @kcE_second_15 13;
+  pos @kcE_first_101 @kcE_second_16 50;
+  pos @kcE_first_101 @kcE_second_18 20;
+  pos @kcE_first_101 @kcE_second_19 -54;
+  pos @kcE_first_101 @kcE_second_20 -46;
+  pos @kcE_first_101 @kcE_second_22 -36;
+  pos @kcE_first_101 @kcE_second_25 -46;
+  pos @kcE_first_101 @kcE_second_26 -36;
+  pos @kcE_first_101 @kcE_second_44 -20;
+  pos @kcE_first_101 @kcE_second_49 -21;
+  pos @kcE_first_101 @kcE_second_65 -21;
+  pos @kcE_first_102 @kcE_second_1 -38;
+  pos @kcE_first_102 @kcE_second_2 -34;
+  pos @kcE_first_102 @kcE_second_3 -27;
+  pos @kcE_first_102 @kcE_second_4 -71;
+  pos @kcE_first_102 @kcE_second_5 -34;
+  pos @kcE_first_102 @kcE_second_6 -38;
+  pos @kcE_first_102 @kcE_second_7 -27;
+  pos @kcE_first_102 @kcE_second_8 -71;
+  pos @kcE_first_102 @kcE_second_10 -22;
+  pos @kcE_first_102 @kcE_second_11 -27;
+  pos @kcE_first_102 @kcE_second_13 -22;
+  pos @kcE_first_102 @kcE_second_14 -27;
+  pos @kcE_first_102 @kcE_second_15 -22;
+  pos @kcE_first_102 @kcE_second_18 -37;
+  pos @kcE_first_103 @kcE_second_1 -20;
+  pos @kcE_first_103 @kcE_second_2 -23;
+  pos @kcE_first_103 @kcE_second_3 -9;
+  pos @kcE_first_103 @kcE_second_4 -37;
+  pos @kcE_first_103 @kcE_second_5 -23;
+  pos @kcE_first_103 @kcE_second_6 -20;
+  pos @kcE_first_103 @kcE_second_7 -9;
+  pos @kcE_first_103 @kcE_second_8 -37;
+  pos @kcE_first_103 @kcE_second_18 -4;
+  pos @kcE_first_103 @kcE_second_27 -20;
+  pos @kcE_first_103 @kcE_second_28 -60;
+  pos @kcE_first_103 @kcE_second_29 -20;
+  pos @kcE_first_103 @kcE_second_73 -60;
+  pos @kcE_first_104 @kcE_second_1 -30;
+  pos @kcE_first_104 @kcE_second_2 -43;
+  pos @kcE_first_104 @kcE_second_3 -33;
+  pos @kcE_first_104 @kcE_second_4 -62;
+  pos @kcE_first_104 @kcE_second_5 -43;
+  pos @kcE_first_104 @kcE_second_6 -30;
+  pos @kcE_first_104 @kcE_second_7 -33;
+  pos @kcE_first_104 @kcE_second_8 -62;
+  pos @kcE_first_104 @kcE_second_10 -16;
+  pos @kcE_first_104 @kcE_second_11 -10;
+  pos @kcE_first_104 @kcE_second_13 -16;
+  pos @kcE_first_104 @kcE_second_14 -10;
+  pos @kcE_first_104 @kcE_second_15 -16;
+  pos @kcE_first_104 @kcE_second_18 -39;
+  pos @kcE_first_104 @kcE_second_19 -4;
+  pos @kcE_first_104 @kcE_second_20 -4;
+  pos @kcE_first_104 @kcE_second_21 -7;
+  pos @kcE_first_104 @kcE_second_22 -4;
+  pos @kcE_first_104 @kcE_second_25 -4;
+  pos @kcE_first_104 @kcE_second_26 -4;
+  # END imported kerning pairs
+} kernHorizontalKerningExtra;
+
+lookup onumOldstyleFigures {
+  lookupflag 0;
+  sub \\zero by \\zero.tosf;
+  sub \\one by \\one.tosf;
+  sub \\two by \\two.tosf;
+  sub \\three by \\three.tosf;
+  sub \\four by \\four.tosf;
+  sub \\five by \\five.tosf;
+  sub \\six by \\six.tosf;
+  sub \\seven by \\seven.tosf;
+  sub \\eight by \\eight.tosf;
+  sub \\nine by \\nine.tosf;
+  sub \\zero.pnum by \\zero.osf;
+  sub \\one.pnum by \\one.osf;
+  sub \\two.pnum by \\two.osf;
+  sub \\three.pnum by \\three.osf;
+  sub \\four.pnum by \\four.osf;
+  sub \\five.pnum by \\five.osf;
+  sub \\six.pnum by \\six.osf;
+  sub \\seven.pnum by \\seven.osf;
+  sub \\eight.pnum by \\eight.osf;
+  sub \\nine.pnum by \\nine.osf;
+} onumOldstyleFigures;
+
+lookup lnumLiningFigures {
+  lookupflag 0;
+  sub \\zero.osf by \\zero.pnum;
+  sub \\one.osf by \\one.pnum;
+  sub \\two.osf by \\two.pnum;
+  sub \\three.osf by \\three.pnum;
+  sub \\four.osf by \\four.pnum;
+  sub \\five.osf by \\five.pnum;
+  sub \\six.osf by \\six.pnum;
+  sub \\seven.osf by \\seven.pnum;
+  sub \\eight.osf by \\eight.pnum;
+  sub \\nine.osf by \\nine.pnum;
+  sub \\zero.tosf by \\zero;
+  sub \\one.tosf by \\one;
+  sub \\two.tosf by \\two;
+  sub \\three.tosf by \\three;
+  sub \\four.tosf by \\four;
+  sub \\five.tosf by \\five;
+  sub \\six.tosf by \\six;
+  sub \\seven.tosf by \\seven;
+  sub \\eight.tosf by \\eight;
+  sub \\nine.tosf by \\nine;
+} lnumLiningFigures;
+
+lookup pnumProportionalNumbers {
+  lookupflag 0;
+  sub \\zero by \\zero.pnum;
+  sub \\one by \\one.pnum;
+  sub \\two by \\two.pnum;
+  sub \\three by \\three.pnum;
+  sub \\four by \\four.pnum;
+  sub \\five by \\five.pnum;
+  sub \\six by \\six.pnum;
+  sub \\seven by \\seven.pnum;
+  sub \\eight by \\eight.pnum;
+  sub \\nine by \\nine.pnum;
+  sub \\zero.tosf by \\zero.osf;
+  sub \\one.tosf by \\one.osf;
+  sub \\two.tosf by \\two.osf;
+  sub \\three.tosf by \\three.osf;
+  sub \\four.tosf by \\four.osf;
+  sub \\five.tosf by \\five.osf;
+  sub \\six.tosf by \\six.osf;
+  sub \\seven.tosf by \\seven.osf;
+  sub \\eight.tosf by \\eight.osf;
+  sub \\nine.tosf by \\nine.osf;
+} pnumProportionalNumbers;
+
+lookup tnumTabularNumbers {
+  lookupflag 0;
+  sub \\zero.pnum by \\zero;
+  sub \\one.pnum by \\one;
+  sub \\two.pnum by \\two;
+  sub \\three.pnum by \\three;
+  sub \\four.pnum by \\four;
+  sub \\five.pnum by \\five;
+  sub \\six.pnum by \\six;
+  sub \\seven.pnum by \\seven;
+  sub \\eight.pnum by \\eight;
+  sub \\nine.pnum by \\nine;
+  sub \\zero.osf by \\zero.tosf;
+  sub \\one.osf by \\one.tosf;
+  sub \\two.osf by \\two.tosf;
+  sub \\three.osf by \\three.tosf;
+  sub \\four.osf by \\four.tosf;
+  sub \\five.osf by \\five.tosf;
+  sub \\six.osf by \\six.tosf;
+  sub \\seven.osf by \\seven.tosf;
+  sub \\eight.osf by \\eight.tosf;
+  sub \\nine.osf by \\nine.tosf;
+} tnumTabularNumbers;
+
+lookup onumPositioning {
+  lookupflag 0;
+  @onum_first_1 = [ \\minus \\hyphen ];
+  @onum_second_1 = [ \\zero.osf \\one.osf \\two.osf \\zero.tosf \\one.tosf \\two.tosf ];
+  @onum_second_2 = [ \\three.osf \\four.osf \\five.osf \\seven.osf \\nine.osf \\three.tosf \\four.tosf \\five.tosf \\seven.tosf \\nine.tosf ];
+  pos @onum_first_1 @onum_second_1 <0 -91 0 0>;
+  pos @onum_first_1 @onum_second_2 <0 -162 0 0>;
+} onumPositioning;
+
+lookup loclPLK {
+  lookupflag 0;
+  sub \\Cacute by \\Cacute.loclPLK;
+  sub \\Nacute by \\Nacute.loclPLK;
+  sub \\Oacute by \\Oacute.loclPLK;
+  sub \\Sacute by \\Sacute.loclPLK;
+  sub \\Zacute by \\Zacute.loclPLK;
+  sub \\cacute by \\cacute.loclPLK;
+  sub \\nacute by \\nacute.loclPLK;
+  sub \\oacute by \\oacute.loclPLK;
+  sub \\sacute by \\sacute.loclPLK;
+  sub \\zacute by \\zacute.loclPLK;
+} loclPLK;
+
+lookup loclROM {
+  sub \\scedilla by \\scommaaccent;
+  sub \\Scedilla by \\Scommaaccent;
+  sub \\tcedilla by \\tcommaaccent;
+  sub \\Tcedilla by \\Tcommaaccent;
+} loclROM;
+
+lookup localCyrillicBGR {
+  lookupflag 0;
+  sub @CYR by @BGR;
+} localCyrillicBGR;
+
+lookup ss01NLD {
+  sub \\i \\j by \\ij;
+  sub \\I \\J by \\IJ;
+} ss01NLD;
+
+#Mark attachment classes (defined in GDEF, used in lookupflags)
+
+ @GDEF_Simple = [ \\nonmarkingreturn \\space \\exclam \\quotedbl \\numbersign
+        \\idotbelow.dotless \\iogonek.dotless
+        \\dollar \\percent \\ampersand \\quotesingle \\parenleft \\parenright \\asterisk
+        \\plus \\comma \\hyphen \\period \\slash \\zero \\one \\two \\three \\four \\five
+        \\six \\seven \\eight \\nine \\colon \\semicolon \\less \\equal \\greater
+        \\question \\at \\A \\B \\C \\D \\E \\F \\G \\H \\I \\J \\K \\L \\M \\N \\O \\P \\Q \\R \\S \\T
+        \\U \\V \\W \\X \\Y \\Z \\bracketleft \\backslash \\bracketright \\asciicircum
+        \\underscore \\grave \\a \\b \\c \\d \\e \\f \\g \\h \\i \\j \\k \\l \\m \\n \\o \\p \\q \\r
+        \\s \\t \\u \\v \\w \\x \\y \\z \\braceleft \\bar \\braceright \\asciitilde \\uni00A0
+        \\exclamdown \\cent \\sterling \\currency \\yen \\brokenbar \\section \\dieresis
+        \\copyright \\ordfeminine \\guillemotleft \\logicalnot \\registered
+        \\macron \\degree \\plusminus \\acute \\alpha \\mu \\paragraph \\periodcentered
+        \\cedilla \\ogonek \\ordmasculine \\guillemotright \\questiondown \\Agrave
+        \\Aacute \\Acircumflex \\Atilde \\Adieresis \\Aring \\AE \\Ccedilla \\Egrave
+        \\Eacute \\Ecircumflex \\Edieresis \\Igrave \\Iacute \\Icircumflex \\Idieresis
+        \\Eth \\Ntilde \\Ograve \\Oacute \\Ocircumflex \\Otilde \\Odieresis \\multiply
+        \\Oslash \\Ugrave \\Uacute \\Ucircumflex \\Udieresis \\Yacute \\Thorn
+        \\germandbls \\agrave \\aacute \\acircumflex \\atilde \\adieresis \\aring \\ae
+        \\ccedilla \\egrave \\eacute \\ecircumflex \\edieresis \\igrave \\iacute
+        \\icircumflex \\idieresis \\eth \\ntilde \\ograve \\oacute \\ocircumflex \\otilde
+        \\odieresis \\divide \\oslash \\Gbreve \\gbreve \\Idot \\scedilla \\Scedilla
+        \\ugrave \\uacute \\ucircumflex \\udieresis \\yacute \\thorn \\ydieresis
+        \\idotless \\OE \\oe \\Scaron \\scaron \\Ydieresis \\Zcaron \\zcaron \\florin
+        \\circumflex \\breve \\caron \\dotaccent \\ring \\tilde \\endash \\emdash
+        \\quoteleft \\quoteright \\quotesinglbase \\quotedblleft \\quotedblright
+        \\quotedblbase \\dagger \\daggerdbl \\bullet \\ellipsis \\perthousand
+        \\guilsinglleft \\guilsinglright \\Euro \\trademark \\zero.dnom
+        \\fraction \\divisionslash \\minus
+        \\one.dnom \\two.dnom \\three.dnom \\four.dnom \\zero.numr \\one.numr \\two.numr
+        \\three.numr \\four.numr
+        \\Aogonek \\Eogonek \\Iogonek \\Oogonek \\Uogonek
+        \\Oogonekmacron \\oogonek \\aogonek \\eogonek \\uogonek \\iogonek \\lslash
+        \\Lslash \\Cacute \\Gacute \\Kacute \\Lacute \\Macute \\Nacute \\Pacute \\Racute
+        \\Sacute \\Wacute \\Zacute \\cacute \\gacute \\kacute \\lacute \\macute \\nacute
+        \\pacute \\racute \\sacute \\wacute \\zacute \\zdotaccent \\Zdotaccent
+        \\Cacute.loclPLK \\Nacute.loclPLK \\Oacute.loclPLK \\Sacute.loclPLK
+        \\Zacute.loclPLK \\cacute.loclPLK \\nacute.loclPLK \\oacute.loclPLK
+        \\sacute.loclPLK \\zacute.loclPLK \\Ohungarumlaut \\Uhungarumlaut
+        \\ohungarumlaut \\uhungarumlaut \\hungarumlaut \\hyphentwo \\minute \\second
+        \\Acaron \\Ccaron \\Dcaron \\Ecaron \\Gcaron \\Icaron \\Kcaron \\Lcaron \\Ncaron
+        \\Ocaron \\Rcaron \\Tcaron \\Ucaron \\kcaron \\lcaron \\tcaron \\acaron \\ccaron
+        \\ecaron \\gcaron \\icaron \\jcaron \\ncaron \\ocaron \\rcaron \\ucaron \\dcaron
+        \\apostrophemod \\Hdotbelow \\hdotbelow \\Ldotbelow \\ldotbelow \\adotbelow
+        \\Adotbelow \\ddotbelow \\Ddotbelow \\edotbelow \\Edotbelow \\idotbelow
+        \\Idotbelow \\odotbelow \\Odotbelow \\rdotbelow \\Rdotbelow \\sdotbelow
+        \\Sdotbelow \\tdotbelow \\Tdotbelow \\udotbelow \\Udotbelow \\ydotbelow
+        \\Ydotbelow \\zdotbelow \\Zdotbelow \\Amacron \\dcroat \\Emacron \\Imacron
+        \\Omacron \\Umacron \\amacron \\emacron \\omacron \\umacron \\imacron \\Dcroat
+        \\Uring \\uring \\Cdotaccent \\Edotaccent \\Gdotaccent \\cdotaccent \\edotaccent
+        \\gdotaccent \\Gcommaaccent \\Kcommaaccent \\Lcommaaccent \\Ncommaaccent
+        \\Rcommaaccent \\Scommaaccent \\Tcommaaccent \\gcommaaccent \\kcommaaccent
+        \\lcommaaccent \\ncommaaccent \\rcommaaccent \\scommaaccent \\tcommaaccent
+        \\tcedilla \\Tcedilla \\abreve \\Abreve \\wgrave \\wcircumflex \\Wgrave
+        \\Wcircumflex \\ygrave \\ycircumflex \\Ygrave \\Ycircumflex \\wdieresis
+        \\Wdieresis \\doubleobliquehyphen \\Hbar \\hbar \\Lbar \\lbar \\obarred
+        \\Ocenteredtilde \\Tbar \\tbar \\Eng \\eng \\dottedcircle \\Germandbls \\Ubreve
+        \\ubreve \\IJ \\jdotless \\ij
+        \\Alpha \\oogonekmacron
+        \\acyr \\Acyr \\becyr \\Becyr \\checyr \\Checyr \\decyr \\Decyr \\decyr.loclBGR
+        \\Decyr.loclBGR \\djecyr \\Djecyr \\dzecyr \\Dzecyr \\dzhecyr \\Dzhecyr
+        \\efcyr \\Efcyr \\elcyr \\Elcyr \\elcyr.loclBGR \\Elcyr.loclBGR \\emcyr \\Emcyr
+        \\encyr \\Encyr \\ercyr \\Ercyr \\ereversedcyr \\Ereversedcyr \\escyr \\Escyr
+        \\eukrcyr \\Eukrcyr \\gecyr \\Gecyr \\gecyr.loclBGR \\gheupturncyrillic
+        \\Gheupturncyrillic \\gjecyr \\Gjecyr \\hacyr \\Hacyr \\hardcyr \\Hardcyr
+        \\hardcyr.loclBGR \\icyr \\Icyr \\icyr.loclBGR \\iecyr \\Iecyr \\iegravecyr
+        \\Iegravecyr \\igravecyr \\Igravecyr \\igravecyr.loclBGR \\iocyr \\Iocyr
+        \\ishortcyr \\Ishortcyr \\ishortcyr.loclBGR \\iukrcyr \\Iukrcyr \\jecyr
+        \\Jecyr \\kacyr \\Kacyr \\kacyr.loclBGR \\kjecyr \\Kjecyr \\ljecyr \\Ljecyr
+        \\njecyr \\Njecyr \\ocyr \\Ocyr \\pecyr \\Pecyr \\pecyr.loclBGR \\shacyr
+        \\Shacyr \\shacyr.loclBGR \\shchacyr \\Shchacyr \\shchacyr.loclBGR \\softcyr
+        \\Softcyr \\softcyr.loclBGR \\tecyr \\Tecyr \\tecyr.loclBGR \\tsecyr \\Tsecyr
+        \\tsecyr.loclBGR \\tshecyr \\Tshecyr \\ucyr \\Ucyr \\ushortcyr \\Ushortcyr
+        \\vecyr \\Vecyr \\vecyr.loclBGR \\yacyr \\Yacyr \\ylongcyr \\Ylongcyr
+        \\ylongcyr.loclBGR \\yucyr \\Yucyr \\yucyr.loclBGR \\yukrcyr \\Yukrcyr \\zecyr
+        \\Zecyr \\zecyr.loclBGR \\zhecyr \\Zhecyr \\zhecyr.loclBGR
+        \\zerosuperior \\onesuperior \\twosuperior \\threesuperior \\foursuperior
+        \\fivesuperior \\sixsuperior \\sevensuperior \\eightsuperior \\ninesuperior \\Obarredcyrillic \\obarredcyrillic \\Ustraightcyrillic \\ustraightcyrillic ];
+ @GDEF_Ligature = [ \\onequarter \\onehalf \\threequarters \\fi \\fl \\t_t ];
+ @GDEF_Mark = [ \\gravecomb \\acutecomb \\circumflexcomb \\tildecomb \\brevecomb
+        \\dieresiscmb \\ringcmb \\cedillacmb \\ogonekcmb \\dotaccentcmb
+        \\acutecomb.loclPLK \\hungarumlautcmb \\caroncmb \\caroncmb.alt \\dotbelowcomb
+        \\macroncmb \\commaaccentcomb \\commaturnedabovecmb \\hookabovecomb \\horncomb ];
+ @GDEF_Component = [ \\zero.tlf \\one.tlf \\two.tlf \\three.tlf \\four.tlf
+        \\five.tlf \\six.tlf \\seven.tlf \\eight.tlf \\nine.tlf \\nine.tosf \\five.tosf
+        \\zero.tosf \\four.tosf \\eight.tosf \\three.tosf \\seven.tosf \\two.tosf
+        \\one.tosf \\six.tosf \\zero.osf \\one.osf \\two.osf \\three.osf \\four.osf
+        \\five.osf \\six.osf \\seven.osf \\eight.osf \\nine.osf ];
+
+table GDEF {
+  GlyphClassDef @GDEF_Simple, @GDEF_Ligature, @GDEF_Mark, @GDEF_Component;
+  LigatureCaretByPos fi 350;
+  LigatureCaretByPos fl 350;
+  LigatureCaretByPos t_t 335;
+  LigatureCaretByPos onequarter 346 530;
+  LigatureCaretByPos onehalf 346 530;
+  LigatureCaretByPos threequarters 346 530;
+} GDEF;";
+name = Prefix;
+}
+);
+features = (
+{
+code = "  script DFLT;
+  language dflt;
+  lookup rtlaLookup;";
+tag = rtla;
+},
+{
+code = "  script DFLT;
+  language dflt;
+  lookup supsLookup;";
+tag = sups;
+},
+{
+code = "  script DFLT;
+  language dflt;
+  lookup ordnLookup;";
+tag = ordn;
+},
+{
+code = "  script latn;
+  language dflt;
+  lookup dligLatinLookup;";
+tag = dlig;
+},
+{
+code = "  script latn;
+  language dflt;
+  lookup ligaLatinLookup;";
+tag = liga;
+},
+{
+code = "    lookup FractionBar {
+        ignore sub slash @figures @figures @figures @figures @figures @figures @figures @figures @figures @figures slash';
+        ignore sub slash' @figures @figures @figures @figures @figures @figures @figures @figures @figures @figures slash;
+        ignore sub slash @figures @figures @figures @figures @figures @figures @figures @figures @figures slash';
+        ignore sub slash' @figures @figures @figures @figures @figures @figures @figures @figures @figures slash;
+        ignore sub slash @figures @figures @figures @figures @figures @figures @figures @figures slash';
+        ignore sub slash' @figures @figures @figures @figures @figures @figures @figures @figures slash;
+        ignore sub slash @figures @figures @figures @figures @figures @figures @figures slash';
+        ignore sub slash' @figures @figures @figures @figures @figures @figures @figures slash;
+        ignore sub slash @figures @figures @figures @figures @figures @figures slash';
+        ignore sub slash' @figures @figures @figures @figures @figures @figures slash;
+        ignore sub slash @figures @figures @figures @figures @figures slash';
+        ignore sub slash' @figures @figures @figures @figures @figures slash;
+        ignore sub slash @figures @figures @figures @figures slash';
+        ignore sub slash' @figures @figures @figures @figures slash;
+        ignore sub slash @figures @figures @figures slash';
+        ignore sub slash' @figures @figures @figures slash;
+        ignore sub slash @figures @figures slash';
+        ignore sub slash' @figures @figures slash;
+        ignore sub slash @figures slash';
+        ignore sub slash' @figures slash;
+        ignore sub slash slash';
+        ignore sub slash' slash;
+        sub @figures slash' @figures by fraction;
+    } FractionBar;
+
+    lookup Numerator1 {
+        sub @figures' fraction by @figuresNumerator;
+    } Numerator1;
+
+    lookup Numerator2 {
+        sub @figures' @figuresNumerator fraction by @figuresNumerator;
+    } Numerator2;
+
+    lookup Numerator3 {
+        sub @figures' @figuresNumerator @figuresNumerator fraction by @figuresNumerator;
+    } Numerator3;
+
+    lookup Numerator4 {
+        sub @figures' @figuresNumerator @figuresNumerator @figuresNumerator fraction by @figuresNumerator;
+    } Numerator4;
+
+    lookup Numerator5 {
+        sub @figures' @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator fraction by @figuresNumerator;
+    } Numerator5;
+
+    lookup Numerator6 {
+        sub @figures' @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator fraction by @figuresNumerator;
+    } Numerator6;
+
+    lookup Numerator7 {
+        sub @figures' @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator fraction by @figuresNumerator;
+    } Numerator7;
+
+    lookup Numerator8 {
+        sub @figures' @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator fraction by @figuresNumerator;
+    } Numerator8;
+
+    lookup Numerator9 {
+        sub @figures' @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator fraction by @figuresNumerator;
+    } Numerator9;
+
+    lookup Numerator10 {
+        sub @figures' @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator @figuresNumerator fraction by @figuresNumerator;
+    } Numerator10;
+
+    lookup Denominator {
+        sub [fraction @figuresDenominator] @figures' by @figuresDenominator;
+    } Denominator;";
+tag = frac;
+},
+{
+code = "    sub @figures by @figuresNumerator;";
+tag = numr;
+},
+{
+code = "    sub @figures by @figuresDenominator;";
+tag = dnom;
+},
+{
+code = "  script DFLT;
+  language dflt;
+  lookup onumOldstyleFigures;
+  lookup onumPositioning;
+  script latn;
+  language dflt;
+  lookup onumOldstyleFigures;
+  lookup onumPositioning;";
+tag = onum;
+},
+{
+code = "  script DFLT;
+  language dflt;
+  lookup lnumLiningFigures;
+  script latn;
+  language dflt;
+  lookup lnumLiningFigures;";
+tag = lnum;
+},
+{
+code = "  script DFLT;
+  language dflt;
+  lookup pnumProportionalNumbers;
+  script latn;
+  language dflt;
+  lookup pnumProportionalNumbers;";
+tag = pnum;
+},
+{
+code = "  script DFLT;
+  language dflt;
+  lookup tnumTabularNumbers;
+  script latn;
+  language dflt;
+  lookup tnumTabularNumbers;";
+tag = tnum;
+},
+{
+code = "  script DFLT;
+  language dflt;
+  lookup kernHorizontalKerninginLatinlookup0;
+  lookup kernHorizontalKerninginLatinlookup1;
+  lookup kernHorizontalKerninginLatinlookup3;
+  lookup kernHorizontalKerninglookup4;
+  lookup kernHorizontalKerningExtra;
+
+  script latn;
+  language dflt;
+  lookup kernHorizontalKerninginLatinlookup0;
+  lookup kernHorizontalKerninginLatinlookup1;
+  lookup kernHorizontalKerninginLatinlookup3;
+  lookup kernHorizontalKerninglookup4;
+  lookup kernHorizontalKerningExtra;";
+tag = kern;
+},
+{
+code = "  script latn;
+  language PLK;
+  lookup loclPLK;
+
+  script latn;
+  language ROM;
+  lookup loclROM;
+
+  script latn;
+  language MOL;
+  lookup loclROM;
+
+  script cyrl;
+  language BGR;
+  lookup localCyrillicBGR;";
+tag = locl;
+},
+{
+code = "  featureNames {
+    name \"Language specific stylistic alternates\";
+  };
+  script latn;
+  language NLD;
+  lookup ss01NLD;";
+tag = ss01;
+},
+{
+code = "  featureNames {
+    name \"Cursive style in upright\";
+  };
+  script latn;
+  sub a by a.ss02;
+  sub aacute by aacute.ss02;
+  sub abreve by abreve.ss02;
+  sub acaron by acaron.ss02;
+  sub acircumflex by acircumflex.ss02;
+  sub acyr by acyr.ss02;
+  sub adieresis by adieresis.ss02;
+  sub adotbelow by adotbelow.ss02;
+  sub agrave by agrave.ss02;
+  sub amacron by amacron.ss02;
+  sub aogonek by aogonek.ss02;
+  sub aring by aring.ss02;
+  sub atilde by atilde.ss02;";
+tag = ss02;
+},
+{
+code = "  sub [i iukrcyr]' @softdotted_marks by idotless;
+  sub [j jecyr]' @softdotted_marks by jdotless;
+  sub idotbelow' @softdotted_marks by idotbelow.dotless;
+  sub iogonek' @softdotted_marks by iogonek.dotless;";
+tag = ccmp;
+}
+);
+fontMaster = (
+{
+customParameters = (
+{
+name = subscriptXOffset;
+value = 0;
+},
+{
+name = subscriptXSize;
+value = 641;
+},
+{
+name = subscriptYOffset;
+value = 74;
+},
+{
+name = subscriptYSize;
+value = 591;
+},
+{
+name = superscriptXOffset;
+value = 0;
+},
+{
+name = superscriptXSize;
+value = 641;
+},
+{
+name = superscriptYOffset;
+value = 344;
+},
+{
+name = superscriptYSize;
+value = 591;
+},
+{
+name = typoAscender;
+value = 930;
+},
+{
+name = typoDescender;
+value = -270;
+},
+{
+name = typoLineGap;
+value = 0;
+},
+{
+name = hheaAscender;
+value = 930;
+},
+{
+name = hheaDescender;
+value = -270;
+},
+{
+name = hheaLineGap;
+value = 0;
+},
+{
+name = winAscent;
+value = 1063;
+},
+{
+name = winDescent;
+value = 252;
+},
+{
+name = strikeoutPosition;
+value = 299;
+},
+{
+name = strikeoutSize;
+value = 49;
+},
+{
+name = underlineThickness;
+value = 49;
+},
+{
+name = underlinePosition;
+value = -147;
+}
+);
+guides = (
+{
+lockAngle = 1;
+locked = 1;
+name = "LC mark center";
+pos = (0,629);
+},
+{
+locked = 1;
+name = "UC mark center";
+pos = (0,810);
+},
+{
+locked = 1;
+name = "Mark center";
+pos = (0,-129);
+},
+{
+locked = 1;
+name = "Cap center";
+pos = (0,340);
+}
+);
+id = m001;
+metricValues = (
+{
+pos = 830;
+},
+{
+pos = 680;
+},
+{
+pos = 499;
+},
+{
+},
+{
+pos = -170;
+},
+{
+}
+);
+name = Regular;
+userData = {
+GSExtrudeAngle = 30;
+GSExtrudeOffset = 15;
+GSOffsetHorizontal = -2;
+GSOffsetVertical = 0;
+};
+},
+{
+customParameters = (
+{
+name = subscriptXOffset;
+value = 0;
+},
+{
+name = subscriptXSize;
+value = 641;
+},
+{
+name = subscriptYOffset;
+value = 74;
+},
+{
+name = subscriptYSize;
+value = 591;
+},
+{
+name = superscriptXOffset;
+value = 0;
+},
+{
+name = superscriptXSize;
+value = 641;
+},
+{
+name = superscriptYOffset;
+value = 344;
+},
+{
+name = superscriptYSize;
+value = 591;
+},
+{
+name = typoAscender;
+value = 930;
+},
+{
+name = typoDescender;
+value = -270;
+},
+{
+name = typoLineGap;
+value = 0;
+},
+{
+name = hheaAscender;
+value = 930;
+},
+{
+name = hheaDescender;
+value = -270;
+},
+{
+name = hheaLineGap;
+value = 0;
+},
+{
+name = winAscent;
+value = 1063;
+},
+{
+name = winDescent;
+value = 252;
+},
+{
+name = strikeoutPosition;
+value = 307;
+},
+{
+name = strikeoutSize;
+value = 49;
+},
+{
+name = underlineThickness;
+value = 49;
+},
+{
+name = underlinePosition;
+value = -147;
+}
+);
+guides = (
+{
+locked = 1;
+name = "UC mark center";
+pos = (0,810);
+},
+{
+lockAngle = 1;
+locked = 1;
+name = "LC mark center";
+pos = (0,629);
+},
+{
+locked = 1;
+name = "Mark center";
+pos = (0,-129);
+},
+{
+locked = 1;
+name = "Cap center";
+pos = (0,340);
+}
+);
+iconName = Bold;
+id = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+metricValues = (
+{
+pos = 830;
+},
+{
+pos = 680;
+},
+{
+pos = 512;
+},
+{
+},
+{
+pos = -170;
+},
+{
+}
+);
+name = Bold;
+userData = {
+GSOffsetHorizontal = 20;
+GSOffsetVertical = 0;
+};
+}
+);
+instances = (
+{
+customParameters = (
+{
+name = postscriptWeightName;
+value = Regular;
+}
+);
+instanceInterpolations = {
+m001 = 1;
+};
+name = Regular;
+properties = (
+{
+key = postscriptFontName;
+value = "Dinsical-Regular";
+}
+);
+}
+);
+metrics = (
+{
+type = ascender;
+},
+{
+type = "cap height";
+},
+{
+type = "x-height";
+},
+{
+type = baseline;
+},
+{
+type = descender;
+},
+{
+type = "italic angle";
+}
+);
+properties = (
+{
+key = copyrights;
+values = (
+{
+language = dflt;
+value = "Copyright 2026 The Dinsical Project Authors (https://github.com/WhimsicalCode/dinsical); Copyright 2021-2024 The DINish Project Authors (https://github.com/playbeing/dinish)";
+}
+);
+},
+{
+key = designers;
+values = (
+{
+language = dflt;
+value = "Bert Driehuis";
+}
+);
+},
+{
+key = designerURL;
+value = "";
+},
+{
+key = licenses;
+values = (
+{
+language = dflt;
+value = "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org";
+}
+);
+},
+{
+key = licenseURL;
+value = "https://openfontlicense.org";
+},
+{
+key = manufacturers;
+values = (
+{
+language = dflt;
+value = Playbeing;
+}
+);
+},
+{
+key = manufacturerURL;
+value = "https://github.com/WhimsicalCode/dinsical";
+},
+{
+key = trademarks;
+values = (
+{
+language = dflt;
+value = "";
+}
+);
+},
+{
+key = uniqueID;
+value = Dinsical;
+},
+{
+key = vendorID;
+value = PBNG;
+},
+{
+key = versionString;
+value = "Version 1.015";
+}
+);
+settings = {
+disablesNiceNames = 1;
+};
+unitsPerEm = 1000;
+userData = {
+UFO.lib = {
+com.typesupply.defcon.sortDescriptor = (
+{
+allowPseudoUnicode = 1;
+ascending = 1;
+type = alphabetical;
+},
+{
+allowPseudoUnicode = 1;
+ascending = 1;
+type = unicode;
+}
+);
+public.glyphOrder = (
+.null,
+nonmarkingreturn,
+space,
+exclam,
+quotedbl,
+numbersign,
+dollar,
+percent,
+ampersand,
+quotesingle,
+parenleft,
+parenright,
+asterisk,
+plus,
+comma,
+hyphen,
+period,
+slash,
+zero,
+zero.dnom,
+zero.numr,
+zero.osf,
+zero.tlf,
+zero.tosf,
+one,
+one.dnom,
+one.numr,
+one.osf,
+one.tlf,
+one.tosf,
+two,
+two.dnom,
+two.numr,
+two.osf,
+two.tlf,
+two.tosf,
+three,
+three.dnom,
+three.numr,
+three.osf,
+three.tlf,
+three.tosf,
+four,
+four.dnom,
+four.numr,
+four.osf,
+four.tlf,
+four.tosf,
+five,
+five.dnom,
+five.numr,
+five.osf,
+five.tlf,
+five.tosf,
+six,
+six.dnom,
+six.numr,
+six.osf,
+six.tlf,
+six.tosf,
+seven,
+seven.dnom,
+seven.numr,
+seven.osf,
+seven.tlf,
+seven.tosf,
+eight,
+eight.dnom,
+eight.numr,
+eight.osf,
+eight.tlf,
+eight.tosf,
+nine,
+nine.dnom,
+nine.numr,
+nine.osf,
+nine.tlf,
+nine.tosf,
+colon,
+semicolon,
+less,
+equal,
+greater,
+question,
+at,
+A,
+B,
+C,
+D,
+E,
+F,
+G,
+H,
+I,
+J,
+K,
+L,
+M,
+N,
+O,
+P,
+Q,
+R,
+S,
+T,
+U,
+V,
+W,
+X,
+Y,
+Z,
+bracketleft,
+backslash,
+bracketright,
+asciicircum,
+underscore,
+grave,
+a,
+a.ss02,
+b,
+c,
+d,
+e,
+f,
+g,
+h,
+i,
+j,
+k,
+l,
+m,
+n,
+o,
+p,
+q,
+r,
+s,
+t,
+t_t,
+u,
+v,
+w,
+x,
+y,
+z,
+braceleft,
+bar,
+braceright,
+asciitilde,
+uni00A0,
+exclamdown,
+cent,
+sterling,
+currency,
+yen,
+brokenbar,
+section,
+dieresis,
+copyright,
+ordfeminine,
+guillemotleft,
+logicalnot,
+registered,
+macron,
+degree,
+plusminus,
+twosuperior,
+threesuperior,
+acute,
+mu,
+paragraph,
+periodcentered,
+cedilla,
+onesuperior,
+ordmasculine,
+guillemotright,
+onequarter,
+onehalf,
+threequarters,
+questiondown,
+Agrave,
+Aacute,
+Acircumflex,
+Atilde,
+Adieresis,
+Aring,
+AE,
+Ccedilla,
+Egrave,
+Eacute,
+Ecircumflex,
+Edieresis,
+Igrave,
+Iacute,
+Icircumflex,
+Idieresis,
+Eth,
+Ntilde,
+Ograve,
+Oacute,
+Oacute.loclPLK,
+Ocircumflex,
+Otilde,
+Odieresis,
+multiply,
+Oslash,
+Ugrave,
+Uacute,
+Ucircumflex,
+Udieresis,
+Yacute,
+Thorn,
+germandbls,
+agrave,
+agrave.ss02,
+aacute,
+aacute.ss02,
+acircumflex,
+acircumflex.ss02,
+atilde,
+atilde.ss02,
+adieresis,
+adieresis.ss02,
+aring,
+aring.ss02,
+ae,
+ccedilla,
+egrave,
+eacute,
+ecircumflex,
+edieresis,
+igrave,
+iacute,
+icircumflex,
+idieresis,
+eth,
+ntilde,
+ograve,
+oacute,
+oacute.loclPLK,
+ocircumflex,
+otilde,
+odieresis,
+divide,
+oslash,
+ugrave,
+uacute,
+ucircumflex,
+udieresis,
+yacute,
+thorn,
+ydieresis,
+Amacron,
+amacron,
+amacron.ss02,
+Abreve,
+abreve,
+abreve.ss02,
+Aogonek,
+aogonek,
+aogonek.ss02,
+Cacute,
+Cacute.loclPLK,
+cacute,
+cacute.loclPLK,
+Ccircumflex,
+ccircumflex,
+Cdotaccent,
+cdotaccent,
+Ccaron,
+ccaron,
+Dcaron,
+dcaron,
+Dcroat,
+dcroat,
+Emacron,
+emacron,
+Ebreve,
+ebreve,
+Edotaccent,
+edotaccent,
+Eogonek,
+eogonek,
+Ecaron,
+ecaron,
+Gcircumflex,
+gcircumflex,
+Gbreve,
+gbreve,
+Gdotaccent,
+gdotaccent,
+Gcommaaccent,
+gcommaaccent,
+Hcircumflex,
+hcircumflex,
+Hbar,
+hbar,
+Itilde,
+itilde,
+Imacron,
+imacron,
+Ibreve,
+ibreve,
+Iogonek,
+iogonek,
+Idot,
+idotless,
+IJ,
+ij,
+Jcircumflex,
+jcircumflex,
+Kcommaaccent,
+kcommaaccent,
+Lacute,
+lacute,
+Lcommaaccent,
+lcommaaccent,
+Lcaron,
+lcaron,
+Lslash,
+lslash,
+Nacute,
+Nacute.loclPLK,
+nacute,
+nacute.loclPLK,
+Ncommaaccent,
+ncommaaccent,
+Ncaron,
+ncaron,
+Eng,
+eng,
+Omacron,
+omacron,
+Obreve,
+obreve,
+Ohungarumlaut,
+ohungarumlaut,
+OE,
+oe,
+Racute,
+racute,
+Rcommaaccent,
+rcommaaccent,
+Rcaron,
+rcaron,
+Sacute,
+Sacute.loclPLK,
+sacute,
+sacute.loclPLK,
+Scircumflex,
+scircumflex,
+Scedilla,
+scedilla,
+Scaron,
+scaron,
+Tcedilla,
+tcedilla,
+Tcaron,
+tcaron,
+Tbar,
+tbar,
+Utilde,
+utilde,
+Umacron,
+umacron,
+Ubreve,
+ubreve,
+Uring,
+uring,
+Uhungarumlaut,
+uhungarumlaut,
+Uogonek,
+uogonek,
+Wcircumflex,
+wcircumflex,
+Ycircumflex,
+ycircumflex,
+Ydieresis,
+Zacute,
+Zacute.loclPLK,
+zacute,
+zacute.loclPLK,
+Zdotaccent,
+zdotaccent,
+Zcaron,
+zcaron,
+florin,
+lbar,
+Ocenteredtilde,
+Acaron,
+acaron,
+acaron.ss02,
+Icaron,
+icaron,
+Ocaron,
+ocaron,
+Ucaron,
+ucaron,
+Gcaron,
+gcaron,
+Kcaron,
+kcaron,
+Oogonek,
+oogonek,
+Oogonekmacron,
+oogonekmacron,
+jcaron,
+Gacute,
+gacute,
+Scommaaccent,
+scommaaccent,
+Tcommaaccent,
+tcommaaccent,
+jdotless,
+Lbar,
+obarred,
+apostrophemod,
+circumflex,
+caron,
+breve,
+dotaccent,
+ring,
+ogonek,
+tilde,
+hungarumlaut,
+gravecomb,
+acutecomb,
+acutecomb.loclPLK,
+circumflexcomb,
+tildecomb,
+macroncmb,
+brevecomb,
+dotaccentcmb,
+dieresiscmb,
+ringcmb,
+hungarumlautcmb,
+caroncmb,
+caroncmb.alt,
+commaturnedabovecmb,
+dotbelowcomb,
+commaaccentcomb,
+cedillacmb,
+ogonekcmb,
+Alpha,
+alpha,
+Iegravecyr,
+Iocyr,
+Djecyr,
+Gjecyr,
+Eukrcyr,
+Dzecyr,
+Iukrcyr,
+Yukrcyr,
+Jecyr,
+Ljecyr,
+Njecyr,
+Tshecyr,
+Kjecyr,
+Igravecyr,
+Ushortcyr,
+Dzhecyr,
+Acyr,
+Becyr,
+Vecyr,
+Gecyr,
+Decyr,
+Decyr.loclBGR,
+Iecyr,
+Zhecyr,
+Zecyr,
+Icyr,
+Ishortcyr,
+Kacyr,
+Elcyr,
+Elcyr.loclBGR,
+Emcyr,
+Encyr,
+Ocyr,
+Pecyr,
+Ercyr,
+Escyr,
+Tecyr,
+Ucyr,
+Efcyr,
+Hacyr,
+Tsecyr,
+Checyr,
+Shacyr,
+Shchacyr,
+Hardcyr,
+Ylongcyr,
+Softcyr,
+Ereversedcyr,
+Yucyr,
+Yacyr,
+acyr,
+acyr.ss02,
+becyr,
+vecyr,
+vecyr.loclBGR,
+gecyr,
+gecyr.loclBGR,
+decyr,
+decyr.loclBGR,
+iecyr,
+zhecyr,
+zhecyr.loclBGR,
+zecyr,
+zecyr.loclBGR,
+icyr,
+icyr.loclBGR,
+ishortcyr,
+ishortcyr.loclBGR,
+kacyr,
+kacyr.loclBGR,
+elcyr,
+elcyr.loclBGR,
+emcyr,
+encyr,
+ocyr,
+pecyr,
+pecyr.loclBGR,
+ercyr,
+escyr,
+tecyr,
+tecyr.loclBGR,
+ucyr,
+efcyr,
+hacyr,
+tsecyr,
+tsecyr.loclBGR,
+checyr,
+shacyr,
+shacyr.loclBGR,
+shchacyr,
+shchacyr.loclBGR,
+hardcyr,
+hardcyr.loclBGR,
+ylongcyr,
+ylongcyr.loclBGR,
+softcyr,
+softcyr.loclBGR,
+ereversedcyr,
+yucyr,
+yucyr.loclBGR,
+yacyr,
+iegravecyr,
+iocyr,
+djecyr,
+gjecyr,
+eukrcyr,
+dzecyr,
+iukrcyr,
+yukrcyr,
+jecyr,
+ljecyr,
+njecyr,
+tshecyr,
+kjecyr,
+igravecyr,
+igravecyr.loclBGR,
+ushortcyr,
+dzhecyr,
+Gheupturncyrillic,
+gheupturncyrillic,
+Ustraightcyrillic,
+ustraightcyrillic,
+Obarredcyrillic,
+obarredcyrillic,
+Ddotbelow,
+ddotbelow,
+Hdotbelow,
+hdotbelow,
+Kacute,
+kacute,
+Ldotbelow,
+ldotbelow,
+Macute,
+macute,
+Pacute,
+pacute,
+Rdotbelow,
+rdotbelow,
+Sdotbelow,
+sdotbelow,
+Tdotbelow,
+tdotbelow,
+Wgrave,
+wgrave,
+Wacute,
+wacute,
+Wdieresis,
+wdieresis,
+Zdotbelow,
+zdotbelow,
+Germandbls,
+Adotbelow,
+adotbelow,
+adotbelow.ss02,
+Edotbelow,
+edotbelow,
+Idotbelow,
+idotbelow,
+Odotbelow,
+odotbelow,
+Udotbelow,
+udotbelow,
+Ygrave,
+ygrave,
+Ydotbelow,
+ydotbelow,
+hyphentwo,
+endash,
+emdash,
+quoteleft,
+quoteright,
+quotesinglbase,
+quotedblleft,
+quotedblright,
+quotedblbase,
+dagger,
+daggerdbl,
+bullet,
+ellipsis,
+perthousand,
+minute,
+second,
+guilsinglleft,
+guilsinglright,
+fraction,
+zerosuperior,
+foursuperior,
+fivesuperior,
+sixsuperior,
+sevensuperior,
+eightsuperior,
+ninesuperior,
+Euro,
+trademark,
+minus,
+divisionslash,
+dottedcircle,
+doubleobliquehyphen,
+fi,
+fl,
+.notdef,
+seven.pnum,
+five.pnum,
+four.pnum,
+three.pnum,
+two.pnum,
+one.pnum,
+eight.pnum,
+six.pnum,
+zero.pnum,
+nine.pnum
+);
+public.postscriptNames = {
+.null = NULL;
+Acaron = uni01CD;
+Acyr = uni0410;
+Adotbelow = uni1EA0;
+Becyr = uni0411;
+Checyr = uni0427;
+Ddotbelow = uni1E0C;
+Decyr = uni0414;
+Djecyr = uni0402;
+Dzecyr = uni0405;
+Dzhecyr = uni040F;
+Edotbelow = uni1EB8;
+Efcyr = uni0424;
+Elcyr = uni041B;
+Emcyr = uni041C;
+Encyr = uni041D;
+Ercyr = uni0420;
+Ereversedcyr = uni042D;
+Escyr = uni0421;
+Eukrcyr = uni0404;
+Gacute = uni01F4;
+Gcommaaccent = uni0122;
+Gecyr = uni0413;
+Germandbls = uni1E9E;
+Gheupturncyrillic = uni0490;
+Gjecyr = uni0403;
+Hacyr = uni0425;
+Hardcyr = uni042A;
+Hdotbelow = uni1E24;
+Icaron = uni01CF;
+Icyr = uni0418;
+Idotbelow = uni1ECA;
+Iecyr = uni0415;
+Iegravecyr = uni0400;
+Igravecyr = uni040D;
+Iocyr = uni0401;
+Ishortcyr = uni0419;
+Iukrcyr = uni0406;
+Jecyr = uni0408;
+Kacute = uni1E30;
+Kacyr = uni041A;
+Kcaron = uni01E8;
+Kcommaaccent = uni0136;
+Kjecyr = uni040C;
+Lbar = uni023D;
+Lcommaaccent = uni013B;
+Ldotbelow = uni1E36;
+Ljecyr = uni0409;
+Macute = uni1E3E;
+Ncommaaccent = uni0145;
+Njecyr = uni040A;
+Obarredcyrillic = uni04E8;
+Ocaron = uni01D1;
+Ocenteredtilde = uni019F;
+Ocyr = uni041E;
+Odotbelow = uni1ECC;
+Oogonek = uni01EA;
+Oogonekmacron = uni01EC;
+Pacute = uni1E54;
+Pecyr = uni041F;
+Rcommaaccent = uni0156;
+Rdotbelow = uni1E5A;
+Scommaaccent = uni0218;
+Sdotbelow = uni1E62;
+Shacyr = uni0428;
+Shchacyr = uni0429;
+Softcyr = uni042C;
+Tcedilla = uni0162;
+Tcommaaccent = uni021A;
+Tdotbelow = uni1E6C;
+Tecyr = uni0422;
+Tsecyr = uni0426;
+Tshecyr = uni040B;
+Ucaron = uni01D3;
+Ucyr = uni0423;
+Udotbelow = uni1EE4;
+Ushortcyr = uni040E;
+Ustraightcyrillic = uni04AE;
+Vecyr = uni0412;
+Yacyr = uni042F;
+Ydotbelow = uni1EF4;
+Ylongcyr = uni042B;
+Yucyr = uni042E;
+Yukrcyr = uni0407;
+Zdotbelow = uni1E92;
+Zecyr = uni0417;
+Zhecyr = uni0416;
+acaron = uni01CE;
+acaron.ss02 = uni01CE.ss02;
+acyr = uni0430;
+adotbelow = uni1EA1;
+adotbelow.ss02 = uni1EA1.ss02;
+apostrophemod = uni02BC;
+becyr = uni0431;
+brevecomb = uni0306;
+caroncmb = uni030C;
+caroncmb.alt = uni030C.alt;
+cedillacmb = uni0327;
+checyr = uni0447;
+circumflexcomb = uni0302;
+commaaccentcomb = uni0326;
+commaturnedabovecmb = uni0312;
+ddotbelow = uni1E0D;
+decyr = uni0434;
+dieresiscmb = uni0308;
+divisionslash = uni2215;
+djecyr = uni0452;
+dotaccentcmb = uni0307;
+dottedcircle = uni25CC;
+doubleobliquehyphen = uni2E17;
+dzecyr = uni0455;
+dzhecyr = uni045F;
+edotbelow = uni1EB9;
+efcyr = uni0444;
+eightsuperior = uni2078;
+elcyr = uni043B;
+emcyr = uni043C;
+encyr = uni043D;
+ercyr = uni0440;
+ereversedcyr = uni044D;
+escyr = uni0441;
+eukrcyr = uni0454;
+fivesuperior = uni2075;
+foursuperior = uni2074;
+gacute = uni01F5;
+gcommaaccent = uni0123;
+gecyr = uni0433;
+gheupturncyrillic = uni0491;
+gjecyr = uni0453;
+hacyr = uni0445;
+hardcyr = uni044A;
+hdotbelow = uni1E25;
+hungarumlautcmb = uni030B;
+hyphentwo = uni2010;
+icaron = uni01D0;
+icyr = uni0438;
+idotbelow = uni1ECB;
+iecyr = uni0435;
+iegravecyr = uni0450;
+igravecyr = uni045D;
+iocyr = uni0451;
+ishortcyr = uni0439;
+iukrcyr = uni0456;
+jcaron = uni01F0;
+jdotless = uni0237;
+jecyr = uni0458;
+kacute = uni1E31;
+kacyr = uni043A;
+kcaron = uni01E9;
+kcommaaccent = uni0137;
+kjecyr = uni045C;
+lbar = uni019A;
+lcommaaccent = uni013C;
+ldotbelow = uni1E37;
+ljecyr = uni0459;
+macroncmb = uni0304;
+macute = uni1E3F;
+mu = uni00B5;
+ncommaaccent = uni0146;
+ninesuperior = uni2079;
+njecyr = uni045A;
+obarred = uni0275;
+obarredcyrillic = uni04E9;
+ocaron = uni01D2;
+ocyr = uni043E;
+odotbelow = uni1ECD;
+ogonekcmb = uni0328;
+onesuperior = uni00B9;
+oogonek = uni01EB;
+oogonekmacron = uni01ED;
+pacute = uni1E55;
+pecyr = uni043F;
+rcommaaccent = uni0157;
+rdotbelow = uni1E5B;
+ringcmb = uni030A;
+scommaaccent = uni0219;
+sdotbelow = uni1E63;
+sevensuperior = uni2077;
+shacyr = uni0448;
+shchacyr = uni0449;
+sixsuperior = uni2076;
+softcyr = uni044C;
+tcedilla = uni0163;
+tcommaaccent = uni021B;
+tdotbelow = uni1E6D;
+tecyr = uni0442;
+threesuperior = uni00B3;
+tsecyr = uni0446;
+tshecyr = uni045B;
+twosuperior = uni00B2;
+ucaron = uni01D4;
+ucyr = uni0443;
+udotbelow = uni1EE5;
+ushortcyr = uni045E;
+ustraightcyrillic = uni04AF;
+vecyr = uni0432;
+yacyr = uni044F;
+ydotbelow = uni1EF5;
+ylongcyr = uni044B;
+yucyr = uni044E;
+yukrcyr = uni0457;
+zdotbelow = uni1E93;
+zecyr = uni0437;
+zerosuperior = uni2070;
+zhecyr = uni0436;
+};
+};
+UFOFormat = 3;
+};
+versionMajor = 4;
+versionMinor = 6;
+}

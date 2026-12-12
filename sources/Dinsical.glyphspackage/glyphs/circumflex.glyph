@@ -1,0 +1,74 @@
+{
+glyphname = circumflex;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(101,558,l),
+(175,558,l),
+(246,646,l),
+(317,558,l),
+(391,558,l),
+(279,702,l),
+(212,702,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 553;
+width = 142;
+}
+);
+vhints = (
+{
+position = 114;
+width = 265;
+}
+);
+};
+};
+width = 492;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(81,570,l),
+(182,570,l),
+(246,645,l),
+(311,570,l),
+(411,570,l),
+(292,720,l),
+(199,720,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 568;
+width = 148;
+}
+);
+vhints = (
+{
+position = 88;
+width = 316;
+}
+);
+};
+};
+width = 492;
+}
+);
+unicode = 710;
+}

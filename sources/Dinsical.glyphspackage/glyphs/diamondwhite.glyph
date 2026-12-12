@@ -1,0 +1,56 @@
+{
+category = Symbol;
+glyphname = diamondwhite;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(494,786,l),
+(45,340,l),
+(494,-106,l),
+(937,340,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(494,1,l),
+(153,340,l),
+(494,679,l),
+(830,340,l)
+);
+}
+);
+width = 982;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(502,786,l),
+(53,340,l),
+(502,-106,l),
+(945,340,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(501,81,l),
+(241,340,l),
+(501,598,l),
+(758,340,l)
+);
+}
+);
+width = 998;
+}
+);
+metricWidth = diamondblack;
+unicode = 9671;
+}

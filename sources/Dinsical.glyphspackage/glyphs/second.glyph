@@ -1,0 +1,34 @@
+{
+glyphname = second;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+pos = (243,0);
+ref = acutecomb.loclPLK;
+},
+{
+pos = (91,0);
+ref = acutecomb.loclPLK;
+}
+);
+width = 378;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+pos = (281,0);
+ref = acutecomb.loclPLK;
+},
+{
+pos = (90,0);
+ref = acutecomb.loclPLK;
+}
+);
+width = 447;
+}
+);
+unicode = 8243;
+}

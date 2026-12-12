@@ -1,0 +1,62 @@
+{
+glyphname = Tbar;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 2FB3AE04;
+};
+ref = T;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+alignment = -1;
+attr = {
+identifier = 788501E8;
+};
+pos = (14,-214);
+ref = macron;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 521;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 5334CA29;
+};
+ref = T;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+alignment = -1;
+attr = {
+identifier = 80E9F2C0;
+};
+pos = (16,-269);
+ref = macron;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 525;
+}
+);
+unicode = 358;
+}

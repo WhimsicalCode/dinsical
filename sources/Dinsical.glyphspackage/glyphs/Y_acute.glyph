@@ -1,0 +1,84 @@
+{
+glyphname = Yacute;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (261.682,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = Y;
+},
+{
+pos = (271,181);
+ref = acutecomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 661;
+width = 19;
+}
+);
+vhints = (
+{
+position = 210;
+width = 72;
+}
+);
+};
+};
+width = 542;
+},
+{
+anchors = (
+{
+name = top;
+pos = (269.189,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = Y;
+},
+{
+pos = (280,168);
+ref = acutecomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 661;
+width = 19;
+}
+);
+vhints = (
+{
+position = 202;
+width = 129;
+}
+);
+};
+};
+width = 561;
+}
+);
+unicode = 221;
+}

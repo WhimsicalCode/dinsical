@@ -1,0 +1,44 @@
+{
+glyphname = Acaron;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (302.788,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (313,181);
+ref = caroncmb;
+}
+);
+width = 627;
+},
+{
+anchors = (
+{
+name = top;
+pos = (307.792,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = A;
+},
+{
+pos = (317,181);
+ref = caroncmb;
+}
+);
+width = 633;
+}
+);
+unicode = 461;
+}

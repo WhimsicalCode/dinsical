@@ -1,0 +1,148 @@
+{
+glyphname = threequarters;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = three.numr;
+},
+{
+attr = {
+identifier = D57282C9;
+};
+pos = (346,0);
+ref = fraction;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = A880A21D;
+};
+pos = (530,0);
+ref = four.dnom;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 74;
+width = 58;
+},
+{
+position = 263;
+width = 55;
+},
+{
+position = 454;
+width = 55;
+},
+{
+position = 631;
+width = 56;
+}
+);
+vhints = (
+{
+position = 38;
+width = 59;
+},
+{
+position = 209;
+width = 64;
+},
+{
+position = 678;
+width = 67;
+}
+);
+};
+};
+width = 876;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = three.numr;
+},
+{
+attr = {
+identifier = D0C9B88D;
+};
+pos = (360,0);
+ref = fraction;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 1CF3734A;
+};
+pos = (570,0);
+ref = four.dnom;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 56;
+width = 88;
+},
+{
+position = 260;
+width = 84;
+},
+{
+position = 437;
+width = 84;
+},
+{
+position = 602;
+width = 85;
+}
+);
+vhints = (
+{
+position = 37;
+width = 91;
+},
+{
+position = 199;
+width = 97;
+},
+{
+position = 726;
+width = 101;
+}
+);
+};
+};
+width = 930;
+}
+);
+unicode = 190;
+}

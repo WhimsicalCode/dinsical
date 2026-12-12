@@ -1,0 +1,48 @@
+{
+glyphname = projective;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(635,608,l),
+(635,680,l),
+(95,680,l),
+(95,608,l)
+);
+},
+{
+alignment = 1;
+pos = (0,-179);
+ref = control;
+}
+);
+width = 730;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+alignment = -1;
+pos = (92,-179);
+ref = control;
+},
+{
+closed = 1;
+nodes = (
+(677,542,l),
+(677,680,l),
+(93,680,l),
+(93,542,l)
+);
+}
+);
+width = 770;
+}
+);
+metricLeft = leftArrow;
+metricRight = "=|leftArrow";
+unicode = 8965;
+}

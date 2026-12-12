@@ -1,0 +1,30 @@
+{
+glyphname = downArrowHead;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+alignment = -1;
+angle = 180;
+pos = (730,678);
+ref = control;
+}
+);
+width = 730;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+alignment = -1;
+angle = 180;
+pos = (770,678);
+ref = control;
+}
+);
+width = 770;
+}
+);
+unicode = 8964;
+}

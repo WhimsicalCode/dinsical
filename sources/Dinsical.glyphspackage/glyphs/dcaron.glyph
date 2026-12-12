@@ -1,0 +1,60 @@
+{
+glyphname = dcaron;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = EE1955DD;
+};
+ref = d;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 7861E62C;
+};
+pos = (522,0);
+ref = caroncmb.alt;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 522;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 5DABA99E;
+};
+ref = d;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 3F0D0F25;
+};
+pos = (545,0);
+ref = caroncmb.alt;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 528;
+}
+);
+unicode = 271;
+}

@@ -1,0 +1,78 @@
+{
+glyphname = tecyr;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (182.238,568.47);
+}
+);
+guides = (
+{
+angle = 90;
+name = h1;
+pos = (190,0);
+}
+);
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(140,0,l),
+(226,0,l),
+(226,426,l),
+(358,426,l),
+(358,504,l),
+(7,504,l),
+(7,426,l),
+(140,426,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=|gecyr";
+com.fontlab.metricsRight = "=gecyr";
+};
+width = 364;
+},
+{
+anchors = (
+{
+name = top;
+pos = (208.094,580.981);
+}
+);
+guides = (
+{
+angle = 90;
+name = h1;
+pos = (215,0);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(144,0,l),
+(272,0,l),
+(272,401,l),
+(410,401,l),
+(410,514,l),
+(6,513,l),
+(6,401,l),
+(144,401,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=|gecyr";
+com.fontlab.metricsRight = "=gecyr";
+};
+width = 416;
+}
+);
+unicode = 1090;
+}

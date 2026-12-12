@@ -1,0 +1,58 @@
+{
+glyphname = Nacute;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (333.338,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = N;
+},
+{
+pos = (341,181);
+ref = acutecomb;
+}
+);
+width = 650;
+},
+{
+anchors = (
+{
+name = top;
+pos = (317.491,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 996016F1;
+};
+ref = N;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = EDCBBCC1;
+};
+pos = (326,168);
+ref = acutecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 653;
+}
+);
+unicode = 323;
+}

@@ -1,0 +1,72 @@
+{
+glyphname = Emacron;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (271,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = AA35FBA9;
+};
+ref = E;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = EF17F8E8;
+};
+pos = (298,181);
+ref = macroncmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 570;
+},
+{
+anchors = (
+{
+name = top;
+pos = (271,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 1FD0FEED;
+};
+ref = E;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = D2B6548F;
+};
+pos = (295,168);
+ref = macroncmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 574;
+}
+);
+unicode = 274;
+}

@@ -1,0 +1,56 @@
+{
+glyphname = dotaccentcmb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (0,499);
+},
+{
+name = top;
+pos = (0,672);
+}
+);
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(-43,586,l),
+(43,586,l),
+(43,672,l),
+(-43,672,l)
+);
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (0,512);
+},
+{
+name = top;
+pos = (0,692);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-64,566,l),
+(62,566,l),
+(62,692,l),
+(-64,692,l)
+);
+}
+);
+width = 0;
+}
+);
+unicode = 775;
+}

@@ -1,0 +1,54 @@
+{
+glyphname = gcommaaccent;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (246.596,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = g;
+},
+{
+closed = 1;
+nodes = (
+(213,548,l),
+(288,548,l),
+(288,680,l),
+(213,614,l)
+);
+}
+);
+width = 521;
+},
+{
+anchors = (
+{
+name = top;
+pos = (248.264,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = g;
+},
+{
+closed = 1;
+nodes = (
+(199,542,l),
+(299,542,l),
+(299,680,l),
+(199,600,l)
+);
+}
+);
+width = 521;
+}
+);
+unicode = 291;
+}

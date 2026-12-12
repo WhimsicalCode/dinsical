@@ -1,0 +1,37 @@
+{
+glyphname = five.osf;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = B9DE3E9B;
+};
+ref = five.tosf;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 512;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 62E33BBB;
+};
+ref = five.tosf;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 512;
+}
+);
+}

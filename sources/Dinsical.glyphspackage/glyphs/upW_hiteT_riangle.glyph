@@ -1,0 +1,52 @@
+{
+glyphname = upWhiteTriangle;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(897,0,l),
+(472,722,l),
+(47,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(472,573,l),
+(765,76,l),
+(179,76,l)
+);
+}
+);
+width = 944;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(939,0,l),
+(493,722,l),
+(47,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(493,470,l),
+(701,133,l),
+(285,133,l)
+);
+}
+);
+width = 986;
+}
+);
+metricLeft = triagup;
+metricRight = triagup;
+unicode = 9651;
+}

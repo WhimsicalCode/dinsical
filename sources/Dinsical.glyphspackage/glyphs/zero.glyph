@@ -1,0 +1,35 @@
+{
+glyphname = zero;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+alignment = -1;
+attr = {
+identifier = 758286C2;
+};
+pos = (20,0);
+ref = zero.pnum;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 542;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+alignment = -1;
+pos = (18,0);
+ref = zero.pnum;
+}
+);
+width = 556;
+}
+);
+unicode = 48;
+}

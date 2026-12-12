@@ -1,0 +1,68 @@
+{
+glyphname = period;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(67,0,l),
+(170,0,l),
+(170,107,l),
+(67,107,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 90;
+}
+);
+vhints = (
+{
+position = 71;
+width = 87;
+}
+);
+};
+};
+width = 237;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(59,0,l),
+(201,0,l),
+(201,145,l),
+(59,145,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 139;
+}
+);
+vhints = (
+{
+position = 60;
+width = 137;
+}
+);
+};
+};
+width = 260;
+}
+);
+unicode = 46;
+}

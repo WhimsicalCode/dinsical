@@ -1,0 +1,70 @@
+{
+glyphname = v;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(204,0,l),
+(280,0,l),
+(459,499,l),
+(367,499,l),
+(243,124,l),
+(117,499,l),
+(25,499,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 480;
+width = 19;
+}
+);
+};
+};
+width = 484;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(197,0,l),
+(302,0,l),
+(487,512,l),
+(349,512,l),
+(251,194,l),
+(151,512,l),
+(14,512,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 492;
+width = 19;
+}
+);
+};
+};
+width = 501;
+}
+);
+unicode = 118;
+}

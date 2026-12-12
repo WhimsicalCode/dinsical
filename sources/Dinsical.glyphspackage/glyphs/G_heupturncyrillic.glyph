@@ -1,0 +1,54 @@
+{
+glyphname = Gheupturncyrillic;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (302.722,742.49);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = Gecyr;
+},
+{
+closed = 1;
+nodes = (
+(419,680,l),
+(501,680,l),
+(501,834,l),
+(419,834,l)
+);
+}
+);
+width = 537;
+},
+{
+anchors = (
+{
+name = top;
+pos = (293.547,746.66);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = Gecyr;
+},
+{
+closed = 1;
+nodes = (
+(386,680,l),
+(500,680,l),
+(500,834,l),
+(386,834,l)
+);
+}
+);
+width = 527;
+}
+);
+unicode = 1168;
+}

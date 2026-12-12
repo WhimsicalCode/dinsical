@@ -1,0 +1,60 @@
+{
+glyphname = tsecyr;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(427,-164,l),
+(513,-164,l),
+(513,78,l),
+(457,78,l),
+(457,504,l),
+(371,504,l),
+(371,78,l),
+(152,78,l),
+(152,504,l),
+(66,504,l),
+(66,0,l),
+(427,0,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=n";
+com.fontlab.metricsRight = "=10";
+};
+width = 522;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(415,-164,l),
+(543,-164,l),
+(543,113,l),
+(469,113,l),
+(469,514,l),
+(341,514,l),
+(341,113,l),
+(178,113,l),
+(178,514,l),
+(50,514,l),
+(50,0,l),
+(415,0,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=n";
+com.fontlab.metricsRight = "=10";
+};
+width = 552;
+}
+);
+unicode = 1094;
+}

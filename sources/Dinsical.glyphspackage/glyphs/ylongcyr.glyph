@@ -1,0 +1,82 @@
+{
+glyphname = ylongcyr;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (321,568.47);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 947735E6;
+};
+ref = softcyr;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 2D52A7C1;
+};
+pos = (505,0);
+ref = idotless;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=n";
+com.fontlab.metricsRight = "=|n";
+com.fontlab.recipe = softcyr_idotless;
+};
+width = 744;
+},
+{
+anchors = (
+{
+name = top;
+pos = (321,580.981);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 66E0592D;
+};
+ref = softcyr;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 4848AFCD;
+};
+pos = (494,0);
+ref = idotless;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=n";
+com.fontlab.metricsRight = "=|n";
+com.fontlab.recipe = softcyr_idotless;
+};
+width = 743;
+}
+);
+unicode = 1099;
+}

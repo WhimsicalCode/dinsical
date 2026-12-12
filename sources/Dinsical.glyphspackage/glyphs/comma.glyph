@@ -1,0 +1,68 @@
+{
+glyphname = comma;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(67,-144,l),
+(149,-70,l),
+(149,106,l),
+(67,106,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -135;
+width = 226;
+}
+);
+vhints = (
+{
+position = 71;
+width = 65;
+}
+);
+};
+};
+width = 216;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(59,-163,l),
+(180,-62,l),
+(180,140,l),
+(59,140,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -160;
+width = 294;
+}
+);
+vhints = (
+{
+position = 60;
+width = 115;
+}
+);
+};
+};
+width = 239;
+}
+);
+unicode = 44;
+}

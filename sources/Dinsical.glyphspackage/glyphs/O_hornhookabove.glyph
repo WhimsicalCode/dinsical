@@ -1,0 +1,32 @@
+{
+glyphname = Ohornhookabove;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = Ohorn;
+},
+{
+pos = (299,181);
+ref = hookabovecomb;
+}
+);
+width = 595;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = Ohorn;
+},
+{
+pos = (303,181);
+ref = hookabovecomb;
+}
+);
+width = 603;
+}
+);
+unicode = 7902;
+}

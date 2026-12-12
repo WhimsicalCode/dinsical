@@ -1,0 +1,118 @@
+{
+glyphname = Djecyr;
+layers = (
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (216.49,0);
+},
+{
+name = bottom;
+pos = (245.086,-83);
+},
+{
+name = top;
+pos = (226,742.49);
+}
+);
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(200,0,l),
+(292,0,l),
+(292,326,l),
+(421,326,ls),
+(508,326,o),
+(554,285,o),
+(554,207,cs),
+(554,124,o),
+(510,82,o),
+(421,81,cs),
+(384,81,l),
+(384,0,l),
+(426,0,ls),
+(564,0,o),
+(646,76,o),
+(646,207,cs),
+(646,331,o),
+(563,407,o),
+(426,407,cs),
+(292,407,l),
+(292,599,l),
+(484,599,l),
+(484,680,l),
+(7,680,l),
+(7,599,l),
+(200,599,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=T";
+com.fontlab.metricsRight = "=Softcyr";
+com.fontlab.recipe = "T+Softcyr";
+};
+width = 705;
+},
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (220.66,0);
+},
+{
+name = bottom;
+pos = (250.925,-83);
+},
+{
+name = top;
+pos = (226,746.66);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(182,0,l),
+(320,0,l),
+(320,306,l),
+(405,306,ls),
+(464,306,o),
+(502,272,o),
+(502,217,cs),
+(502,154,o),
+(466,119,o),
+(406,119,cs),
+(382,119,l),
+(382,0,l),
+(409,0,ls),
+(551,0,o),
+(638,82,o),
+(638,217,cs),
+(638,344,o),
+(549,425,o),
+(408,425,cs),
+(320,425,l),
+(320,562,l),
+(496,562,l),
+(496,680,l),
+(6,680,l),
+(6,562,l),
+(182,562,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=T";
+com.fontlab.metricsRight = "=Softcyr";
+com.fontlab.recipe = "T+Softcyr";
+};
+width = 682;
+}
+);
+unicode = 1026;
+}

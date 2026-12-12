@@ -1,0 +1,32 @@
+{
+glyphname = Ecircumflexgrave;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = E;
+},
+{
+pos = (298,181);
+ref = circumflexcomb_gravecomb;
+}
+);
+width = 570;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = E;
+},
+{
+pos = (295,168);
+ref = circumflexcomb_gravecomb;
+}
+);
+width = 574;
+}
+);
+unicode = 7872;
+}

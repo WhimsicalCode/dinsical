@@ -1,0 +1,33 @@
+{
+glyphname = idotbelow.dotless;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+pos = (5,0);
+ref = idotless;
+},
+{
+pos = (124,0);
+ref = dotbelowcomb;
+}
+);
+width = 248;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+pos = (3,0);
+ref = idotless;
+},
+{
+pos = (127,0);
+ref = dotbelowcomb;
+}
+);
+width = 256;
+}
+);
+}

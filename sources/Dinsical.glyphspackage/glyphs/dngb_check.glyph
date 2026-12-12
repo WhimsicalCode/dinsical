@@ -1,0 +1,41 @@
+{
+category = Symbol;
+glyphname = dngb_check;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(328,65,l),
+(744,479,l),
+(689,533,l),
+(328,175,l),
+(155,346,l),
+(101,291,l)
+);
+}
+);
+width = 826;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(345,15,l),
+(793,460,l),
+(671,583,l),
+(345,258,l),
+(205,395,l),
+(83,273,l)
+);
+}
+);
+width = 826;
+}
+);
+unicode = 10003;
+}

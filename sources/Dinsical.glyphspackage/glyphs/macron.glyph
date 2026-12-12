@@ -1,0 +1,68 @@
+{
+glyphname = macron;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(111,581,l),
+(382,581,l),
+(382,658,l),
+(111,658,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 581;
+width = 62;
+}
+);
+vhints = (
+{
+position = 118;
+width = 256;
+}
+);
+};
+};
+width = 492;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(103,581,l),
+(390,581,l),
+(390,696,l),
+(103,696,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 581;
+width = 109;
+}
+);
+vhints = (
+{
+position = 108;
+width = 277;
+}
+);
+};
+};
+width = 492;
+}
+);
+unicode = 175;
+}

@@ -1,0 +1,116 @@
+{
+glyphname = odieresis;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (250.596,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (247,0);
+ref = dieresiscmb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -6;
+width = 60;
+},
+{
+position = 445;
+width = 61;
+},
+{
+position = 569;
+width = 85;
+}
+);
+vhints = (
+{
+position = 58;
+width = 67;
+},
+{
+position = 126;
+width = 75;
+},
+{
+position = 294;
+width = 75;
+},
+{
+position = 372;
+width = 67;
+}
+);
+};
+};
+width = 491;
+},
+{
+anchors = (
+{
+name = top;
+pos = (252.264,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = o;
+},
+{
+pos = (255,-2);
+ref = dieresiscmb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -6;
+width = 108;
+},
+{
+position = 410;
+width = 109;
+},
+{
+position = 578;
+width = 114;
+}
+);
+vhints = (
+{
+position = 44;
+width = 121;
+},
+{
+position = 105;
+width = 105;
+},
+{
+position = 293;
+width = 106;
+},
+{
+position = 337;
+width = 121;
+}
+);
+};
+};
+width = 506;
+}
+);
+unicode = 246;
+}

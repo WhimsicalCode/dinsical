@@ -1,0 +1,106 @@
+{
+glyphname = aacute;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = a;
+},
+{
+pos = (249,0);
+ref = acutecomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -6;
+width = 54;
+},
+{
+position = 235;
+width = 49;
+},
+{
+position = 450;
+width = 56;
+},
+{
+position = 668;
+width = 19;
+}
+);
+vhints = (
+{
+position = 46;
+width = 67;
+},
+{
+position = 61;
+width = 65;
+},
+{
+position = 348;
+width = 67;
+}
+);
+};
+};
+width = 511;
+},
+{
+anchors = (
+{
+name = top;
+pos = (244.604,512.792);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = a;
+},
+{
+pos = (250,0);
+ref = acutecomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -6;
+width = 98;
+},
+{
+position = 218;
+width = 84;
+},
+{
+position = 424;
+width = 94;
+}
+);
+vhints = (
+{
+position = 36;
+width = 118;
+},
+{
+position = 49;
+width = 114;
+},
+{
+position = 319;
+width = 121;
+}
+);
+};
+};
+width = 521;
+}
+);
+unicode = 225;
+}

@@ -1,0 +1,82 @@
+{
+glyphname = W;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(201,0,l),
+(284,0,l),
+(427,562,l),
+(572,0,l),
+(656,0,l),
+(828,680,l),
+(742,680,l),
+(618,141,l),
+(486,680,l),
+(370,680,l),
+(245,141,l),
+(114,680,l),
+(23,680,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 661;
+width = 19;
+}
+);
+};
+};
+width = 851;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(185,0,l),
+(308,0,l),
+(433,497,l),
+(558,0,l),
+(683,0,l),
+(851,680,l),
+(723,680,l),
+(627,206,l),
+(521,680,l),
+(351,680,l),
+(252,206,l),
+(150,680,l),
+(12,680,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 661;
+width = 19;
+}
+);
+};
+};
+width = 863;
+}
+);
+unicode = 87;
+}

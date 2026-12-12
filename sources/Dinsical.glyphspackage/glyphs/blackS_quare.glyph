@@ -1,0 +1,37 @@
+{
+glyphname = blackSquare;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(767,0,l),
+(767,680,l),
+(87,680,l),
+(87,0,l)
+);
+}
+);
+width = 854;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(767,0,l),
+(767,680,l),
+(87,680,l),
+(87,0,l)
+);
+}
+);
+width = 854;
+}
+);
+metricWidth = circleblack;
+unicode = 9632;
+}

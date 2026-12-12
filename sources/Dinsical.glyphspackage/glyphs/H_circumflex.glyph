@@ -1,0 +1,67 @@
+{
+color = (153,255,255,255);
+glyphname = Hcircumflex;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (315.404,-83);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 4D86FD99;
+};
+ref = H;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 5E2090CC;
+};
+pos = (315,174);
+ref = circumflexcomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "H+circumflexcomb";
+};
+width = 624;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (313.736,-83);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = H;
+},
+{
+pos = (313,166);
+ref = circumflexcomb;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "H+circumflexcomb";
+};
+width = 629;
+}
+);
+unicode = 292;
+}

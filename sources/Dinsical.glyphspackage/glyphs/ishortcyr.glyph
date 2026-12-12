@@ -1,0 +1,81 @@
+{
+color = (153,255,255,255);
+glyphname = ishortcyr;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (268.576,568.47);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 8A81ACE1;
+};
+ref = icyr;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = C85963B8;
+};
+pos = (269,69);
+ref = brevecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "icyr+brevecomb";
+};
+width = 547;
+},
+{
+anchors = (
+{
+name = top;
+pos = (278.585,580.981);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 3D9E9922;
+};
+ref = icyr;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 0E93E47F;
+};
+pos = (279,69);
+ref = brevecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "icyr+brevecomb";
+};
+width = 567;
+}
+);
+unicode = 1081;
+}

@@ -1,0 +1,60 @@
+{
+glyphname = guilsinglright;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(66,55,l),
+(275,260,l),
+(66,464,l),
+(66,368,l),
+(177,260,l),
+(66,152,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+vhints = (
+{
+position = 74;
+width = 191;
+}
+);
+};
+};
+width = 309;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(50,34,l),
+(285,260,l),
+(50,488,l),
+(50,354,l),
+(147,260,l),
+(50,166,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+vhints = (
+{
+position = 53;
+width = 224;
+}
+);
+};
+};
+width = 309;
+}
+);
+unicode = 8250;
+}

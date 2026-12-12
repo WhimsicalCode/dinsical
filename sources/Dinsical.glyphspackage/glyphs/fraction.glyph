@@ -1,0 +1,64 @@
+{
+glyphname = fraction;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(-136,-1,l),
+(-61,-1,l),
+(320,681,l),
+(245,681,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 661;
+width = 19;
+}
+);
+};
+};
+width = 184;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-137,-2,l),
+(-34,-2,l),
+(347,686,l),
+(244,686,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 666;
+width = 19;
+}
+);
+};
+};
+width = 210;
+}
+);
+unicode = 8260;
+}

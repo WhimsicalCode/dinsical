@@ -1,0 +1,68 @@
+{
+glyphname = shchacyr;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(658,-164,l),
+(744,-164,l),
+(744,78,l),
+(689,78,l),
+(689,504,l),
+(603,504,l),
+(603,78,l),
+(421,78,l),
+(421,504,l),
+(335,504,l),
+(335,78,l),
+(152,78,l),
+(152,504,l),
+(66,504,l),
+(66,0,l),
+(658,0,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=n";
+com.fontlab.metricsRight = "=tsecyr";
+};
+width = 754;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(663,-164,l),
+(790,-164,l),
+(790,113,l),
+(716,113,l),
+(716,514,l),
+(589,514,l),
+(589,113,l),
+(447,113,l),
+(447,514,l),
+(319,514,l),
+(319,113,l),
+(178,113,l),
+(178,514,l),
+(50,514,l),
+(50,0,l),
+(663,0,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=n";
+com.fontlab.metricsRight = "=tsecyr";
+};
+width = 800;
+}
+);
+unicode = 1097;
+}

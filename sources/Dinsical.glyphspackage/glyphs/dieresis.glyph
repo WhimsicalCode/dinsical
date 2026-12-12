@@ -1,0 +1,94 @@
+{
+glyphname = dieresis;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(112,572,l),
+(196,572,l),
+(196,667,l),
+(112,667,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(295,572,l),
+(379,572,l),
+(379,667,l),
+(295,667,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 569;
+width = 85;
+}
+);
+vhints = (
+{
+position = 124;
+width = 75;
+},
+{
+position = 292;
+width = 75;
+}
+);
+};
+};
+width = 492;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(91,579,l),
+(201,579,l),
+(201,698,l),
+(91,698,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(290,579,l),
+(400,579,l),
+(400,698,l),
+(290,698,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 578;
+width = 114;
+}
+);
+vhints = (
+{
+position = 98;
+width = 106;
+},
+{
+position = 288;
+width = 106;
+}
+);
+};
+};
+width = 492;
+}
+);
+unicode = 168;
+}

@@ -1,0 +1,44 @@
+{
+glyphname = Icaron;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (123.384,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (123,181);
+ref = caroncmb;
+}
+);
+width = 246;
+},
+{
+anchors = (
+{
+name = top;
+pos = (130.057,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = I;
+},
+{
+pos = (133,181);
+ref = caroncmb;
+}
+);
+width = 266;
+}
+);
+unicode = 463;
+}

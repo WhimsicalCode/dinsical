@@ -1,0 +1,138 @@
+{
+glyphname = Edieresis;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 7C41CB8A;
+};
+ref = E;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = DDAD6AB0;
+};
+pos = (298,181);
+ref = dieresiscmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 65;
+},
+{
+position = 314;
+width = 64;
+},
+{
+position = 615;
+width = 65;
+},
+{
+position = 749;
+width = 85;
+}
+);
+vhints = (
+{
+position = 79;
+width = 72;
+},
+{
+position = 154;
+width = 75;
+},
+{
+position = 322;
+width = 75;
+}
+);
+};
+};
+width = 570;
+},
+{
+anchors = (
+{
+name = top;
+pos = (263.075,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 4F4872B7;
+};
+ref = E;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 8F6A43CB;
+};
+pos = (295,166);
+ref = dieresiscmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 113;
+},
+{
+position = 287;
+width = 113;
+},
+{
+position = 568;
+width = 113;
+},
+{
+position = 745;
+width = 114;
+}
+);
+vhints = (
+{
+position = 58;
+width = 130;
+},
+{
+position = 116;
+width = 105;
+},
+{
+position = 305;
+width = 106;
+}
+);
+};
+};
+width = 574;
+}
+);
+unicode = 203;
+}

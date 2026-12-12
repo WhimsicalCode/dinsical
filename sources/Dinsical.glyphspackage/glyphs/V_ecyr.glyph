@@ -1,0 +1,53 @@
+{
+color = (153,255,255,255);
+glyphname = Vecyr;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (273.894,-83);
+},
+{
+name = top;
+pos = (273.596,742.49);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = B;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "B%";
+};
+width = 597;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (276.396,-83);
+},
+{
+name = top;
+pos = (275.264,746.66);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = B;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "B%";
+};
+width = 603;
+}
+);
+unicode = 1042;
+}

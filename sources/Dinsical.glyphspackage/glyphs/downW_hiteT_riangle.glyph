@@ -1,0 +1,30 @@
+{
+glyphname = downWhiteTriangle;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+pos = (0,680);
+ref = upWhiteTriangle;
+scale = (1,-1);
+}
+);
+width = 944;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+pos = (0,680);
+ref = upWhiteTriangle;
+scale = (1,-1);
+}
+);
+width = 986;
+}
+);
+metricLeft = triagup;
+metricRight = triagup;
+unicode = 9661;
+}

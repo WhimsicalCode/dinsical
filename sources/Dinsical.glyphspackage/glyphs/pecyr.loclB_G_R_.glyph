@@ -1,0 +1,60 @@
+{
+color = (153,255,255,255);
+glyphname = pecyr.loclBGR;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (274.404,-83);
+},
+{
+name = dot;
+pos = (10,731);
+},
+{
+name = top;
+pos = (273.702,568.47);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = n;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = n;
+};
+width = 530;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (272.736,-83);
+},
+{
+name = dot;
+pos = (10,731);
+},
+{
+name = top;
+pos = (272.868,580.981);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = n;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = n;
+};
+width = 543;
+}
+);
+}

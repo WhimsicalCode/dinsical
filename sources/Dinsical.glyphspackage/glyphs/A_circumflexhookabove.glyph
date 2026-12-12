@@ -1,0 +1,32 @@
+{
+glyphname = Acircumflexhookabove;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (313,181);
+ref = circumflexcomb_hookabovecomb;
+}
+);
+width = 627;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = A;
+},
+{
+pos = (317,168);
+ref = circumflexcomb_hookabovecomb;
+}
+);
+width = 633;
+}
+);
+unicode = 7848;
+}

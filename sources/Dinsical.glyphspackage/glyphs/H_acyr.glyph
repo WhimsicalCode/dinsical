@@ -1,0 +1,53 @@
+{
+color = (153,255,255,255);
+glyphname = Hacyr;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (227,-83);
+},
+{
+name = top;
+pos = (289.576,742.49);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = X;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "X%";
+};
+width = 613;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (227,-83);
+},
+{
+name = top;
+pos = (299.585,746.66);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = X;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "X%";
+};
+width = 616;
+}
+);
+unicode = 1061;
+}

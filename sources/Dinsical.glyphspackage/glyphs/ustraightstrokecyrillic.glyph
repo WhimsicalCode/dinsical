@@ -1,0 +1,42 @@
+{
+glyphname = ustraightstrokecyrillic;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = ustraightcyrillic;
+},
+{
+closed = 1;
+nodes = (
+(65,44,l),
+(374,44,l),
+(374,118,l),
+(65,118,l)
+);
+}
+);
+width = 438;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = ustraightcyrillic;
+},
+{
+closed = 1;
+nodes = (
+(66,35,l),
+(408,35,l),
+(408,139,l),
+(66,139,l)
+);
+}
+);
+width = 475;
+}
+);
+unicode = 1201;
+}

@@ -1,0 +1,77 @@
+{
+color = (153,255,255,255);
+glyphname = Yukrcyr;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (124.086,676.894);
+},
+{
+name = b.cedilla;
+pos = (170.834,0);
+},
+{
+name = bottom;
+pos = (124.086,-83);
+},
+{
+name = top;
+pos = (123.384,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+pos = (124,174);
+ref = dieresiscmb;
+},
+{
+ref = I;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "Iukrcyr+dieresiscmb";
+};
+width = 249;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (129.925,679.396);
+},
+{
+name = b.cedilla;
+pos = (198.358,0);
+},
+{
+name = bottom;
+pos = (129.925,-83);
+},
+{
+name = top;
+pos = (130.057,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+pos = (130,166);
+ref = dieresiscmb;
+},
+{
+ref = I;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "Iukrcyr+dieresiscmb";
+};
+width = 261;
+}
+);
+unicode = 1031;
+}

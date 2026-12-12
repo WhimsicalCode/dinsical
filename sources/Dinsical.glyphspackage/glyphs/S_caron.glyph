@@ -1,0 +1,140 @@
+{
+glyphname = Scaron;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (296,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 51FD8F77;
+};
+ref = S;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 6B2B470F;
+};
+pos = (296,181);
+ref = caroncmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -6;
+width = 63;
+},
+{
+position = 499;
+width = 20;
+},
+{
+position = 626;
+width = 63;
+}
+);
+vhints = (
+{
+position = 33;
+width = 71;
+},
+{
+position = 46;
+width = 70;
+},
+{
+position = 411;
+width = 71;
+},
+{
+position = 421;
+width = 71;
+}
+);
+};
+};
+width = 586;
+},
+{
+anchors = (
+{
+name = top;
+pos = (267.283,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = CB49BCB2;
+};
+ref = S;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = C97A6181;
+};
+pos = (297,181);
+ref = caroncmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -6;
+width = 111;
+},
+{
+position = 581;
+width = 109;
+}
+);
+vhints = (
+{
+position = 25;
+width = 122;
+},
+{
+position = 39;
+width = 125;
+},
+{
+position = 369;
+width = 124;
+},
+{
+position = 378;
+width = 127;
+}
+);
+};
+};
+width = 594;
+}
+);
+unicode = 352;
+}

@@ -1,0 +1,44 @@
+{
+glyphname = Odotbelow;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (299.212,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = O;
+},
+{
+pos = (297,0);
+ref = dotbelowcomb;
+}
+);
+width = 595;
+},
+{
+anchors = (
+{
+name = top;
+pos = (294.208,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = O;
+},
+{
+pos = (299,0);
+ref = dotbelowcomb;
+}
+);
+width = 603;
+}
+);
+unicode = 7884;
+}

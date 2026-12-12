@@ -1,0 +1,124 @@
+{
+glyphname = daggerdbl;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(222,-151,l),
+(314,-151,l),
+(314,78,l),
+(469,78,l),
+(469,160,l),
+(314,160,l),
+(314,373,l),
+(469,373,l),
+(469,454,l),
+(314,454,l),
+(314,680,l),
+(222,680,l),
+(222,454,l),
+(66,454,l),
+(66,373,l),
+(222,373,l),
+(222,160,l),
+(66,160,l),
+(66,78,l),
+(222,78,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -150;
+width = 20;
+},
+{
+position = 89;
+width = 65;
+},
+{
+position = 378;
+width = 65;
+},
+{
+position = 661;
+width = 19;
+}
+);
+vhints = (
+{
+position = 223;
+width = 72;
+}
+);
+};
+};
+width = 535;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(209,-155,l),
+(345,-155,l),
+(345,52,l),
+(499,52,l),
+(499,171,l),
+(345,171,l),
+(345,360,l),
+(499,360,l),
+(499,479,l),
+(345,479,l),
+(345,680,l),
+(209,680,l),
+(209,479,l),
+(50,479,l),
+(50,360,l),
+(209,360,l),
+(209,171,l),
+(50,171,l),
+(50,52,l),
+(209,52,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -154;
+width = 20;
+},
+{
+position = 56;
+width = 114;
+},
+{
+position = 362;
+width = 114;
+},
+{
+position = 661;
+width = 19;
+}
+);
+vhints = (
+{
+position = 205;
+width = 129;
+}
+);
+};
+};
+width = 549;
+}
+);
+unicode = 8225;
+}

@@ -1,0 +1,74 @@
+{
+glyphname = Acircumflex;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (313,181);
+ref = circumflexcomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 164;
+width = 61;
+},
+{
+position = 661;
+width = 19;
+}
+);
+};
+};
+width = 627;
+},
+{
+anchors = (
+{
+name = top;
+pos = (307.792,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = A;
+},
+{
+pos = (317,168);
+ref = circumflexcomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 132;
+width = 108;
+},
+{
+position = 661;
+width = 19;
+}
+);
+};
+};
+width = 633;
+}
+);
+unicode = 194;
+}

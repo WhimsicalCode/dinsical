@@ -1,0 +1,72 @@
+{
+glyphname = umacron;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (265.298,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 326B2C1F;
+};
+ref = u;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 80A9E8A7;
+};
+pos = (265,0);
+ref = macroncmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 538;
+},
+{
+anchors = (
+{
+name = top;
+pos = (266.132,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = EAF29D83;
+};
+ref = u;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 2027A985;
+};
+pos = (268,0);
+ref = macroncmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 542;
+}
+);
+unicode = 363;
+}

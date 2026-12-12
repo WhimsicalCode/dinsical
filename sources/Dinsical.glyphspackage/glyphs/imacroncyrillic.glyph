@@ -1,0 +1,32 @@
+{
+glyphname = imacroncyrillic;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = icyr;
+},
+{
+pos = (273,0);
+ref = macroncmb;
+}
+);
+width = 547;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = icyr;
+},
+{
+pos = (283,0);
+ref = macroncmb;
+}
+);
+width = 567;
+}
+);
+unicode = 1251;
+}

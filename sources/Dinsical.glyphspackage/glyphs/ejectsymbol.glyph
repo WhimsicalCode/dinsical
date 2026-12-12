@@ -1,0 +1,52 @@
+{
+glyphname = ejectsymbol;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(743,103,l),
+(743,235,l),
+(62,235,l),
+(62,103,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(745,340,l),
+(403,690,l),
+(61,340,l)
+);
+}
+);
+width = 806;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(743,103,l),
+(743,235,l),
+(62,235,l),
+(62,103,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(745,340,l),
+(403,691,l),
+(61,340,l)
+);
+}
+);
+width = 806;
+}
+);
+unicode = 9167;
+}

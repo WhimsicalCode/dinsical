@@ -1,0 +1,77 @@
+{
+color = (153,255,255,255);
+glyphname = iegravecyr;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (256.086,502.874);
+},
+{
+name = b.cedilla;
+pos = (313.662,1.404);
+},
+{
+name = bottom;
+pos = (256.788,-83);
+},
+{
+name = top;
+pos = (250.788,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+pos = (256,0);
+ref = gravecomb;
+},
+{
+ref = e;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "iecyr+gravecomb";
+};
+width = 510;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (261.925,513.717);
+},
+{
+name = b.cedilla;
+pos = (329.509,-0.264);
+},
+{
+name = bottom;
+pos = (261.792,-83);
+},
+{
+name = top;
+pos = (255.792,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+pos = (262,0);
+ref = gravecomb;
+},
+{
+ref = e;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "iecyr+gravecomb";
+};
+width = 521;
+}
+);
+unicode = 1104;
+}

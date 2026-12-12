@@ -1,0 +1,53 @@
+{
+color = (153,255,255,255);
+glyphname = Ercyr;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (234,-83);
+},
+{
+name = top;
+pos = (297.636,742.49);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = P;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "P%";
+};
+width = 581;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (234,-83);
+},
+{
+name = top;
+pos = (282.623,746.66);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = P;
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "P%";
+};
+width = 585;
+}
+);
+unicode = 1056;
+}

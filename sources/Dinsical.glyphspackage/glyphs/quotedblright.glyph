@@ -1,0 +1,94 @@
+{
+glyphname = quotedblright;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(47,431,l),
+(129,505,l),
+(129,681,l),
+(47,681,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(202,431,l),
+(284,505,l),
+(284,681,l),
+(202,681,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 454;
+width = 227;
+}
+);
+vhints = (
+{
+position = 52;
+width = 65;
+},
+{
+position = 188;
+width = 64;
+}
+);
+};
+};
+width = 330;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(36,376,l),
+(157,479,l),
+(157,680,l),
+(36,680,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(232,376,l),
+(353,479,l),
+(353,680,l),
+(232,680,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 385;
+width = 295;
+}
+);
+vhints = (
+{
+position = 38;
+width = 115;
+},
+{
+position = 224;
+width = 115;
+}
+);
+};
+};
+width = 389;
+}
+);
+unicode = 8221;
+}

@@ -1,0 +1,102 @@
+{
+glyphname = exclamdown;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(68,399,l),
+(171,399,l),
+(171,504,l),
+(68,504,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(68,-151,l),
+(171,-151,l),
+(153,299,l),
+(85,299,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -150;
+width = 20;
+},
+{
+position = 407;
+width = 92;
+}
+);
+vhints = (
+{
+position = 74;
+width = 88;
+},
+{
+position = 90;
+width = 56;
+}
+);
+};
+};
+width = 238;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(55,380,l),
+(192,380,l),
+(192,514,l),
+(55,514,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(50,-155,l),
+(196,-155,l),
+(171,283,l),
+(75,283,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -154;
+width = 20;
+},
+{
+position = 383;
+width = 129;
+}
+);
+vhints = (
+{
+position = 57;
+width = 132;
+},
+{
+position = 77;
+width = 91;
+}
+);
+};
+};
+width = 245;
+}
+);
+unicode = 161;
+}

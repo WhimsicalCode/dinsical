@@ -1,0 +1,46 @@
+{
+glyphname = Kadescendercyrillic;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = Kacyr;
+},
+{
+closed = 1;
+nodes = (
+(517,0,l),
+(578,0,l),
+(578,-164,l),
+(670,-164,l),
+(670,81,l),
+(517,81,l)
+);
+}
+);
+width = 680;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = Kacyr;
+},
+{
+closed = 1;
+nodes = (
+(483,0,l),
+(545,0,l),
+(545,-164,l),
+(682,-164,l),
+(682,119,l),
+(483,119,l)
+);
+}
+);
+width = 692;
+}
+);
+unicode = 1178;
+}

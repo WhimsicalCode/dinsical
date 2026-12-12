@@ -1,0 +1,97 @@
+{
+color = (153,255,255,255);
+glyphname = Ebreve;
+layers = (
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (506.318,0);
+},
+{
+name = bottom;
+pos = (293.126,-83);
+},
+{
+name = top;
+pos = (271,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 34AF23B3;
+};
+ref = E;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = "29443220";
+};
+pos = (298,181);
+ref = brevecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "E+brevecomb";
+};
+width = 570;
+},
+{
+anchors = (
+{
+name = b.cedilla;
+pos = (498.811,0);
+},
+{
+name = bottom;
+pos = (282.283,-83);
+},
+{
+name = top;
+pos = (271,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = 9D6A3BE8;
+};
+ref = E;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = FF06C98F;
+};
+pos = (295,168);
+ref = brevecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.autolayer = 1;
+com.fontlab.recipe = "E+brevecomb";
+};
+width = 574;
+}
+);
+unicode = 276;
+}

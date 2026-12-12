@@ -1,0 +1,28 @@
+{
+glyphname = Shhacyrillic;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+angle = 180;
+pos = (630,680);
+ref = Checyr;
+}
+);
+width = 630;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+angle = 180;
+pos = (615,680);
+ref = Checyr;
+}
+);
+width = 615;
+}
+);
+unicode = 1210;
+}

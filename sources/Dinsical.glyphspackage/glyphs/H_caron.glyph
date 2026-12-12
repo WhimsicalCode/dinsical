@@ -1,0 +1,32 @@
+{
+glyphname = Hcaron;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = H;
+},
+{
+pos = (312,181);
+ref = caroncmb;
+}
+);
+width = 624;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = H;
+},
+{
+pos = (315,181);
+ref = caroncmb;
+}
+);
+width = 629;
+}
+);
+unicode = 542;
+}

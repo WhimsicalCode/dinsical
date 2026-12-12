@@ -1,0 +1,56 @@
+{
+glyphname = endash;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(23,301,l),
+(445,301,l),
+(445,382,l),
+(23,382,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 310;
+width = 64;
+}
+);
+};
+};
+width = 468;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(19,281,l),
+(440,281,l),
+(440,400,l),
+(19,400,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 284;
+width = 114;
+}
+);
+};
+};
+width = 460;
+}
+);
+unicode = 8211;
+}

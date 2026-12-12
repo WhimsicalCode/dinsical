@@ -1,0 +1,61 @@
+{
+glyphname = kacyr.loclBGR;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(66,0,l),
+(152,0,l),
+(152,227,l),
+(234,227,l),
+(385,0,l),
+(490,0,l),
+(298,286,l),
+(466,504,l),
+(362,504,l),
+(215,303,l),
+(152,303,l),
+(152,680,l),
+(66,680,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=k";
+com.fontlab.metricsRight = "=k";
+};
+width = 505;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(50,0,l),
+(179,0,l),
+(179,213,l),
+(240,213,l),
+(357,0,l),
+(514,0,l),
+(338,311,l),
+(492,514,l),
+(336,514,l),
+(202,324,l),
+(179,324,l),
+(179,680,l),
+(50,680,l)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=k";
+com.fontlab.metricsRight = "=k";
+};
+width = 526;
+}
+);
+}

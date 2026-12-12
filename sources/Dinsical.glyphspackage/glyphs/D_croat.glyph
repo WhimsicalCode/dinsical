@@ -1,0 +1,24 @@
+{
+glyphname = Dcroat;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = Eth;
+}
+);
+width = 668;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = Eth;
+}
+);
+width = 663;
+}
+);
+unicode = 272;
+}

@@ -1,0 +1,56 @@
+{
+glyphname = bar;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(107,-82,l),
+(189,-82,l),
+(189,729,l),
+(107,729,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+vhints = (
+{
+position = 116;
+width = 65;
+}
+);
+};
+};
+width = 296;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(88,-83,l),
+(208,-83,l),
+(208,729,l),
+(88,729,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+vhints = (
+{
+position = 88;
+width = 114;
+}
+);
+};
+};
+width = 297;
+}
+);
+unicode = 124;
+}

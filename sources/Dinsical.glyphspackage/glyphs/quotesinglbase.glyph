@@ -1,0 +1,56 @@
+{
+glyphname = quotesinglbase;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = comma;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -135;
+width = 226;
+}
+);
+vhints = (
+{
+position = 52;
+width = 65;
+}
+);
+};
+};
+width = 216;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = comma;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -160;
+width = 294;
+}
+);
+vhints = (
+{
+position = 38;
+width = 115;
+}
+);
+};
+};
+width = 239;
+}
+);
+unicode = 8218;
+}

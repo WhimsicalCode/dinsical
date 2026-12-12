@@ -1,0 +1,122 @@
+{
+glyphname = ntilde;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (245.642,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = 33520C0E;
+};
+ref = n;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = D06ECE5F;
+};
+pos = (270,-4);
+ref = tildecomb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 445;
+width = 60;
+},
+{
+position = 562;
+width = 58;
+},
+{
+position = 599;
+width = 59;
+}
+);
+vhints = (
+{
+position = 74;
+width = 66;
+},
+{
+position = 373;
+width = 67;
+}
+);
+};
+};
+width = 530;
+},
+{
+anchors = (
+{
+name = top;
+pos = (269.83,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = n;
+},
+{
+pos = (276,-2);
+ref = tildecomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 410;
+width = 109;
+},
+{
+position = 574;
+width = 92;
+},
+{
+position = 612;
+width = 92;
+}
+);
+vhints = (
+{
+position = 53;
+width = 122;
+},
+{
+position = 337;
+width = 122;
+}
+);
+};
+};
+width = 543;
+}
+);
+unicode = 241;
+}

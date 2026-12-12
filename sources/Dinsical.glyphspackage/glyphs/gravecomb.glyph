@@ -1,0 +1,80 @@
+{
+glyphname = gravecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (0,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(-12,568,l),
+(66,568,l),
+(-37,695,l),
+(-139,695,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 564;
+width = 123;
+}
+);
+vhints = (
+{
+position = -124;
+width = 180;
+}
+);
+};
+};
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (0,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-24,581,l),
+(89,581,l),
+(-22,713,l),
+(-165,713,l)
+);
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 579;
+width = 131;
+}
+);
+vhints = (
+{
+position = -157;
+width = 241;
+}
+);
+};
+};
+width = 0;
+}
+);
+unicode = 768;
+}

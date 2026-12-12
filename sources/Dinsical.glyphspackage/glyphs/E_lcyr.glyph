@@ -1,0 +1,64 @@
+{
+glyphname = Elcyr;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+closed = 1;
+nodes = (
+(19,-6,l),
+(117,-6,o),
+(165,57,o),
+(176,197,cs),
+(207,600,l),
+(410,600,l),
+(410,0,l),
+(501,0,l),
+(501,680,l),
+(122,680,l),
+(84,229,ls),
+(74,122,o),
+(58,81,o),
+(19,81,c)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=20";
+com.fontlab.metricsRight = "=H";
+};
+width = 573;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+closed = 1;
+nodes = (
+(20,-6,l),
+(149,-6,o),
+(213,70,o),
+(224,221,cs),
+(247,562,l),
+(424,562,l),
+(424,0,l),
+(560,0,l),
+(560,680,l),
+(121,680,l),
+(89,257,ls),
+(81,159,o),
+(65,119,o),
+(20,119,c)
+);
+}
+);
+userData = {
+com.fontlab.metricsLeft = "=20";
+com.fontlab.metricsRight = "=H";
+};
+width = 616;
+}
+);
+unicode = 1051;
+}

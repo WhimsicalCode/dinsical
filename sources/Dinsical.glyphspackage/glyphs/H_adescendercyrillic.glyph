@@ -1,0 +1,46 @@
+{
+glyphname = Hadescendercyrillic;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = Hacyr;
+},
+{
+closed = 1;
+nodes = (
+(509,0,l),
+(570,0,l),
+(570,-164,l),
+(662,-164,l),
+(662,81,l),
+(509,81,l)
+);
+}
+);
+width = 672;
+},
+{
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = Hacyr;
+},
+{
+closed = 1;
+nodes = (
+(478,0,l),
+(540,0,l),
+(540,-164,l),
+(677,-164,l),
+(677,119,l),
+(478,119,l)
+);
+}
+);
+width = 687;
+}
+);
+unicode = 1202;
+}

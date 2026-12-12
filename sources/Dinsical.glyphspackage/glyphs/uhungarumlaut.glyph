@@ -1,0 +1,72 @@
+{
+glyphname = uhungarumlaut;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (265.298,502.874);
+}
+);
+layerId = m001;
+shapes = (
+{
+attr = {
+identifier = "98281167";
+};
+ref = u;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 4C81FAC4;
+};
+pos = (265,0);
+ref = hungarumlautcmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 538;
+},
+{
+anchors = (
+{
+name = top;
+pos = (266.132,513.717);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+attr = {
+identifier = DEB202B6;
+};
+ref = u;
+userData = {
+UFO.lib = {
+};
+};
+},
+{
+attr = {
+identifier = 5294A5D9;
+};
+pos = (268,13);
+ref = hungarumlautcmb;
+userData = {
+UFO.lib = {
+};
+};
+}
+);
+width = 542;
+}
+);
+unicode = 369;
+}

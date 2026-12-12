@@ -1,0 +1,102 @@
+{
+glyphname = Ntilde;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = N;
+},
+{
+pos = (341,177);
+ref = tildecomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 661;
+width = 19;
+},
+{
+position = 742;
+width = 58;
+},
+{
+position = 779;
+width = 59;
+}
+);
+vhints = (
+{
+position = 79;
+width = 72;
+},
+{
+position = 502;
+width = 72;
+}
+);
+};
+};
+width = 650;
+},
+{
+anchors = (
+{
+name = top;
+pos = (317.491,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = N;
+},
+{
+pos = (326,166);
+ref = tildecomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 20;
+},
+{
+position = 661;
+width = 19;
+},
+{
+position = 742;
+width = 92;
+},
+{
+position = 779;
+width = 92;
+}
+);
+vhints = (
+{
+position = 58;
+width = 130;
+},
+{
+position = 438;
+width = 129;
+}
+);
+};
+};
+width = 653;
+}
+);
+unicode = 209;
+}

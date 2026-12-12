@@ -1,0 +1,44 @@
+{
+glyphname = Scommaaccent;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (283.338,680);
+}
+);
+layerId = m001;
+shapes = (
+{
+ref = S;
+},
+{
+pos = (285,0);
+ref = commaaccentcomb;
+}
+);
+width = 586;
+},
+{
+anchors = (
+{
+name = top;
+pos = (267.491,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = S;
+},
+{
+pos = (274,0);
+ref = commaaccentcomb;
+}
+);
+width = 594;
+}
+);
+unicode = 536;
+}

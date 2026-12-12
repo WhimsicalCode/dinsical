@@ -1,0 +1,38 @@
+{
+glyphname = hungarumlaut;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (246.212,499);
+}
+);
+layerId = m001;
+shapes = (
+{
+pos = (246,0);
+ref = hungarumlautcmb;
+}
+);
+width = 492;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (241.208,499);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+pos = (241,0);
+ref = hungarumlautcmb;
+}
+);
+width = 492;
+}
+);
+unicode = 733;
+}

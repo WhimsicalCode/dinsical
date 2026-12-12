@@ -1,0 +1,86 @@
+{
+glyphname = Ograve;
+layers = (
+{
+layerId = m001;
+shapes = (
+{
+ref = O;
+},
+{
+pos = (299,177);
+ref = gravecomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -8;
+width = 65;
+},
+{
+position = 623;
+width = 65;
+}
+);
+vhints = (
+{
+position = 65;
+width = 71;
+},
+{
+position = 464;
+width = 72;
+}
+);
+};
+};
+width = 595;
+},
+{
+anchors = (
+{
+name = top;
+pos = (294.208,680);
+}
+);
+layerId = "45D2A4DB-DD1F-4840-831E-6EBD4179ECA7";
+shapes = (
+{
+ref = O;
+},
+{
+pos = (303,166);
+ref = gravecomb;
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -8;
+width = 115;
+},
+{
+position = 576;
+width = 114;
+}
+);
+vhints = (
+{
+position = 49;
+width = 130;
+},
+{
+position = 413;
+width = 129;
+}
+);
+};
+};
+width = 603;
+}
+);
+unicode = 210;
+}
