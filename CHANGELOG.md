@@ -2,10 +2,12 @@
 
 ## [Unreleased]
 
+## [1.027] - 2026-12-12
+
 ### Changed
 
 - Static fonts are cut from the web variable fonts at their weight instead of being compiled from interpolated UFOs of their own, so they draw and measure as the variable font does. The static italics now use the single-storey forms of the accented a's and Cyrillic а, with the variable font's kerning (“Ta” was 72 units narrower), and SemiBold and Heavy no longer differ by a unit or two in advance widths.
-- The build keeps the TTFs the web WOFF2s are compressed from in `fonts/web-ttf/`, and `tools/update-whimsical.sh` copies those to Whimsical's remoter instead of static TTFs, so the server measures text with the same fonts browsers draw.
+- The build keeps the TTFs used to generate the web WOFF2s in `fonts/web-ttf/` so servers can measure text with the same fonts browsers draw.
 - Derive the web and static fonts from the finished Google Fonts variable TTF. Distribute the line gap equally into the ascender and descender (930/−270/0), enable Use Typo Metrics and match Windows clipping bounds to the family. The nominal line height stays at 120%, though browser rounding can shift text by a pixel.
 - Align the start points of acute and ring accents across masters so they keep their shape between weights.
 - Remove kerning between tabular digits and correct the italic instance names. Export mirrored arrows and triangles as outlines.
