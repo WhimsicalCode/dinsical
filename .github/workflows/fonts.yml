@@ -1,0 +1,43 @@
+name: Build and check fonts
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fonts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+        with:
+          python-version: '3.13'
+      - name: Install font tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y woff2 ttfautohint
+          curl -fsSL --retry 3 https://github.com/fonttools/fontspector/releases/download/fontspector-v1.9.3/fontspector-1.9.3-x86_64-unknown-linux-gnu.tar.gz -o "$RUNNER_TEMP/fontspector.tar.gz"
+          echo "4e2c04c91ed9961786e038dca51ce793ab730596255807eeb13e8fa55ac3ca52  $RUNNER_TEMP/fontspector.tar.gz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/fontspector.tar.gz" --strip-components=1 -C "$RUNNER_TEMP"
+          sudo install "$RUNNER_TEMP/fontspector" /usr/local/bin/fontspector
+      - name: Build the family
+        run: |
+          ./sources/build.sh
+          test "$(find fonts -type f | wc -l)" -eq 61
+      - name: Check the Google Fonts profile
+        run: bash tools/gfonts-check.sh
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: Dinsical
+          include-hidden-files: true
+          path: |
+            fonts/
+            OFL.txt
+            .build/googlefonts.html
